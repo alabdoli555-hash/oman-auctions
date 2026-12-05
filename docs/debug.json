@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T14:49:17.394700+04:00",
+ "run": "2026-12-05T23:19:38.489996+04:00",
  "ebid_links": 126,
  "ebid_items": 126,
  "mzadcom": {
@@ -84,7 +84,7 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/previous/auctions?limit=100",
-    "items": 14
+    "items": 5
    },
    {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
@@ -102,35 +102,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٥:٤٣ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٦:٤٨ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٥:٤٣ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٦:٤٨ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4748",
-    "text": "القادمة\nGhala\nيبدأ بعد\n10\nيوم\n20\nساعة\n04\nدقيقة\n19\nثانية\nMZAD-4748\nخردة متنوعة\nخردة نحاس\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nGhala\nيبدأ بعد\n10\nيوم\n11\nساعة\n33\nدقيقة\n14\nثانية\nMZAD-4748\nخردة متنوعة\nخردة نحاس\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4756",
-    "text": "القادمة\nSohar\nيبدأ بعد\n10\nيوم\n20\nساعة\n04\nدقيقة\n19\nثانية\nMZAD-4756\nالمواد الفائضة\nزيوت مستعملة -صحار\nمجموع المزادات\n1  \nمبلغ الضمان\n100.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nSohar\nيبدأ بعد\n10\nيوم\n11\nساعة\n33\nدقيقة\n13\nثانية\nMZAD-4756\nالمواد الفائضة\nزيوت مستعملة -صحار\nمجموع المزادات\n1  \nمبلغ الضمان\n100.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4755",
-    "text": "القادمة\nNizwa\nيبدأ بعد\n09\nيوم\n20\nساعة\n04\nدقيقة\n19\nثانية\nMZAD-4755\nالمواد الفائضة\nتخزين الخردة – أنبوب على بكرة\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n15/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n16/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nNizwa\nيبدأ بعد\n09\nيوم\n11\nساعة\n33\nدقيقة\n13\nثانية\nMZAD-4755\nالمواد الفائضة\nتخزين الخردة – أنبوب على بكرة\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n15/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n16/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4757",
-    "text": "القادمة\nNizwa\nيبدأ بعد\n09\nيوم\n20\nساعة\n04\nدقيقة\n19\nثانية\nMZAD-4757\nالمواد الفائضة\nمعدات الحماية الشخصية (PPE) وDD SLMV\nمجموع المزادات\n1  \nمبلغ الضمان\n500.00\nمبلغ البدء\n3,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n3000\nتاريخ البدء\n15/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n16/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nال"
+    "text": "القادمة\nNizwa\nيبدأ بعد\n09\nيوم\n11\nساعة\n33\nدقيقة\n13\nثانية\nMZAD-4757\nالمواد الفائضة\nمعدات الحماية الشخصية (PPE) وDD SLMV\nمجموع المزادات\n1  \nمبلغ الضمان\n500.00\nمبلغ البدء\n3,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n3000\nتاريخ البدء\n15/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n16/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nال"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٥:٥٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٧:٠٠ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٥:٥٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٧:٠٠ م\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +146,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٦:٠٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٧:١٣ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ٠٢:٥٦:٠٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٥-١٢-٢٠٢٦ ١١:٢٧:١٣ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -229,7 +229,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "23",
+    "total_views": "26",
     "latitude": "23.571",
     "longitude": "58.373",
     "contract_number": "None",
@@ -278,7 +278,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-02 11:13:01",
     "updated_at": "2026-12-02 11:13:01",
-    "server_time": "2026-12-05 14:55:31",
+    "server_time": "2026-12-05 23:26:36",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -358,7 +358,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "11",
+    "total_views": "15",
     "latitude": "24.476",
     "longitude": "56.632",
     "contract_number": "None",
@@ -407,7 +407,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-03 17:01:21",
     "updated_at": "2026-12-03 17:01:21",
-    "server_time": "2026-12-05 14:55:31",
+    "server_time": "2026-12-05 23:26:37",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -526,7 +526,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -534,15 +538,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
     "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=30&page=1&lang=ar",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
@@ -762,7 +762,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:32:43",
     "updated_at": "2026-05-11 14:32:43",
-    "server_time": "2026-12-05 14:56:41",
+    "server_time": "2026-12-05 23:27:47",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -889,7 +889,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:40:44",
     "updated_at": "2026-05-11 14:40:44",
-    "server_time": "2026-12-05 14:56:41",
+    "server_time": "2026-12-05 23:27:47",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -987,7 +987,7 @@
    },
    {
     "url": "https://safqaauctions.om/auctions",
-    "cards": 56
+    "cards": 53
    }
   ],
   "apis": [],
@@ -1010,7 +1010,7 @@
    },
    {
     "href": "https://safqaauctions.om/auctions?filter=upcoming",
-    "text": "المزادات القادمة\nعرض الكل\nالمزاد التالي\nمزاد المديرية العامة للتربية والتعليم بمحافظة الظاهرة\n7 إجمالي المزادات\nالتأمين: OMR 1,000\nعرض المزاد\nادفع التأمين للمشاركة\nإضافة إلى التقويم\n\nيبدأ خلال\n\n09\nساعات\n:\n02\nدقائق\n:\n21\nثواني\nاليوم\nاثاث\n#1\nخزائن حديدية وألواح معدنية وخشبية وطاولات مدرسية (المجموعة 1)\n٥ ديسمبر، ٠٨:٠٠ م\n\nسعر البداية\n\n100\n\nالتأمين\n\n1,0"
+    "text": "المزادات القادمة\nعرض الكل\nالمزاد التالي\nمزاد المديرية العامة للتربية والتعليم بمحافظة الظاهرة\n7 إجمالي المزادات\nالتأمين: OMR 1,000\nعرض المزاد\nادفع التأمين للمشاركة\nإضافة إلى التقويم\n\nيبدأ خلال\n\n00\nساعات\n:\n31\nدقائق\n:\n17\nثواني\nاليوم\nاثاث\n#1\nخزائن حديدية وألواح معدنية وخشبية وطاولات مدرسية (المجموعة 1)\n٥ ديسمبر، ٠٨:٠٠ م\n\nسعر البداية\n\n100\n\nالتأمين\n\n1,0"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_hSdJR6bc8nkizLw9",
@@ -1038,7 +1038,7 @@
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_hSdJR6bc8nkizLw9",
-    "text": "#2\nكابلات كهربائية سميكة وأسطوانات غاز وطفايات حريق وأجهزة تلفاز وطبول (المجموعة 2)\nاخرى\nمزاد المديرية العامة للتربية والتعليم بمحافظة الظاهرة\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n٣٠٢ مشاهدات\nعرض التفاصيل"
+    "text": "#2\nكابلات كهربائية سميكة وأسطوانات غاز وطفايات حريق وأجهزة تلفاز وطبول (المجموعة 2)\nاخرى\nمزاد المديرية العامة للتربية والتعليم بمحافظة الظاهرة\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n٣٣١ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1053,7 +1053,6 @@
    "https://safqaauctions.om/auctions/evt_YZ6VZMmu6ZMJmYHZ",
    "https://safqaauctions.om/auctions/evt_hSdJR6bc8nkizLw9",
    "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-   "https://safqaauctions.om/auctions/evt_tHx28BQyP8kePeyn",
    "https://safqaauctions.om/auctions?category=ELECTRONICS",
    "https://safqaauctions.om/auctions?category=FURNITURE",
    "https://safqaauctions.om/auctions?category=OTHERS",
@@ -1061,7 +1060,6 @@
    "https://safqaauctions.om/auctions?filter=upcoming",
    "https://safqaauctions.om/auctions?status=ENDED",
    "https://safqaauctions.om/faq",
-   "https://safqaauctions.om/lot/lot_4R5Xhyk1NUY69X1E",
    "https://safqaauctions.om/lot/lot_5CaaLvGCY6SPXfYX",
    "https://safqaauctions.om/lot/lot_BDW3Qvm4kyDoLcKy",
    "https://safqaauctions.om/lot/lot_DDmV5RghxmZCCr2A",
@@ -1255,7 +1253,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/8c33ec7e-b03c-49c5-bb22-9ec056d23bda', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/7a9a78dc-7cb7-4941-a076-363a1e1f2cdf'}, 'id': '2a28de4e-ce3e-4817-b3ed-a3ba26c0fe59'}",
     "item_status": "bid",
     "min_bid": "1.0",
-    "modified_date": "Sat, 05 Dec 2026 14:52:13 GMT",
+    "modified_date": "Sat, 05 Dec 2026 23:28:45 GMT",
     "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
     "start_date": "Mon, 30 Nov 2026 20:00:00 GMT",
     "title": "{'ar': 'المجموعة رقم 17 : تمور مجففة مخصصة كأعلاف للحيوانات 1 طن ', 'en': 'Group No. 17: Dried dates intended as animal feed – 1 tons'}",
@@ -1270,7 +1268,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/c837082d-6165-4b3f-9512-df5162d19fa8', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/bb4f06ba-1a93-469d-adad-3f2be9f4eb61'}, 'id': 'c1e891f4-d428-4711-a0be-e29a12c8805f'}",
     "item_status": "bid",
     "min_bid": "1.0",
-    "modified_date": "Sat, 05 Dec 2026 14:52:15 GMT",
+    "modified_date": "Sat, 05 Dec 2026 23:28:45 GMT",
     "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
     "start_date": "Mon, 30 Nov 2026 20:00:00 GMT",
     "title": "{'ar': 'المجموعة رقم 18:  تمور مجففة مخصصة كأعلاف للحيوانات 1 طن ', 'en': 'Group No. 18: Dried dates intended as animal feed – 1 tons'}",
