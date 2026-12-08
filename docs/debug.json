@@ -1,5 +1,5 @@
 {
- "run": "2026-12-07T15:40:17.369307+04:00",
+ "run": "2026-12-08T06:08:48.514528+04:00",
  "ebid_links": 101,
  "ebid_items": 101,
  "mzadcom": {
@@ -14,24 +14,24 @@
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 47
+    "cards": 51
    }
   ],
   "apis": [
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active_organizations?is_active=1",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
    {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/active_organizations?is_active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=active&lang=ar&sort=newest&grouped=1",
+    "url": "https://www.mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=active&lang=ar&sort=newest&grouped=1",
     "items": 9
    },
    {
@@ -43,19 +43,19 @@
     "items": 0
    },
    {
+    "url": "https://www.mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=upcoming&lang=ar&sort=newest&grouped=1",
+    "items": 0
+   },
+   {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=upcoming&lang=ar&sort=newest&grouped=1",
+    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_organizations?",
+    "url": "https://www.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
@@ -67,27 +67,31 @@
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/today/auctions?limit=100",
+    "url": "https://www.mzadcom.om/services/public/api/today/auctions?limit=100",
+    "items": 1
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/about_counts",
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/auctions_chart_data/main",
+    "url": "https://www.mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/about_counts",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active/auctions?limit=100",
+    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
     "items": 10
    },
    {
-    "url": "https://mzadcom.om/services/public/api/previous/auctions?limit=100",
-    "items": 15
+    "url": "https://www.mzadcom.om/services/public/api/previous/auctions?limit=100",
+    "items": 5
    },
    {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/v2/clients",
     "items": 0
    },
    {
@@ -102,35 +106,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٥:٥٤ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٢٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٥:٥٤ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٢٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4748",
-    "text": "القادمة\nGhala\nيبدأ بعد\n08\nيوم\n19\nساعة\n14\nدقيقة\n08\nثانية\nMZAD-4748\nخردة متنوعة\nخردة نحاس\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nGhala\nيبدأ بعد\n08\nيوم\n04\nساعة\n45\nدقيقة\n39\nثانية\nMZAD-4748\nخردة متنوعة\nخردة نحاس\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4756",
-    "text": "القادمة\nSohar\nيبدأ بعد\n08\nيوم\n19\nساعة\n14\nدقيقة\n08\nثانية\nMZAD-4756\nالمواد الفائضة\nزيوت مستعملة -صحار\nمجموع المزادات\n1  \nمبلغ الضمان\n100.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nSohar\nيبدأ بعد\n08\nيوم\n04\nساعة\n45\nدقيقة\n39\nثانية\nMZAD-4756\nالمواد الفائضة\nزيوت مستعملة -صحار\nمجموع المزادات\n1  \nمبلغ الضمان\n100.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4758",
-    "text": "القادمة\nSohar\nيبدأ بعد\n08\nيوم\n19\nساعة\n14\nدقيقة\n08\nثانية\nMZAD-4758\nالمواد الفائضة\nمصفاة صناعية ومنشأة معالجة – هدم وبيع الأصول\nمجموع المزادات\n1  \nمبلغ الضمان\n100000.00\nمبلغ البدء\n800,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n800000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظها"
+    "text": "القادمة\nSohar\nيبدأ بعد\n08\nيوم\n04\nساعة\n45\nدقيقة\n39\nثانية\nMZAD-4758\nالمواد الفائضة\nمصفاة صناعية ومنشأة معالجة – هدم وبيع الأصول\nمجموع المزادات\n1  \nمبلغ الضمان\n100000.00\nمبلغ البدء\n800,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n800000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظها"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4740",
-    "text": "القادمة\nNizwa\nيبدأ بعد\n01\nيوم\n19\nساعة\n14\nدقيقة\n08\nثانية\nMZAD-4740\nخردة متنوعة\nأصول أدوات الحفر السفلي\nمجموع المزادات\n1  \nمبلغ الضمان\n500.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n09/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n10/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nNizwa\nيبدأ بعد\n01\nيوم\n04\nساعة\n45\nدقيقة\n39\nثانية\nMZAD-4740\nخردة متنوعة\nأصول أدوات الحفر السفلي\nمجموع المزادات\n1  \nمبلغ الضمان\n500.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n09/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n10/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٦:٠٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٣٤ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٦:٠٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٣٤ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +150,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٦:١٩ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٤٦ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٧-١٢-٢٠٢٦ ٠٣:٤٦:١٩ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٨-١٢-٢٠٢٦ ٠٦:١٤:٤٦ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -221,7 +225,7 @@
     "status": "A",
     "status_dis": "A",
     "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 25836, 'auction_id': 4748, 'image': 'https://mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0623_2026-00001_1_6b0fc3c0d8b58.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-02 11:13:01', 'updated_at': '2026-12-02 11:13:01'}, {'id': 25837, 'auction_id': 4748, ",
+    "images": "[{'id': 25836, 'auction_id': 4748, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0623_2026-00001_1_6b0fc3c0d8b58.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-02 11:13:01', 'updated_at': '2026-12-02 11:13:01'}, {'id': 25837, 'auction_id': 47",
     "video_file": "None",
     "video": "False",
     "total_likes": "0",
@@ -229,7 +233,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "34",
+    "total_views": "35",
     "latitude": "23.571",
     "longitude": "58.373",
     "contract_number": "None",
@@ -237,7 +241,7 @@
     "payment_amount": "1000.00",
     "auto_approval": "1",
     "is_a_group": "False",
-    "group_image": "https://mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
     "group_name": "Copper Waste",
     "group_name_ar": "خردة نحاس",
     "auctions_count": "1",
@@ -278,7 +282,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-02 11:13:01",
     "updated_at": "2026-12-02 11:13:01",
-    "server_time": "2026-12-07 15:45:42",
+    "server_time": "2026-12-08 06:14:11",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -310,8 +314,8 @@
     "downloads": "None",
     "terms": "None",
     "terms_arabic": "None",
-    "file_terms": "https://mzadcom.om/services/public/uploads/auctions/terms/terms_4756_1796622730.pdf",
-    "file_payment_terms": "https://mzadcom.om/services/public/uploads/auctions/terms/pay_terms_4756_1796622735.pdf",
+    "file_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/terms_4756_1796622730.pdf",
+    "file_payment_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_4756_1796622735.pdf",
     "enquiry": "[]",
     "package": "None",
     "group": "781",
@@ -350,7 +354,7 @@
     "status": "A",
     "status_dis": "A",
     "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 25953, 'auction_id': 4756, 'image': 'https://mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0629_2026-00001_1_6b1166b84e267.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-03 17:01:21', 'updated_at': '2026-12-03 17:01:21'}, {'id': 25954, 'auction_id': 4756, ",
+    "images": "[{'id': 25953, 'auction_id': 4756, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0629_2026-00001_1_6b1166b84e267.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-03 17:01:21', 'updated_at': '2026-12-03 17:01:21'}, {'id': 25954, 'auction_id': 47",
     "video_file": "None",
     "video": "False",
     "total_likes": "0",
@@ -366,7 +370,7 @@
     "payment_amount": "100.00",
     "auto_approval": "1",
     "is_a_group": "False",
-    "group_image": "https://mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
     "group_name": "USED OIL - SOH OSWS",
     "group_name_ar": "زيوت مستعملة",
     "auctions_count": "1",
@@ -407,7 +411,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-03 17:01:21",
     "updated_at": "2026-12-03 17:01:21",
-    "server_time": "2026-12-07 15:45:42",
+    "server_time": "2026-12-08 06:14:11",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -482,6 +486,7 @@
    "https://www.mzadcom.om/grouped-auctions/763?type=",
    "https://www.mzadcom.om/grouped-auctions/765?type=",
    "https://www.mzadcom.om/grouped-auctions/771?type=",
+   "https://www.mzadcom.om/grouped-auctions/773?type=",
    "https://www.mzadcom.om/grouped-auctions/773?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/778?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/779?type=auctions",
@@ -521,19 +526,19 @@
     "items": 0
    },
    {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
-    "items": 0
-   },
-   {
     "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   },
+   {
     "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
@@ -557,11 +562,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
+    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
     "items": 0
    },
    {
@@ -573,11 +578,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
+    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
+    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
     "items": 0
    },
    {
@@ -693,7 +698,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "12",
+    "total_views": "13",
     "latitude": "23.59760163227987",
     "longitude": "58.48325385253822",
     "contract_number": "570",
@@ -737,7 +742,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-06 10:45:32",
     "updated_at": "2026-12-06 10:45:32",
-    "server_time": "2026-12-07 15:46:29",
+    "server_time": "2026-12-08 06:14:56",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -820,7 +825,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "14",
+    "total_views": "17",
     "latitude": "23.597739275798975",
     "longitude": "58.48243846105771",
     "contract_number": "560",
@@ -864,7 +869,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-06 10:33:46",
     "updated_at": "2026-12-06 10:33:46",
-    "server_time": "2026-12-07 15:46:29",
+    "server_time": "2026-12-08 06:14:56",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -954,7 +959,7 @@
    },
    {
     "href": "https://safqaauctions.om/auctions?filter=upcoming",
-    "text": "المزادات القادمة\nعرض الكل\nالمزاد التالي\nمزاد فندق قصر البستان\n1 إجمالي المزادات\nالتأمين: OMR 1,000\nعرض المزاد\nادفع التأمين للمشاركة\nإضافة إلى التقويم\n\nيبدأ خلال\n\n02\nأيام\n:\n08\nساعات\n:\n12\nدقائق\n:\n06\nثواني\nاخرى\n#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\n٩ ديسمبر، ٠٨:٠٠ م\n\nسعر البداية\n\n100\n\nالتأمين\n\n1,000\n\nعرض التفاصيل"
+    "text": "المزادات القادمة\nعرض الكل\nالمزاد التالي\nمزاد فندق قصر البستان\n1 إجمالي المزادات\nالتأمين: OMR 1,000\nعرض المزاد\nادفع التأمين للمشاركة\nإضافة إلى التقويم\n\nيبدأ خلال\n\n01\nأيام\n:\n17\nساعات\n:\n43\nدقائق\n:\n46\nثواني\nغداً\nاخرى\n#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\n٩ ديسمبر، ٠٨:٠٠ م\n\nسعر البداية\n\n100\n\nالتأمين\n\n1,000\n\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_prBnH1zeW5mLcMBo",
@@ -978,11 +983,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_v6PhFtbcXbCoA1DY",
-    "text": "#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\nاخرى\nمزاد فندق قصر البستان\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n٢٦ مشاهدات\nعرض التفاصيل"
+    "text": "#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\nاخرى\nمزاد فندق قصر البستان\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n١٢٨ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_prBnH1zeW5mLcMBo",
-    "text": "#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\nاخرى\nمزاد فندق قصر البستان\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n٢٦ مشاهدات\nعرض التفاصيل"
+    "text": "#1\nالمجموعة #1 مجموعة من الخردة والانابيب المعدنية\nاخرى\nمزاد فندق قصر البستان\nالسعر الافتتاحي\nالحد الأدنى للزيادة: ١٠ ر.ع\n١٠٠ ر.ع\n0\n١٢٨ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1050,7 +1055,7 @@
   "pages": [
    {
     "url": "https://mazad.om/auctions",
-    "cards": 432
+    "cards": 406
    },
    {
     "url": "https://mazad.om/",
@@ -1058,7 +1063,7 @@
    },
    {
     "url": "https://mazad.om/auctions?cat=Real%20Estate&view=1",
-    "cards": 19
+    "cards": 20
    },
    {
     "url": "https://mazad.om/auctions?cat=Cars&view=1",
@@ -1070,7 +1075,7 @@
    },
    {
     "url": "https://mazad.om/auctions?cat=Animals&view=1",
-    "cards": 345
+    "cards": 318
    }
   ],
   "apis": [
@@ -1080,7 +1085,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=null",
-    "items": 422
+    "items": 396
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -1100,7 +1105,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Real%20Estate",
-    "items": 9
+    "items": 10
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -1124,7 +1129,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Animals",
-    "items": 335
+    "items": 308
    }
   ],
   "raw_cards": [
@@ -1191,37 +1196,37 @@
   ],
   "json_full": [
    {
-    "code": "ABM-1-70",
-    "current_price": "300.0",
-    "end_date": "Mon, 07 Dec 2026 11:49:00 GMT",
+    "code": "RCA-32-17",
+    "current_price": "95.0",
+    "end_date": "Wed, 09 Dec 2026 05:00:00 GMT",
     "extension_period": "120",
-    "id": "0685e412-1877-4b03-9f1e-ab9c84569007",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/71180aa2-a42c-4f14-b861-0d2150bac5d1', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/48fc5bc9-9da5-47ce-9117-e1bd4aef297d'}, 'id': '4ceb4596-51c6-45c2-9876-14bba81d06d3'}",
+    "id": "f0d524d7-d92f-42ac-b098-61495535d838",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/8c33ec7e-b03c-49c5-bb22-9ec056d23bda', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/7a9a78dc-7cb7-4941-a076-363a1e1f2cdf'}, 'id': '2a28de4e-ce3e-4817-b3ed-a3ba26c0fe59'}",
     "item_status": "bid",
-    "min_bid": "10.0",
-    "modified_date": "Mon, 07 Dec 2026 15:48:26 GMT",
-    "owner_title": "{'ar': 'شركة البركة - الحيوانات ', 'en': 'Al-Baraka Company - Animals'}",
-    "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': 'الرقم 70 : بقر حلوب هولندي - انثى - 251806', 'en': 'Number 70: Dutch dairy cow - female - 251806'}",
-    "total_bids": "25"
+    "min_bid": "1.0",
+    "modified_date": "Tue, 08 Dec 2026 06:15:30 GMT",
+    "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
+    "start_date": "Mon, 30 Nov 2026 20:00:00 GMT",
+    "title": "{'ar': 'المجموعة رقم 17 : تمور مجففة مخصصة كأعلاف للحيوانات 1 طن ', 'en': 'Group No. 17: Dried dates intended as animal feed – 1 tons'}",
+    "total_bids": "6"
    },
    {
-    "code": "ABM-1-71",
-    "current_price": "260.0",
-    "end_date": "Mon, 07 Dec 2026 11:50:00 GMT",
+    "code": "RCA-32-18",
+    "current_price": "94.0",
+    "end_date": "Wed, 09 Dec 2026 05:06:00 GMT",
     "extension_period": "120",
-    "id": "6178db59-4f7f-46ac-a20b-d8bea83e270e",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/105e944f-d518-443c-9e7d-0413251acbab', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/e0e58ba1-d876-45b4-910e-d8faf63c50a5'}, 'id': 'f251d3f6-e79e-4767-b5e6-c3f37e8e77fe'}",
+    "id": "a8da69ad-bca4-4f19-8f89-5002bc8d0d30",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/c837082d-6165-4b3f-9512-df5162d19fa8', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/bb4f06ba-1a93-469d-adad-3f2be9f4eb61'}, 'id': 'c1e891f4-d428-4711-a0be-e29a12c8805f'}",
     "item_status": "bid",
-    "min_bid": "10.0",
-    "modified_date": "Mon, 07 Dec 2026 15:48:24 GMT",
-    "owner_title": "{'ar': 'شركة البركة - الحيوانات ', 'en': 'Al-Baraka Company - Animals'}",
-    "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': 'الرقم 71 : بقر حلوب هولندي - انثى - 252817', 'en': 'Number 71: Dutch dairy cow - female - 252817'}",
-    "total_bids": "21"
+    "min_bid": "1.0",
+    "modified_date": "Tue, 08 Dec 2026 06:15:30 GMT",
+    "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
+    "start_date": "Mon, 30 Nov 2026 20:00:00 GMT",
+    "title": "{'ar': 'المجموعة رقم 18:  تمور مجففة مخصصة كأعلاف للحيوانات 1 طن ', 'en': 'Group No. 18: Dried dates intended as animal feed – 1 tons'}",
+    "total_bids": "5"
    }
   ],
-  "items": 426,
+  "items": 400,
   "anchors_sample": [
    "https://apps.apple.com/om/app/mazad-oman/id6471911518?l=ar",
    "https://mazad.om/",
@@ -1251,7 +1256,7 @@
    "https://www.facebook.com/mazad.oman1",
    "https://www.instagram.com/mazad.oman/?hl=en"
   ],
-  "json_items": 426
+  "json_items": 400
  },
  "bidproc": {
   "pages": [
@@ -1266,11 +1271,11 @@
   ],
   "apis": [
    {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
     "items": 0
    },
    {
-    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
@@ -1322,22 +1327,49 @@
   "pages": [
    {
     "url": "https://www.muscatauction.com/",
-    "cards": 1
+    "cards": 7
    }
   ],
   "apis": [],
   "raw_cards": [
    {
-    "href": "https://support.google.com/websearch/answer/86640",
-    "text": "تظهر هذه الصفحة عند اكتشاف Google تلقائيًا لطلبات واردة من شبكة الكمبيوتر الخاصة بك والتي يتضح أنها تنتهك بنود الخدمة. وينتهي الحظر بعد توقف هذه الطلبات مباشرة. في أثناء ذلك، يتيح لك حل اختبار CAPTCHA أعلاه متابعة استخدام خدماتنا.ربما تم إرسال حركة البيانات هذه من خلال برنامج ضار أو مكون إضافي أو نص برمجي يرسل طلبات تلقائية. إذا كنت تشارك اتصال الش"
+    "href": "https://www.blogger.com/",
+    "text": "لم يتم العثور على المدونة الإلكترونية\n\nلم يتم العثور على المدونة التي كنت تبحث عنها. فإذا كنت مالكًا لهذه المدونة، فيرجى تسجيل الدخول.\n\n‏انتقال إلى Blogger\nتعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج\n© 1999 – 2026 Google\nبنود الخدمة الخصوصية سياسة المحتوى"
+   },
+   {
+    "href": "https://www.blogger.com/go/helpcenter",
+    "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
+   },
+   {
+    "href": "https://www.blogger.com/go/discuss",
+    "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
+   },
+   {
+    "href": "https://www.blogger.com/go/tutorials",
+    "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
+   },
+   {
+    "href": "https://www.blogger.com/go/buzz",
+    "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
+   },
+   {
+    "href": "https://www.blogger.com/go/devapi",
+    "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    }
   ],
   "json_full": [],
   "items": 0,
   "anchors_sample": [
-   "https://support.google.com/websearch/answer/86640",
-   "https://www.google.com/policies/terms/",
-   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgRA7KDIGLK92tgGIi1l41Q84MAXa6G4mkgk4jb2bMei38qpjr7B1dLaz8yN6tKXwA0banqGuWdunqsyAnJSWgFDYJL10ZOUm7qJ3AE#"
+   "https://www.blogger.com/",
+   "https://www.blogger.com/go/buzz",
+   "https://www.blogger.com/go/contentpolicy",
+   "https://www.blogger.com/go/devapi",
+   "https://www.blogger.com/go/devforum",
+   "https://www.blogger.com/go/discuss",
+   "https://www.blogger.com/go/helpcenter",
+   "https://www.blogger.com/go/privacy",
+   "https://www.blogger.com/go/terms",
+   "https://www.blogger.com/go/tutorials"
   ],
   "json_items": 0
  }
