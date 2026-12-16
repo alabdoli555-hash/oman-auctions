@@ -1,7 +1,7 @@
 {
- "run": "2026-12-15T16:44:44.319115+04:00",
- "ebid_links": 120,
- "ebid_items": 120,
+ "run": "2026-12-16T10:36:55.093689+04:00",
+ "ebid_links": 116,
+ "ebid_items": 116,
  "mzadcom": {
   "pages": [
    {
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 45
+    "cards": 49
    }
   ],
   "apis": [
@@ -23,11 +23,11 @@
     "items": 0
    },
    {
-    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
@@ -68,19 +68,19 @@
    },
    {
     "url": "https://www.mzadcom.om/services/public/api/today/auctions?limit=100",
-    "items": 0
+    "items": 2
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
+    "items": 11
    },
    {
     "url": "https://www.mzadcom.om/services/public/api/about_counts",
-    "items": 0
+    "items": 9
    },
    {
     "url": "https://www.mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
-   },
-   {
-    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
-    "items": 8
    },
    {
     "url": "https://www.mzadcom.om/services/public/api/previous/auctions?limit=100",
@@ -88,6 +88,10 @@
    },
    {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/v2/clients",
     "items": 0
    },
    {
@@ -102,35 +106,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥٠:٥٦ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:٠٢ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥٠:٥٦ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:٠٢ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4769",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n11\nيوم\n18\nساعة\n09\nدقيقة\n06\nثانية\nMZAD-4769\nالمواد الفائضة\nمصنع ثلج\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n1,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n1000\nتاريخ البدء\n27/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n28/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nsinaw\nيبدأ بعد\n11\nيوم\n00\nساعة\n16\nدقيقة\n00\nثانية\nMZAD-4769\nالمواد الفائضة\nمصنع ثلج\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n1,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n1000\nتاريخ البدء\n27/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n28/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4775",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n06\nيوم\n18\nساعة\n09\nدقيقة\n06\nثانية\nMZAD-4775\nالمواد الفائضة\nمصنع الأسفلت 1\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n80,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n80000\nتاريخ البدء\n22/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n23/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nsinaw\nيبدأ بعد\n06\nيوم\n00\nساعة\n16\nدقيقة\n00\nثانية\nMZAD-4775\nالمواد الفائضة\nمصنع الأسفلت 1\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n80,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n80000\nتاريخ البدء\n22/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n23/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4777",
+    "text": "القادمة\nSinaw\nيبدأ بعد\n05\nيوم\n00\nساعة\n16\nدقيقة\n00\nثانية\nMZAD-4777\nالمواد الفائضة\nمصنع الخرسانة الجاهزة\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n100,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100000\nتاريخ البدء\n21/12/2026\nالأثنين\n11:00 AM\nتاريخ الإنتهاء\n22/12/2026\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4776",
-    "text": "القادمة\nAl khoud\nيبدأ بعد\n04\nيوم\n18\nساعة\n09\nدقيقة\n06\nثانية\nMZAD-4776\nتحف\nآثاث مستعمل\nمجموع المزادات\n1  \nمبلغ الضمان\n50.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n20/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n21/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4748",
-    "text": "القادمة\nGhala\nيبدأ بعد\n00\nيوم\n18\nساعة\n09\nدقيقة\n06\nثانية\nMZAD-4748\nخردة متنوعة\nخردة نحاس\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n5,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n5000\nتاريخ البدء\n16/12/2026\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n17/12/2026\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nAl khoud\nيبدأ بعد\n04\nيوم\n00\nساعة\n16\nدقيقة\n00\nثانية\nMZAD-4776\nتحف\nآثاث مستعمل\nمجموع المزادات\n1  \nمبلغ الضمان\n50.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n20/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n21/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥١:٠٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:١٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥١:٠٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:١٣ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +150,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥١:٢١ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:٢٧ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٥-١٢-٢٠٢٦ ٠٤:٥١:٢١ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٦-١٢-٢٠٢٦ ١٠:٤٤:٢٧ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -158,7 +162,7 @@
    },
    {
     "href": "https://www.mzadcom.om/sellers",
-    "text": "الترتيب حسب\nالبائعين\nكل\n9\nتحف\n1\nالمواد الفائضة\n5\nخردة متنوعة\n3"
+    "text": "الترتيب حسب\nالبائعين\nكل\n10\nتحف\n1\nالمواد الفائضة\n6\nخردة متنوعة\n3"
    }
   ],
   "json_full": [
@@ -229,7 +233,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "11",
+    "total_views": "14",
     "latitude": "None",
     "longitude": "None",
     "contract_number": "None",
@@ -278,7 +282,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-15 08:33:03",
     "updated_at": "2026-12-15 08:33:03",
-    "server_time": "2026-12-15 16:50:44",
+    "server_time": "2026-12-16 10:43:50",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -358,7 +362,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "2",
+    "total_views": "8",
     "latitude": "None",
     "longitude": "None",
     "contract_number": "None",
@@ -407,7 +411,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-15 14:41:56",
     "updated_at": "2026-12-15 14:41:56",
-    "server_time": "2026-12-15 16:50:44",
+    "server_time": "2026-12-16 10:43:50",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -421,11 +425,11 @@
     "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
    }
   ],
-  "items": 20,
+  "items": 21,
   "direct_api": [
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 15
+    "items": 16
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
@@ -433,7 +437,7 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 15
+    "items": 16
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
@@ -462,10 +466,10 @@
    "https://www.mzadcom.om/auction-details/4761",
    "https://www.mzadcom.om/auction-details/4762",
    "https://www.mzadcom.om/auction-details/4763",
-   "https://www.mzadcom.om/auction-details/4764",
    "https://www.mzadcom.om/auction-details/4769",
    "https://www.mzadcom.om/auction-details/4775",
    "https://www.mzadcom.om/auction-details/4776",
+   "https://www.mzadcom.om/auction-details/4777",
    "https://www.mzadcom.om/auctions?cat=real_estate",
    "https://www.mzadcom.om/auctions?sec=main&type=previous",
    "https://www.mzadcom.om/auctions?type=active&limit=9",
@@ -498,7 +502,7 @@
    "tel:+96892970111",
    "tel:+96894370339"
   ],
-  "json_items": 20
+  "json_items": 21
  },
  "rop": {
   "pages": [
@@ -508,7 +512,7 @@
    },
    {
     "url": "https://rop.mzadcom.om/",
-    "cards": 33
+    "cards": 36
    }
   ],
   "apis": [
@@ -518,6 +522,10 @@
    },
    {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -534,10 +542,6 @@
    },
    {
     "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -569,16 +573,16 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
-    "items": 0
-   },
-   {
     "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
     "items": 0
    },
    {
+    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
+    "items": 2
+   },
+   {
     "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
-    "items": 0
+    "items": 2
    },
    {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
@@ -592,15 +596,15 @@
   "raw_cards": [
    {
     "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 19ساعة : 10دقيقة : 14ثانية\nمبلغ الضمان: 10"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 1ساعة : 16دقيقة : 53ثانية\nمبلغ الضمان: 100"
    },
    {
     "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 19ساعة : 10دقيقة : 14ثانية\nمبلغ الضمان: 10"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 1ساعة : 16دقيقة : 53ثانية\nمبلغ الضمان: 100"
    },
    {
     "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 19ساعة : 10دقيقة : 14ثانية\nمبلغ الضمان: 10"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 5 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n00 : 00 : 00 : 00\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\nمجموعة حديد سكراب - السيب\n السيب\nرقم المزاد : MZAD2987\n0يوم : 1ساعة : 16دقيقة : 53ثانية\nمبلغ الضمان: 100"
    },
    {
     "href": "https://rop.mzadcom.om/auc-calendar",
@@ -609,6 +613,18 @@
    {
     "href": "",
     "text": "الطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?is_end=1",
+    "text": "2\nتنتهي قريبا\nعرض المزيد \nمجموعة حديد سكراب - السيب\n175  ر.ع\n0يوم\n1ساعة\n16دقيقة\n51ثانية\n638بطارية مستخدمة مختلفة الاحجام - السيب\n1,810  ر.ع\n0يوم\n0ساعة\n16دقيقة\n51ثانية"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auction-details/2987",
+    "text": "مجموعة حديد سكراب - السيب\n175  ر.ع\n0يوم\n1ساعة\n16دقيقة\n51ثانية"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auction-details/2985",
+    "text": "638بطارية مستخدمة مختلفة الاحجام - السيب\n1,810  ر.ع\n0يوم\n0ساعة\n16دقيقة\n51ثانية"
    },
    {
     "href": "https://rop.mzadcom.om/auctions?sec=main&category=1",
@@ -620,18 +636,6 @@
    },
    {
     "href": "https://rop.mzadcom.om/auctions?sec=main&category=3",
-    "text": "0\nالمعثورات\n5\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=4",
-    "text": "0\nالمعثورات\n5\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=5",
-    "text": "0\nالمعثورات\n5\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   },
-   {
-    "href": "https://rop.mzadcom.om/category-list",
     "text": "0\nالمعثورات\n5\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
    }
   ],
@@ -705,7 +709,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "22",
+    "total_views": "23",
     "latitude": "23.57386178169346",
     "longitude": "58.138740543870206",
     "contract_number": "575",
@@ -749,7 +753,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-13 10:27:11",
     "updated_at": "2026-12-13 10:27:11",
-    "server_time": "2026-12-15 16:52:45",
+    "server_time": "2026-12-16 10:44:38",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -795,10 +799,10 @@
     "guarantee_amount": "100.00",
     "visit_amount": "0.00",
     "is_visit_active": "True",
-    "current_amount": "160",
+    "current_amount": "175",
     "bid_increment": "5",
     "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "2",
+    "bid_count": "5",
     "start_date": "2026-12-15 12:00:00",
     "start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 PM'}",
     "end_date": "2026-12-16 12:02:00",
@@ -832,7 +836,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "22",
+    "total_views": "24",
     "latitude": "23.576963876812425",
     "longitude": "58.290407718729114",
     "contract_number": "578",
@@ -844,7 +848,7 @@
     "group_name": "Scrap metal lot - Al Seeb",
     "group_name_ar": "مجموعة حديد سكراب - السيب",
     "auctions_count": "1",
-    "registartion_status": "open",
+    "registartion_status": "closed",
     "my_rank": "None",
     "days_remaining": "0",
     "winner": "{'service_charge': 2, 'vat_service_charge': 0, 'item_amount_vat': 0, 'total_amount': 0, 'invoice_sequence': ''}",
@@ -876,7 +880,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-13 10:26:28",
     "updated_at": "2026-12-13 10:26:28",
-    "server_time": "2026-12-15 16:52:45",
+    "server_time": "2026-12-16 10:44:38",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -908,7 +912,10 @@
    "https://rop.mzadcom.om/",
    "https://rop.mzadcom.om/about",
    "https://rop.mzadcom.om/auc-calendar",
+   "https://rop.mzadcom.om/auction-details/2985",
+   "https://rop.mzadcom.om/auction-details/2987",
    "https://rop.mzadcom.om/auctions",
+   "https://rop.mzadcom.om/auctions?is_end=1",
    "https://rop.mzadcom.om/auctions?sec=main&category=1",
    "https://rop.mzadcom.om/auctions?sec=main&category=2",
    "https://rop.mzadcom.om/auctions?sec=main&category=3",
@@ -988,11 +995,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*•*\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*••\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*•*\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*••\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1057,7 +1064,7 @@
   "pages": [
    {
     "url": "https://mazad.om/auctions",
-    "cards": 244
+    "cards": 314
    },
    {
     "url": "https://mazad.om/",
@@ -1069,7 +1076,7 @@
    },
    {
     "url": "https://mazad.om/auctions?cat=Cars&view=1",
-    "cards": 12
+    "cards": 82
    },
    {
     "url": "https://mazad.om/auctions?cat=Various%20Items&view=1",
@@ -1087,7 +1094,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=null",
-    "items": 234
+    "items": 304
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -1099,7 +1106,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/home?limit=4",
-    "items": 18
+    "items": 21
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -1115,7 +1122,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Cars",
-    "items": 1
+    "items": 72
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -1198,37 +1205,37 @@
   ],
   "json_full": [
    {
-    "code": "MAFWR-22-256",
-    "current_price": "190.0",
-    "end_date": "Tue, 15 Dec 2026 12:53:00 GMT",
+    "code": "NK-1-3",
+    "current_price": "300.0",
+    "end_date": "Thu, 17 Dec 2026 06:00:00 GMT",
     "extension_period": "120",
-    "id": "d1f05bcc-cbb1-4037-bcf7-c4e8441d4308",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/0c79a0d3-6920-423f-a4be-f18ac6a46eaa', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/b0b14be4-17f5-4d5c-bf75-45ea521ae98c'}, 'id': '5ff94be1-f1b9-41ce-b12b-600a69422ccd'}",
+    "id": "3fec9ca7-d8bf-4ab0-befc-ce72f6df2da9",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/e85f61fb-2deb-4499-b0ad-b84af207d422', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/488e2edf-a27e-4b6e-b2f5-5ef2468be584'}, 'id': 'ac5b5e7b-01ed-4aa3-96ca-00ccb03ed0a8'}",
     "item_status": "bid",
-    "min_bid": "5.0",
-    "modified_date": "Tue, 15 Dec 2026 16:53:05 GMT",
-    "owner_title": "{'ar': 'وزارة الثروة الزراعية والسمكية وموارد المياه', 'en': 'Ministry of Agricultural Wealth, Fisheries and Water Resources'}",
-    "start_date": "Sat, 12 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': ' رقم 256:  ضأن بالغ - انثى - سلالة الضأن العُماني ،رقم الحيوان 34194   (بهلاء - قريات)', 'en': ' No. 256: Adult DAHN – Omani sheep breed, animal ID 34194 (Bahla – Qurayyat)'}",
-    "total_bids": "36"
+    "min_bid": "100.0",
+    "modified_date": "Wed, 16 Dec 2026 10:46:30 GMT",
+    "owner_title": "{'ar': 'مجموعة نبيل الكندي ', 'en': 'Nabil Al-Kindi Group'}",
+    "start_date": "Tue, 15 Dec 2026 20:00:00 GMT",
+    "title": "{'ar': 'الرقم 3 : تويوتا باص', 'en': 'NO3: Toyota Bus'}",
+    "total_bids": "2"
    },
    {
-    "code": "MAFWR-23-2",
-    "current_price": "10.0",
-    "end_date": "Mon, 21 Dec 2026 06:03:00 GMT",
+    "code": "RCA-34-1",
+    "current_price": "100.0",
+    "end_date": "Wed, 23 Dec 2026 05:00:00 GMT",
     "extension_period": "120",
-    "id": "9a8a12b7-da0c-43eb-8c64-addc4997dd68",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/27fa7a15-518f-467a-ac80-abd256c7eaf6', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/8a1052a6-2426-49fd-86eb-a4315453f82e'}, 'id': '30f1029d-0941-4c8f-9950-b910b3d22382'}",
+    "id": "f4474e70-f37a-4e0d-8ba3-e3751a57fff1",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/30a945b6-b34c-40a8-8957-ec7f7ce3e307', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/16c61228-d144-43d0-9093-f06706762621'}, 'id': 'b3883c8b-ea81-432c-b9d1-ae00c0dc4544'}",
     "item_status": "open",
-    "min_bid": "5.0",
-    "modified_date": "Tue, 15 Dec 2026 16:50:57 GMT",
-    "owner_title": "{'ar': 'وزارة الثروة الزراعية والسمكية وموارد المياه', 'en': 'Ministry of Agricultural Wealth, Fisheries and Water Resources'}",
+    "min_bid": "100.0",
+    "modified_date": "Wed, 16 Dec 2026 10:46:24 GMT",
+    "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
     "start_date": "Sat, 19 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': 'الرقم 2: ماعز جبالي - بالغة - ذكر - رقم الحيوان 31391 - محافظة جنوب الباطنة - ولاية بركاء - الرميس', 'en': 'No. 2: Mountain Goat (Jabali) – Adult – Male – Animal ID 31391 – South Al Batinah Governorate – Barka Wilayat – Al Rumais'}",
+    "title": "{'ar': 'الرقم 1 : نيسان مكسيما', 'en': 'Number 1: Nissan Maxima'}",
     "total_bids": "0"
    }
   ],
-  "items": 238,
+  "items": 308,
   "anchors_sample": [
    "https://apps.apple.com/om/app/mazad-oman/id6471911518?l=ar",
    "https://mazad.om/",
@@ -1258,7 +1265,7 @@
    "https://www.facebook.com/mazad.oman1",
    "https://www.instagram.com/mazad.oman/?hl=en"
   ],
-  "json_items": 238
+  "json_items": 308
  },
  "bidproc": {
   "pages": [
