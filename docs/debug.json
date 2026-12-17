@@ -1,5 +1,5 @@
 {
- "run": "2026-12-17T22:30:35.407884+04:00",
+ "run": "2026-12-18T02:50:51.190494+04:00",
  "ebid_links": 0,
  "ebid_items": 0,
  "mzadcom": {
@@ -46,23 +46,479 @@
   "pages": [
    {
     "url": "https://rop.mzadcom.om/auctions",
-    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rop.mzadcom.om/auctions\", waiting until \"domcontentloaded\"\n"
+    "cards": 6
    },
    {
     "url": "https://rop.mzadcom.om/",
-    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rop.mzadcom.om/\", waiting until \"domcontentloaded\"\n"
+    "cards": 1457
    }
   ],
-  "apis": [],
-  "raw_cards": [],
-  "json_full": [],
-  "items": 0,
-  "api_errors": [
-   "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=100&page=1&lang= HTTPSConnectionPool(host='rop.mzadcom.om', port=443): Max re",
-   "https://rop.mzadcom.om/services/public/api/all_auctions?type=upcoming&limit=100&page=1&lan HTTPSConnectionPool(host='rop.mzadcom.om', port=443): Max re"
+  "apis": [
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=30&page=1&lang=ar",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/upcoming/auctions?limit=10",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/previous/auctions?limit=10",
+    "items": 10
+   }
   ],
-  "anchors_sample": [],
-  "json_items": 0
+  "raw_cards": [
+   {
+    "href": "https://rop.mzadcom.om/",
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 0 المزادات\nلاتوجد مزادات حاليا\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيسي\n\nالطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3\n\ninfo@rop.mzadcom.om\nالعنوان\n\n© 2026 مزادكم. جميع الحقوق محفوظة.\n\nسياسة الخصوصية\n|\nش"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions",
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 0 المزادات\nلاتوجد مزادات حاليا\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيسي\n\nالطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3\n\ninfo@rop.mzadcom.om\nالعنوان\n\n© 2026 مزادكم. جميع الحقوق محفوظة.\n\nسياسة الخصوصية\n|\nش"
+   },
+   {
+    "href": "https://rop.mzadcom.om/comp-registration",
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 0 المزادات\nلاتوجد مزادات حاليا\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيسي\n\nالطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3\n\ninfo@rop.mzadcom.om\nالعنوان\n\n© 2026 مزادكم. جميع الحقوق محفوظة.\n\nسياسة الخصوصية\n|\nش"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auc-calendar",
+    "text": "عن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيسي\n\nالطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3\n\ninfo@rop.mzadcom.om\nالعنوان"
+   },
+   {
+    "href": "",
+    "text": "يظهر 0 المزادات\nلاتوجد مزادات حاليا"
+   },
+   {
+    "href": "",
+    "text": "الطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?sec=main&category=1",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?sec=main&category=2",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?sec=main&category=3",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?sec=main&category=4",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   },
+   {
+    "href": "https://rop.mzadcom.om/auctions?sec=main&category=5",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   },
+   {
+    "href": "https://rop.mzadcom.om/category-list",
+    "text": "0\nالمعثورات\n0\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+   }
+  ],
+  "json_full": [
+   {
+    "id": "2095",
+    "meeting": "None",
+    "auction_number": "MZAD2095",
+    "category": "5",
+    "categoryDetails": "{'id': 5, 'category_name': 'Oil', 'category_name_ar': 'زيت', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1736841614_oil.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': None, 'created_at': '2024-12-01T12:52:09.000000Z', 'updated_at': '2025-01-14T08:",
+    "organization": "1",
+    "organizationDetails": "{'id': 1, 'organization_name': 'ROP', 'organization_name_ar': 'ROP', 'file_organization_image': 'rop.png', 'description': 'Oman Royal Police', 'description_ar': 'Oman Royal Police', 'terms': None, 'is_client': 1, 'client_type': None, 'contact_number': None, 'focal_point_name': None, 'user': 2, 'crea",
+    "has_auto_bidding": "0",
+    "order": "0",
+    "title": "16 drums of used oil — Al Buraimi",
+    "title_ar": "16برميل زيوت مستهلكة - البريمي",
+    "description": "None",
+    "description_ar": "None",
+    "details": "None",
+    "downloads": "None",
+    "terms": "None",
+    "terms_arabic": "None",
+    "file_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/terms_2095_1778495650.pdf",
+    "file_payment_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_2095_1778495654.pdf",
+    "enquiry": "None",
+    "package": "None",
+    "group": "378",
+    "group_info": "{'id': 378, 'is_auto_refunded': 1, 'request_id': None, 'organization': 1, 'collection_type': 1, 'has_auto_bidding': 0, 'group_name': '16 drums of used oil — Al Buraimi', 'project_code': '89/2026', 'group_status': 'N', 'group_name_ar': '16برميل زيوت مستهلكة - البريمي', 'sector_id': None, 'actual_star",
+    "phone_number": "",
+    "mask": "None",
+    "class": "A",
+    "start_amount": "170",
+    "target_amount_ind": "171.00",
+    "guarantee_amount": "0.00",
+    "visit_amount": "None",
+    "is_visit_active": "False",
+    "current_amount": "245",
+    "bid_increment": "5",
+    "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
+    "bid_count": "15",
+    "start_date": "2026-05-14 08:00:00",
+    "start_date_ar": "{'day': 'Thursday', 'date': '14/05/2026', 'time': '08:00:00 AM'}",
+    "end_date": "2026-05-14 14:00:00",
+    "end_date_ar": "{'day': 'Thursday', 'date': '14/05/2026', 'time': '02:00:00 PM'}",
+    "start_date_formatted": "14-05-2026 08:00:00",
+    "end_date_formatted": "14-05-2026 14:00:00",
+    "reg_start_date": "2026-05-11 10:00:00",
+    "reg_end_date": "2026-05-14 13:00:00",
+    "reg_start_date_formatted": "11-05-2026 10:00:00",
+    "reg_start_date_ar": "{'day': 'Monday', 'date': '11/05/2026', 'time': '10:00:00 AM'}",
+    "reg_end_date_formatted": "14-05-2026 13:00:00",
+    "reg_end_date_ar": "{'day': 'Thursday', 'date': '14/05/2026', 'time': '01:00:00 PM'}",
+    "is_grouped": "0",
+    "is_grouped_enroll": "0",
+    "enroll_close_date": "2026-05-11T04:00:00.000000Z",
+    "is_featured": "1",
+    "is_direct_sale": "0",
+    "is_zakath": "0",
+    "is_vehicle": "None",
+    "vehicle_info": "None",
+    "vat": "",
+    "status": "E",
+    "status_dis": "E",
+    "status_label": "{'status': 'E', 'en': 'Expired', 'ar': 'منتهي', 'dt': '2026-05-14 14:00:00'}",
+    "images": "[{'id': 6693, 'auction_id': 2095, 'image': 'https://rop.mzadcom.om/services/public/uploads/auctions/original/2095_1_1778495631.jpg', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-05-11 14:33:51', 'updated_at': '2026-05-11 14:33:51'}]",
+    "main_image": "https://rop.mzadcom.om/services/public/uploads/auctions/original/2095_1_1778495631.jpg",
+    "video_file": "None",
+    "video": "False",
+    "total_likes": "0",
+    "total_wishlist": "0",
+    "auction_liked": "False",
+    "auction_wishlisted": "False",
+    "calendar": "False",
+    "total_views": "18",
+    "latitude": "None",
+    "longitude": "None",
+    "contract_number": "408",
+    "payment_type": "Both",
+    "payment_amount": "0.00",
+    "auto_approval": "0",
+    "is_a_group": "False",
+    "group_image": "https://rop.mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_name": "16 drums of used oil — Al Buraimi",
+    "group_name_ar": "16برميل زيوت مستهلكة - البريمي",
+    "auctions_count": "1",
+    "registartion_status": "closed",
+    "my_rank": "None",
+    "days_remaining": "0",
+    "winner": "{'id': 45003, 'user_id': 175, 'is_staff': 0, 'enroll_number': '175378', 'auction_id': 2095, 'bid_amount': 245, 'winner': 1, 'is_notification_sent': 1, 'name': 'شركة البيئة الخضراء العالمية', 'username': 'abulala', 'email': 'mohteshamabulala@gmail.com', 'mobile': '97074888', 'country_code': '+968', '",
+    "winner_file": "False",
+    "location": "Al Buraimi",
+    "location_ar": "البريمي",
+    "is_enrolled": "False",
+    "is_enroll_requested": "False",
+    "is_visit_initiated": "True",
+    "visit_status": "",
+    "first_auction_id": "None",
+    "invoice": "None",
+    "client_name": "None",
+    "bank_name": "None",
+    "bank_account": "None",
+    "inv_amount_words": "None",
+    "inv_title": "None",
+    "inv_remarks": "None",
+    "file_additional_information": "False",
+    "client_paid_amount": "0",
+    "approve_status": "NU",
+    "rejected_date": "None",
+    "approved_by": "None",
+    "approved_date": "None",
+    "target_amount": "171.00",
+    "auto_bid_increment": "0",
+    "enabled_auto_bidding": "False",
+    "file_approved_doc": "False",
+    "file_reauction_doc": "False",
+    "created_at": "2026-05-11 14:32:43",
+    "updated_at": "2026-05-11 14:32:43",
+    "server_time": "2026-12-18 02:51:46",
+    "is_vat_included": "0",
+    "is_service_charge_included": "0",
+    "is_service_charge_vat_included": "0",
+    "withdraw_status": "None",
+    "withdrawn_amount_client": "0",
+    "participants": "[]",
+    "location_id": "64",
+    "loc_info": "{'id': 64, 'name': 'Al Buraimi', 'name_ar': 'البريمي', 'latitude': '', 'longitude': '', 'department': 4, 'created_at': None, 'updated_at': '2025-01-28T05:23:31.000000Z'}",
+    "department_id": "4",
+    "dep_info": "{'id': 4, 'name': 'Al Buraimi Governorate Police Headquarter', 'name_ar': 'قيادة شرطة محافظة البريمي', 'region': 'Al Buraimi Governorate', 'region_ar': 'محافظة البريمي', 'deleted': 0, 'created_at': '2024-12-16T12:02:16.000000Z', 'updated_at': '2025-01-15T06:14:41.000000Z'}",
+    "no_of_days": "None",
+    "sub_division_id": "1"
+   },
+   {
+    "id": "2097",
+    "meeting": "None",
+    "auction_number": "MZAD2097",
+    "category": "2",
+    "categoryDetails": "{'id': 2, 'category_name': 'Mixed scrap', 'category_name_ar': 'خردة متنوعة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1736841698_mixed_scrap.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': 0, 'created_at': '2024-12-01T12:52:09.000000Z', 'updated",
+    "organization": "1",
+    "organizationDetails": "{'id': 1, 'organization_name': 'ROP', 'organization_name_ar': 'ROP', 'file_organization_image': 'rop.png', 'description': 'Oman Royal Police', 'description_ar': 'Oman Royal Police', 'terms': None, 'is_client': 1, 'client_type': None, 'contact_number': None, 'focal_point_name': None, 'user': 2, 'crea",
+    "has_auto_bidding": "0",
+    "order": "0",
+    "title": "65 batteries and a set of spare parts — Al Seeb",
+    "title_ar": "65 بطارية ومجموعة قطع غيار - السيب",
+    "description": "None",
+    "description_ar": "None",
+    "details": "None",
+    "downloads": "None",
+    "terms": "None",
+    "terms_arabic": "None",
+    "file_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/terms_2097_1778496104.pdf",
+    "file_payment_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_2097_1778496110.pdf",
+    "enquiry": "None",
+    "package": "None",
+    "group": "380",
+    "group_info": "{'id': 380, 'is_auto_refunded': 1, 'request_id': None, 'organization': 1, 'collection_type': 1, 'has_auto_bidding': 0, 'group_name': '65 batteries and a set of spare parts — Al Seeb', 'project_code': '90/2026', 'group_status': 'N', 'group_name_ar': '65 بطارية ومجموعة قطع غيار - السيب', 'sector_id': ",
+    "phone_number": "",
+    "mask": "None",
+    "class": "A",
+    "start_amount": "150",
+    "target_amount_ind": "151.00",
+    "guarantee_amount": "50.00",
+    "visit_amount": "None",
+    "is_visit_active": "False",
+    "current_amount": "410",
+    "bid_increment": "5",
+    "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
+    "bid_count": "50",
+    "start_date": "2026-05-13 12:00:00",
+    "start_date_ar": "{'day': 'Wednesday', 'date': '13/05/2026', 'time': '12:00:00 PM'}",
+    "end_date": "2026-05-14 12:00:00",
+    "end_date_ar": "{'day': 'Thursday', 'date': '14/05/2026', 'time': '12:00:00 PM'}",
+    "start_date_formatted": "13-05-2026 12:00:00",
+    "end_date_formatted": "14-05-2026 12:00:00",
+    "reg_start_date": "2026-05-11 10:00:00",
+    "reg_end_date": "2026-05-14 11:00:00",
+    "reg_start_date_formatted": "11-05-2026 10:00:00",
+    "reg_start_date_ar": "{'day': 'Monday', 'date': '11/05/2026', 'time': '10:00:00 AM'}",
+    "reg_end_date_formatted": "14-05-2026 11:00:00",
+    "reg_end_date_ar": "{'day': 'Thursday', 'date': '14/05/2026', 'time': '11:00:00 AM'}",
+    "is_grouped": "0",
+    "is_grouped_enroll": "0",
+    "enroll_close_date": "2026-05-10T08:00:00.000000Z",
+    "is_featured": "1",
+    "is_direct_sale": "0",
+    "is_zakath": "0",
+    "is_vehicle": "0",
+    "vehicle_info": "None",
+    "vat": "",
+    "status": "E",
+    "status_dis": "E",
+    "status_label": "{'status': 'E', 'en': 'Expired', 'ar': 'منتهي', 'dt': '2026-05-14 12:00:00'}",
+    "images": "[{'id': 6695, 'auction_id': 2097, 'image': 'https://rop.mzadcom.om/services/public/uploads/auctions/original/2097_1_1778496087.jpg', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-05-11 14:41:27', 'updated_at': '2026-05-11 14:41:27'}, {'id': 6696, 'auction_id': 2097, 'image': 'https://ro",
+    "main_image": "https://rop.mzadcom.om/services/public/uploads/auctions/original/2097_1_1778496087.jpg",
+    "video_file": "None",
+    "video": "False",
+    "total_likes": "1",
+    "total_wishlist": "0",
+    "auction_liked": "False",
+    "auction_wishlisted": "False",
+    "calendar": "False",
+    "total_views": "44",
+    "latitude": "23.576460344471855, 58.135176632222866 + 23.573832226613753",
+    "longitude": "58.13876202016077",
+    "contract_number": "406",
+    "payment_type": "Both",
+    "payment_amount": "50.00",
+    "auto_approval": "0",
+    "is_a_group": "False",
+    "group_image": "https://rop.mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_name": "65 batteries and a set of spare parts — Al Seeb",
+    "group_name_ar": "65 بطارية ومجموعة قطع غيار - السيب",
+    "auctions_count": "1",
+    "registartion_status": "closed",
+    "my_rank": "None",
+    "days_remaining": "0",
+    "winner": "{'id': 44991, 'user_id': 543, 'is_staff': 0, 'enroll_number': '543380', 'auction_id': 2097, 'bid_amount': 410, 'winner': 1, 'is_notification_sent': 1, 'name': 'مشاريع الذهلي المتحدة ش م م', 'username': 'syed', 'email': 'Syed-2011@hotmail.com', 'mobile': '99451141', 'country_code': '+968', 'wallet_am",
+    "winner_file": "False",
+    "location": "Seeb",
+    "location_ar": "السيب",
+    "is_enrolled": "False",
+    "is_enroll_requested": "False",
+    "is_visit_initiated": "True",
+    "visit_status": "",
+    "first_auction_id": "None",
+    "invoice": "None",
+    "client_name": "None",
+    "bank_name": "None",
+    "bank_account": "None",
+    "inv_amount_words": "None",
+    "inv_title": "None",
+    "inv_remarks": "None",
+    "file_additional_information": "False",
+    "client_paid_amount": "0",
+    "approve_status": "NU",
+    "rejected_date": "None",
+    "approved_by": "None",
+    "approved_date": "None",
+    "target_amount": "151.00",
+    "auto_bid_increment": "0",
+    "enabled_auto_bidding": "False",
+    "file_approved_doc": "False",
+    "file_reauction_doc": "False",
+    "created_at": "2026-05-11 14:40:44",
+    "updated_at": "2026-05-11 14:40:44",
+    "server_time": "2026-12-18 02:51:46",
+    "is_vat_included": "0",
+    "is_service_charge_included": "0",
+    "is_service_charge_vat_included": "0",
+    "withdraw_status": "None",
+    "withdrawn_amount_client": "0",
+    "participants": "[]",
+    "location_id": "5",
+    "loc_info": "{'id': 5, 'name': 'Seeb', 'name_ar': 'السيب', 'latitude': '23.6821956', 'longitude': '58.1843842', 'department': 1, 'created_at': '2024-12-16T17:28:08.000000Z', 'updated_at': '2024-12-16T17:28:08.000000Z'}",
+    "department_id": "1",
+    "dep_info": "{'id': 1, 'name': 'Muscat Governorate Police Headquarter', 'name_ar': 'قيادة شرطة محافظة مسقط', 'region': 'Muscat Governorate ', 'region_ar': 'محافظة مسقط', 'deleted': 0, 'created_at': '2024-12-16T11:43:15.000000Z', 'updated_at': '2024-12-16T16:40:55.000000Z'}",
+    "no_of_days": "None",
+    "sub_division_id": "16"
+   }
+  ],
+  "items": 10,
+  "direct_api": [
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=100&page=1&lang=ar",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=upcoming&limit=100&page=1&lang=ar",
+    "items": 0
+   }
+  ],
+  "anchors_sample": [
+   "https://apps.apple.com/qa/app/mzadcom/id6754008508",
+   "https://play.google.com/store/apps/details?id=com.mzadcom.mzadcom",
+   "https://rop.mzadcom.om/",
+   "https://rop.mzadcom.om/about",
+   "https://rop.mzadcom.om/auc-calendar",
+   "https://rop.mzadcom.om/auction-details/2022",
+   "https://rop.mzadcom.om/auction-details/2023",
+   "https://rop.mzadcom.om/auction-details/2029",
+   "https://rop.mzadcom.om/auction-details/2030",
+   "https://rop.mzadcom.om/auction-details/2031",
+   "https://rop.mzadcom.om/auction-details/2032",
+   "https://rop.mzadcom.om/auction-details/2093",
+   "https://rop.mzadcom.om/auction-details/2094",
+   "https://rop.mzadcom.om/auction-details/2095",
+   "https://rop.mzadcom.om/auction-details/2097",
+   "https://rop.mzadcom.om/auctions",
+   "https://rop.mzadcom.om/auctions?sec=main&category=1",
+   "https://rop.mzadcom.om/auctions?sec=main&category=2",
+   "https://rop.mzadcom.om/auctions?sec=main&category=3",
+   "https://rop.mzadcom.om/auctions?sec=main&category=4",
+   "https://rop.mzadcom.om/auctions?sec=main&category=5",
+   "https://rop.mzadcom.om/auctions?sec=main&type=previous",
+   "https://rop.mzadcom.om/category-list",
+   "https://rop.mzadcom.om/comp-registration",
+   "https://rop.mzadcom.om/contact",
+   "https://rop.mzadcom.om/grouped-auctions/100?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/101?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/102?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/103?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/104?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/105?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/106?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/107?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/108?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/109?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/110?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/111?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/112?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/113?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/114?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/115?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/116?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/117?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/118?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/119?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/120?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/122?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/123?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/124?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/125?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/126?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/127?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/128?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/129?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/130?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/131?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/132?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/133?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/134?type=previous",
+   "https://rop.mzadcom.om/grouped-auctions/135?type=previous"
+  ],
+  "json_items": 10
  },
  "safqa": {
   "pages": [
@@ -72,7 +528,7 @@
    },
    {
     "url": "https://safqaauctions.om/auctions",
-    "cards": 45
+    "cards": 42
    }
   ],
   "apis": [],
@@ -119,11 +575,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*•*\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•*•*\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -135,7 +591,6 @@
    "https://play.google.com/store/apps/details?id=com.safqa.auctions",
    "https://safqaauctions.om/",
    "https://safqaauctions.om/auctions",
-   "https://safqaauctions.om/auctions/evt_YZ6VZMmu6ZMJmYHZ",
    "https://safqaauctions.om/auctions/evt_hSdJR6bc8nkizLw9",
    "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
    "https://safqaauctions.om/auctions/evt_prBnH1zeW5mLcMBo",
@@ -145,7 +600,6 @@
    "https://safqaauctions.om/auctions?category=VEHICLES",
    "https://safqaauctions.om/auctions?status=ENDED",
    "https://safqaauctions.om/faq",
-   "https://safqaauctions.om/lot/lot_5CaaLvGCY6SPXfYX",
    "https://safqaauctions.om/lot/lot_BDW3Qvm4kyDoLcKy",
    "https://safqaauctions.om/lot/lot_DDmV5RghxmZCCr2A",
    "https://safqaauctions.om/lot/lot_EFCCpRxMHVRNsJhX",
@@ -335,7 +789,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/1b80c877-032b-4be7-951f-35435b756e25', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/b89e0d41-531b-4d77-9135-3d4a0355933c'}, 'id': 'cfd58bb8-7a43-4dcd-8f43-eff8bc4c537f'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Thu, 17 Dec 2026 22:34:00 GMT",
+    "modified_date": "Fri, 18 Dec 2026 02:21:27 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1: أرض سكني تجاري ،  ولاية محضة / ردة صاع ، مساحة 550 متر مربع - رقم القطعة :526', 'en': 'NO1: Residential & Commercial Land – 550 sqm – Plot No. 526 – Wilayat Mahdah – Raddat Sa’a.'}",
@@ -350,7 +804,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/19840cc4-f133-4464-9a8d-4ac0d5d033bd', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/4d7bb32d-f647-4b4a-b751-bdb94dceff6f'}, 'id': '805ef3a5-c0bc-4aef-a40b-cc39720018cc'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Thu, 17 Dec 2026 22:34:00 GMT",
+    "modified_date": "Fri, 18 Dec 2026 02:21:27 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم2: أرض وادي صاع / محضة - زراعية - رقم القطعة 34 - المساحة 46,569م', 'en': 'NO2: Agricultural Land – 46,569 sqm – Plot No. 34 – Wilayat Mahdah – Wadi Sa’a.'}",
@@ -414,15 +868,15 @@
     "items": 0
    },
    {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
     "items": 0
    },
    {
     "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i6!2i39!3i27!1m4!1m3!1i6!2i39!3i28!1m4!1m3!1i6!2i40!3i27!1m4!1m3!1i6!2i41!3i27!1m4!1m3!1i6!2i42!3i27!1m4!1m3!1i6!2i43!3i27!1m4!1m3!1i6!2i40!3i28!1m4!1m3!1i6",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
