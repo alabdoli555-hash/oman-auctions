@@ -1,56 +1,20 @@
 {
- "run": "2026-12-17T04:12:14.837111+04:00",
- "ebid_links": 0,
- "ebid_items": 0,
+ "run": "2026-12-17T09:58:36.685093+04:00",
+ "ebid_links": 127,
+ "ebid_items": 127,
  "mzadcom": {
   "pages": [
    {
     "url": "https://www.mzadcom.om/auctions?sec=main&type=active",
-    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    "cards": 14
    },
    {
     "url": "https://www.mzadcom.om/auctions?sec=main&type=upcoming",
-    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
-   },
-   {
-    "url": "https://www.mzadcom.om/?type=auctions",
-    "error": "Page.goto: Navigation to \"https://www.mzadcom.om/?type=auctions\" is interrupted by another navigation to \"https://www.mzadcom.om/auctions?sec=main&type=upcoming\"\nCall log:\n  - navigating to \"https://w"
-   }
-  ],
-  "apis": [],
-  "raw_cards": [],
-  "json_full": [],
-  "items": 0,
-  "direct_api": [
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
-    "items": 0
-   }
-  ],
-  "anchors_sample": [],
-  "json_items": 0
- },
- "rop": {
-  "pages": [
-   {
-    "url": "https://rop.mzadcom.om/auctions",
     "cards": 5
    },
    {
-    "url": "https://rop.mzadcom.om/",
-    "cards": 24
+    "url": "https://www.mzadcom.om/?type=auctions",
+    "cards": 48
    }
   ],
   "apis": [
@@ -59,19 +23,19 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "url": "https://www.mzadcom.om/services/public/api/active_organizations?is_active=1",
     "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=active&lang=ar&sort=newest&grouped=1",
+    "items": 9
    },
    {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
@@ -79,47 +43,55 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=30&page=1&lang=ar",
-    "items": 2
+    "url": "https://www.mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=upcoming&lang=ar&sort=newest&grouped=1",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active_organizations?",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/about_counts",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/auctions_chart_data/main",
+    "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
+    "items": 7
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/today/auctions?limit=100",
+    "items": 10
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/previous/auctions?limit=100",
+    "items": 15
    },
    {
     "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
+    "url": "https://www.mzadcom.om/services/public/api/v2/clients",
     "items": 0
    },
    {
@@ -133,16 +105,505 @@
   ],
   "raw_cards": [
    {
+    "href": "https://www.mzadcom.om/",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:٠٠ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "https://www.mzadcom.om/auc-calendar",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:٠٠ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4769",
+    "text": "القادمة\nsinaw\nيبدأ بعد\n10\nيوم\n00\nساعة\n53\nدقيقة\n02\nثانية\nMZAD-4769\nالمواد الفائضة\nمصنع ثلج\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n1,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n1000\nتاريخ البدء\n27/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n28/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4775",
+    "text": "القادمة\nsinaw\nيبدأ بعد\n05\nيوم\n00\nساعة\n53\nدقيقة\n02\nثانية\nMZAD-4775\nالمواد الفائضة\nمصنع الأسفلت 1\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n80,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n80000\nتاريخ البدء\n22/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n23/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4777",
+    "text": "القادمة\nSinaw\nيبدأ بعد\n04\nيوم\n00\nساعة\n53\nدقيقة\n01\nثانية\nMZAD-4777\nالمواد الفائضة\nمصنع الخرسانة الجاهزة\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n100,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100000\nتاريخ البدء\n21/12/2026\nالأثنين\n11:00 AM\nتاريخ الإنتهاء\n22/12/2026\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4776",
+    "text": "القادمة\nAl khoud\nيبدأ بعد\n03\nيوم\n00\nساعة\n53\nدقيقة\n01\nثانية\nMZAD-4776\nتحف\nآثاث مستعمل\nمجموع المزادات\n1  \nمبلغ الضمان\n50.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n20/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n21/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:١١ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "https://www.mzadcom.om/auc-calendar",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:١١ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "http://dgitcom.com/",
+    "text": "© 2026 مزادكم. جميع الحقوق محفوظة. مُشغّل بواسطة digitcom\n\nسياسة الخصوصية\n|\nشروط الخدمة"
+   },
+   {
+    "href": "",
+    "text": "الطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3"
+   },
+   {
+    "href": "",
+    "text": "المناقصات والعقود (+968 92 788 822)"
+   },
+   {
+    "href": "https://www.mzadcom.om/",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:٢٤ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "https://www.mzadcom.om/auc-calendar",
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n١٧-١٢-٢٠٢٦ ١٠:٠٧:٢٤ ص\nتسجيل الدخول"
+   },
+   {
+    "href": "https://www.mzadcom.om/auctions?cat=real_estate",
+    "text": "العقار\n\nتوفر المزادات العقارية طريقة شفافة وفعالة لشراء وبيع العقارات، مما يتيح تقديم عطاءات تنافسية وقيمة سوقية عادلة في عملية منظمة ومحددة زمنياً\n\nمزيد من التفاصيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/sellers",
+    "text": "الترتيب حسب\nالبائعين\nكل\n8\nتحف\n1\nالمواد الفائضة\n6\nخردة متنوعة\n1"
+   }
+  ],
+  "json_full": [
+   {
+    "client_check": "None",
+    "can_show_amts": "None",
+    "id": "4769",
+    "auction_number": "MZAD4769",
+    "category": "5",
+    "categoryDetails": "{'id': 5, 'category_name': 'Surplus', 'category_name_ar': 'المواد الفائضة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1659523655_surplus_materials.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': None, 'created_at': '2022-04-27T15:07:14.000000Z', ",
+    "organization": "2",
+    "organizationDetails": "{'id': 2, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Mzadcom Smart Auction LLC', 'organization_name_ar': 'Mzadcom', 'file_organization_image': 'mzadcom_smart_auction_solutions_llc_20240910122844.jpg', 'description': 'Mzadcom', 'description_ar': 'Mzadcom', 'terms': 'null', 'is_client",
+    "has_auto_bidding": "0",
+    "order": "0",
+    "title": "ICE PLANT",
+    "title_ar": "مصنع ثلج",
+    "description": "ICE PLANT",
+    "description_ar": "مصنع ثلج",
+    "details": "None",
+    "downloads": "None",
+    "terms": "None",
+    "terms_arabic": "None",
+    "file_terms": "False",
+    "file_payment_terms": "False",
+    "enquiry": "[]",
+    "package": "None",
+    "group": "788",
+    "group_info": "{'id': 788, 'organization': 2, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/MZD/P0681/2026', 'group_name': 'ICE PLANT', 'group_name_ar': 'مصنع ثلج', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-27', 'expected_end_date': '2026-12-28', 'image': 'MZ_MZD_P0681",
+    "phone_number": "None",
+    "mask": "None",
+    "class": "D",
+    "start_amount": "1000.0",
+    "visit_amount": "None",
+    "is_visit_active": "True",
+    "current_amount": "1000.0",
+    "bid_increment": "50.0",
+    "increment_numbers": "['50', '100', '150', '200']",
+    "bid_count": "0",
+    "start_date": "2026-12-27 11:00:00",
+    "start_date_ar": "{'day': 'Sunday', 'date': '27/12/2026', 'time': '11:00:00 AM'}",
+    "end_date": "2026-12-28 11:00:00",
+    "end_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '11:00:00 AM'}",
+    "start_date_formatted": "27-12-2026 11:00:00",
+    "end_date_formatted": "28-12-2026 11:00:00",
+    "reg_start_date": "2026-12-15 00:00:00",
+    "reg_end_date": "2026-12-28 10:00:00",
+    "reg_start_date_formatted": "15-12-2026 00:00:00",
+    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
+    "reg_end_date_formatted": "28-12-2026 10:00:00",
+    "reg_end_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '10:00:00 AM'}",
+    "is_grouped": "0",
+    "is_grouped_enroll": "0",
+    "enroll_close_date": "2026-12-24T07:00:00.000000Z",
+    "is_featured": "0",
+    "is_direct_sale": "0",
+    "is_zakath": "0",
+    "is_vehicle": "0",
+    "vehicle_info": "None",
+    "vat": "5",
+    "status": "A",
+    "status_dis": "A",
+    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
+    "images": "[{'id': 26496, 'auction_id': 4769, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0681_2026-00001_1_6b20c0071b504.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-15 08:33:03', 'updated_at': '2026-12-15 08:33:03'}, {'id': 26497, 'auction_id': 47",
+    "video_file": "None",
+    "video": "False",
+    "total_likes": "0",
+    "total_wishlist": "0",
+    "auction_liked": "False",
+    "auction_wishlisted": "False",
+    "calendar": "False",
+    "total_views": "20",
+    "latitude": "None",
+    "longitude": "None",
+    "contract_number": "None",
+    "payment_type": "[\"1\",\"2\",\"3\"]",
+    "payment_amount": "1000.00",
+    "auto_approval": "1",
+    "is_a_group": "False",
+    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_name": "ICE PLANT",
+    "group_name_ar": "مصنع ثلج",
+    "auctions_count": "1",
+    "registartion_status": "open",
+    "my_rank": "None",
+    "days_remaining": "10",
+    "winner": "[]",
+    "winner_file": "False",
+    "location": "sinaw",
+    "location_ar": "سناو",
+    "is_enrolled": "False",
+    "is_enroll_requested": "False",
+    "is_visit_initiated": "True",
+    "visit_status": "",
+    "first_auction_id": "None",
+    "guarantee_amount": "1000.00",
+    "invoice": "None",
+    "attributes": "[]",
+    "invoice_date": "None",
+    "client_name": "None",
+    "bank_name": "None",
+    "bank_account": "None",
+    "approval_remarks": "None",
+    "inv_amount_words": "None",
+    "inv_title": "None",
+    "inv_remarks": "None",
+    "file_additional_information": "False",
+    "client_paid_amount": "0",
+    "approve_status": "NU",
+    "finance_approved": "0",
+    "rejected_date": "None",
+    "approved_by": "None",
+    "approved_date": "None",
+    "target_amount": "0",
+    "auto_bid_increment": "0",
+    "enabled_auto_bidding": "False",
+    "file_approved_doc": "False",
+    "file_reauction_doc": "False",
+    "created_at": "2026-12-15 08:33:03",
+    "updated_at": "2026-12-15 08:33:03",
+    "server_time": "2026-12-17 10:06:48",
+    "is_vat_included": "1",
+    "is_service_charge_included": "0",
+    "is_service_charge_vat_included": "0",
+    "withdraw_status": "None",
+    "withdrawn_amount_client": "0",
+    "participants": "[]",
+    "client_payments": "None",
+    "has_client_payment_completed": "None",
+    "has_wallet_deduction_completed": "None",
+    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
+    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
+   },
+   {
+    "client_check": "None",
+    "can_show_amts": "None",
+    "id": "4775",
+    "auction_number": "MZAD4775",
+    "category": "5",
+    "categoryDetails": "{'id': 5, 'category_name': 'Surplus', 'category_name_ar': 'المواد الفائضة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1659523655_surplus_materials.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': None, 'created_at': '2022-04-27T15:07:14.000000Z', ",
+    "organization": "2",
+    "organizationDetails": "{'id': 2, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Mzadcom Smart Auction LLC', 'organization_name_ar': 'Mzadcom', 'file_organization_image': 'mzadcom_smart_auction_solutions_llc_20240910122844.jpg', 'description': 'Mzadcom', 'description_ar': 'Mzadcom', 'terms': 'null', 'is_client",
+    "has_auto_bidding": "0",
+    "order": "0",
+    "title": "Asphalt Plant",
+    "title_ar": "مصنع الأسفلت 1",
+    "description": "Asphalt Plant",
+    "description_ar": "مصنع الأسفلت 1",
+    "details": "None",
+    "downloads": "None",
+    "terms": "None",
+    "terms_arabic": "None",
+    "file_terms": "False",
+    "file_payment_terms": "False",
+    "enquiry": "[]",
+    "package": "None",
+    "group": "790",
+    "group_info": "{'id': 790, 'organization': 2, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/MZD/P0699/2026', 'group_name': 'Asphalt Plant 1', 'group_name_ar': 'مصنع الأسفلت 1', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-22', 'expected_end_date': '2026-12-23', 'image': '",
+    "phone_number": "None",
+    "mask": "None",
+    "class": "D",
+    "start_amount": "80000.0",
+    "visit_amount": "None",
+    "is_visit_active": "True",
+    "current_amount": "80000.0",
+    "bid_increment": "50.0",
+    "increment_numbers": "['50', '100', '150', '200']",
+    "bid_count": "0",
+    "start_date": "2026-12-22 11:00:00",
+    "start_date_ar": "{'day': 'Tuesday', 'date': '22/12/2026', 'time': '11:00:00 AM'}",
+    "end_date": "2026-12-23 11:00:00",
+    "end_date_ar": "{'day': 'Wednesday', 'date': '23/12/2026', 'time': '11:00:00 AM'}",
+    "start_date_formatted": "22-12-2026 11:00:00",
+    "end_date_formatted": "23-12-2026 11:00:00",
+    "reg_start_date": "2026-12-15 00:00:00",
+    "reg_end_date": "2026-12-23 10:00:00",
+    "reg_start_date_formatted": "15-12-2026 00:00:00",
+    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
+    "reg_end_date_formatted": "23-12-2026 10:00:00",
+    "reg_end_date_ar": "{'day': 'Wednesday', 'date': '23/12/2026', 'time': '10:00:00 AM'}",
+    "is_grouped": "0",
+    "is_grouped_enroll": "0",
+    "enroll_close_date": "2026-12-19T07:00:00.000000Z",
+    "is_featured": "0",
+    "is_direct_sale": "0",
+    "is_zakath": "0",
+    "is_vehicle": "0",
+    "vehicle_info": "None",
+    "vat": "5",
+    "status": "A",
+    "status_dis": "A",
+    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
+    "images": "[{'id': 26559, 'auction_id': 4775, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0699_2026-00001_1_6b210f56d6a3b.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-15 14:41:56', 'updated_at': '2026-12-15 14:41:56'}, {'id': 26560, 'auction_id': 47",
+    "video_file": "None",
+    "video": "False",
+    "total_likes": "0",
+    "total_wishlist": "0",
+    "auction_liked": "False",
+    "auction_wishlisted": "False",
+    "calendar": "False",
+    "total_views": "15",
+    "latitude": "None",
+    "longitude": "None",
+    "contract_number": "None",
+    "payment_type": "[\"1\",\"2\",\"3\"]",
+    "payment_amount": "20000.00",
+    "auto_approval": "1",
+    "is_a_group": "False",
+    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_name": "Asphalt Plant 1",
+    "group_name_ar": "مصنع الأسفلت 1",
+    "auctions_count": "1",
+    "registartion_status": "open",
+    "my_rank": "None",
+    "days_remaining": "5",
+    "winner": "[]",
+    "winner_file": "False",
+    "location": "sinaw",
+    "location_ar": "سناو",
+    "is_enrolled": "False",
+    "is_enroll_requested": "False",
+    "is_visit_initiated": "True",
+    "visit_status": "",
+    "first_auction_id": "None",
+    "guarantee_amount": "20000.00",
+    "invoice": "None",
+    "attributes": "[]",
+    "invoice_date": "None",
+    "client_name": "None",
+    "bank_name": "None",
+    "bank_account": "None",
+    "approval_remarks": "None",
+    "inv_amount_words": "None",
+    "inv_title": "None",
+    "inv_remarks": "None",
+    "file_additional_information": "False",
+    "client_paid_amount": "0",
+    "approve_status": "NU",
+    "finance_approved": "0",
+    "rejected_date": "None",
+    "approved_by": "None",
+    "approved_date": "None",
+    "target_amount": "0",
+    "auto_bid_increment": "0",
+    "enabled_auto_bidding": "False",
+    "file_approved_doc": "False",
+    "file_reauction_doc": "False",
+    "created_at": "2026-12-15 14:41:56",
+    "updated_at": "2026-12-15 14:41:56",
+    "server_time": "2026-12-17 10:06:48",
+    "is_vat_included": "1",
+    "is_service_charge_included": "0",
+    "is_service_charge_vat_included": "0",
+    "withdraw_status": "None",
+    "withdrawn_amount_client": "0",
+    "participants": "[]",
+    "client_payments": "None",
+    "has_client_payment_completed": "None",
+    "has_wallet_deduction_completed": "None",
+    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
+    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
+   }
+  ],
+  "items": 19,
+  "direct_api": [
+   {
+    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
+    "items": 14
+   },
+   {
+    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
+    "items": 0
+   },
+   {
+    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
+    "items": 14
+   },
+   {
+    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
+    "items": 0
+   }
+  ],
+  "anchors_sample": [
+   "http://dgitcom.com/",
+   "https://apps.apple.com/qa/app/mzadcom/id6754008508",
+   "https://mzadcom.sa/",
+   "https://play.google.com/store/apps/details?id=com.mzadcom.mzadcom",
+   "https://www.facebook.com/share/16gjCgFWas/?mibextid=wwXIfr",
+   "https://www.instagram.com/mzadcomom",
+   "https://www.mzadcom.om/",
+   "https://www.mzadcom.om/about",
+   "https://www.mzadcom.om/auc-calendar",
+   "https://www.mzadcom.om/auction-details/4741",
+   "https://www.mzadcom.om/auction-details/4748",
+   "https://www.mzadcom.om/auction-details/4756",
+   "https://www.mzadcom.om/auction-details/4757",
+   "https://www.mzadcom.om/auction-details/4758",
+   "https://www.mzadcom.om/auction-details/4759",
+   "https://www.mzadcom.om/auction-details/4760",
+   "https://www.mzadcom.om/auction-details/4761",
+   "https://www.mzadcom.om/auction-details/4762",
+   "https://www.mzadcom.om/auction-details/4763",
+   "https://www.mzadcom.om/auction-details/4769",
+   "https://www.mzadcom.om/auction-details/4775",
+   "https://www.mzadcom.om/auction-details/4776",
+   "https://www.mzadcom.om/auction-details/4777",
+   "https://www.mzadcom.om/auctions?cat=real_estate",
+   "https://www.mzadcom.om/auctions?sec=main&type=previous",
+   "https://www.mzadcom.om/auctions?type=active&limit=9",
+   "https://www.mzadcom.om/contact",
+   "https://www.mzadcom.om/delivery-policy",
+   "https://www.mzadcom.om/faqs",
+   "https://www.mzadcom.om/grouped-auctions/744?type=",
+   "https://www.mzadcom.om/grouped-auctions/745?type=",
+   "https://www.mzadcom.om/grouped-auctions/751?type=",
+   "https://www.mzadcom.om/grouped-auctions/752?type=",
+   "https://www.mzadcom.om/grouped-auctions/759?type=",
+   "https://www.mzadcom.om/grouped-auctions/760?type=",
+   "https://www.mzadcom.om/grouped-auctions/763?type=",
+   "https://www.mzadcom.om/grouped-auctions/765?type=",
+   "https://www.mzadcom.om/grouped-auctions/771?type=",
+   "https://www.mzadcom.om/grouped-auctions/773?type=",
+   "https://www.mzadcom.om/grouped-auctions/778?type=",
+   "https://www.mzadcom.om/grouped-auctions/779?type=",
+   "https://www.mzadcom.om/grouped-auctions/787?type=",
+   "https://www.mzadcom.om/grouped-auctions/787?type=auctions",
+   "https://www.mzadcom.om/login",
+   "https://www.mzadcom.om/map",
+   "https://www.mzadcom.om/privacy-policy",
+   "https://www.mzadcom.om/register",
+   "https://www.mzadcom.om/sellers",
+   "https://www.mzadcom.om/terms-and-conditions",
+   "https://www.mzadcom.om/terms-of-service",
+   "https://x.com/mzadcomom?s=11",
+   "mailto:info@mzadcom.om",
+   "tel:+96892788822",
+   "tel:+96892970111",
+   "tel:+96894370339"
+  ],
+  "json_items": 19
+ },
+ "rop": {
+  "pages": [
+   {
+    "url": "https://rop.mzadcom.om/auctions",
+    "cards": 5
+   },
+   {
+    "url": "https://rop.mzadcom.om/",
+    "cards": 27
+   }
+  ],
+  "apis": [
+   {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=30&page=1&lang=ar",
+    "items": 2
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "items": 0
+   },
+   {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
+    "items": 2
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
+    "items": 2
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "items": 0
+   }
+  ],
+  "raw_cards": [
+   {
     "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 6ساعة : 49دقيقة : 0ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 7ساعة"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 0ساعة : 54دقيقة : 14ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n205\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 1ساع"
    },
    {
     "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 6ساعة : 49دقيقة : 0ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 7ساعة"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 0ساعة : 54دقيقة : 14ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n205\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 1ساع"
    },
    {
     "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 6ساعة : 49دقيقة : 0ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n200\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 7ساعة"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 2 المزادات\nمعدات ومواد غير صالحة - السيب\n السيب\nرقم المزاد : MZAD2988\n0يوم : 0ساعة : 54دقيقة : 14ثانية\nمبلغ الضمان: 200 ر.ع\nادفع الآن\nN/A\n205\nر.ع\nعرض التفاصيل\n المزايدة الآن\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n السيب\nرقم المزاد : MZAD2984\n0يوم : 1ساع"
    },
    {
     "href": "https://rop.mzadcom.om/auc-calendar",
@@ -154,27 +615,27 @@
    },
    {
     "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n2\nالمزادات القادمة\n0\nالمزادات السابقة\n2241\nالمزادات\n2243\nمباشر\n0\nنشط\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\nرقم المزاد : MZAD5500\n150 ر.ع\n قائمة المزادات\n"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n2\nتنتهي قريبا\nعرض المزيد \n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n170  ر.ع\n0يوم\n1ساعة\n54دقيقة\n12ثانية\nمعدات ومواد غير صالحة - السيب\n205  ر.ع\n0يوم\n0ساعة\n54دقيقة\n12ثانية\n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات"
    },
    {
     "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n2\nالمزادات القادمة\n0\nالمزادات السابقة\n2241\nالمزادات\n2243\nمباشر\n0\nنشط\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\nرقم المزاد : MZAD5500\n150 ر.ع\n قائمة المزادات\n"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n2\nتنتهي قريبا\nعرض المزيد \n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n170  ر.ع\n0يوم\n1ساعة\n54دقيقة\n12ثانية\nمعدات ومواد غير صالحة - السيب\n205  ر.ع\n0يوم\n0ساعة\n54دقيقة\n12ثانية\n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات"
    },
    {
     "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n2\nالمزادات القادمة\n0\nالمزادات السابقة\n2241\nالمزادات\n2243\nمباشر\n0\nنشط\n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\nرقم المزاد : MZAD5500\n150 ر.ع\n قائمة المزادات\n"
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n2\nتنتهي قريبا\nعرض المزيد \n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n170  ر.ع\n0يوم\n1ساعة\n54دقيقة\n12ثانية\nمعدات ومواد غير صالحة - السيب\n205  ر.ع\n0يوم\n0ساعة\n54دقيقة\n12ثانية\n0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات"
    },
    {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=1",
-    "text": "0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+    "href": "https://rop.mzadcom.om/auctions?is_end=1",
+    "text": "2\nتنتهي قريبا\nعرض المزيد \n100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n170  ر.ع\n0يوم\n1ساعة\n54دقيقة\n12ثانية\nمعدات ومواد غير صالحة - السيب\n205  ر.ع\n0يوم\n0ساعة\n54دقيقة\n12ثانية"
    },
    {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=2",
-    "text": "0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+    "href": "https://rop.mzadcom.om/auction-details/2984",
+    "text": "100براميل فارغة وعدد 70 راديترات المنيوم - السيب\n170  ر.ع\n0يوم\n1ساعة\n54دقيقة\n12ثانية"
    },
    {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=3",
-    "text": "0\nالمعثورات\n2\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
+    "href": "https://rop.mzadcom.om/auction-details/2988",
+    "text": "معدات ومواد غير صالحة - السيب\n205  ر.ع\n0يوم\n0ساعة\n54دقيقة\n12ثانية"
    }
   ],
   "json_full": [
@@ -210,10 +671,10 @@
     "guarantee_amount": "200.00",
     "visit_amount": "0.00",
     "is_visit_active": "True",
-    "current_amount": "200",
+    "current_amount": "205",
     "bid_increment": "5",
     "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "0",
+    "bid_count": "1",
     "start_date": "2026-12-16 11:00:00",
     "start_date_ar": "{'day': 'Wednesday', 'date': '16/12/2026', 'time': '11:00:00 AM'}",
     "end_date": "2026-12-17 11:02:00",
@@ -247,7 +708,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "26",
+    "total_views": "27",
     "latitude": "23.57386178169346",
     "longitude": "58.138740543870206",
     "contract_number": "575",
@@ -259,7 +720,7 @@
     "group_name": "Unsuitable equipment and materials - Al Seeb",
     "group_name_ar": "معدات ومواد غير صالحة - السيب",
     "auctions_count": "1",
-    "registartion_status": "open",
+    "registartion_status": "closed",
     "my_rank": "None",
     "days_remaining": "0",
     "winner": "{'service_charge': 2, 'vat_service_charge': 0, 'item_amount_vat': 0, 'total_amount': 0, 'invoice_sequence': ''}",
@@ -291,7 +752,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-13 10:27:11",
     "updated_at": "2026-12-13 10:27:11",
-    "server_time": "2026-12-17 04:12:48",
+    "server_time": "2026-12-17 10:07:34",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -337,10 +798,10 @@
     "guarantee_amount": "50.00",
     "visit_amount": "0.00",
     "is_visit_active": "True",
-    "current_amount": "150",
+    "current_amount": "170",
     "bid_increment": "5",
     "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "0",
+    "bid_count": "4",
     "start_date": "2026-12-16 12:00:00",
     "start_date_ar": "{'day': 'Wednesday', 'date': '16/12/2026', 'time': '12:00:00 PM'}",
     "end_date": "2026-12-17 12:02:00",
@@ -374,7 +835,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "11",
+    "total_views": "13",
     "latitude": "23.576963876812425",
     "longitude": "58.290407718729114",
     "contract_number": "577",
@@ -386,7 +847,7 @@
     "group_name": "100 empty barrels and 70 aluminum radiators - Al-Seeb",
     "group_name_ar": "100براميل فارغة وعدد 70 راديترات المنيوم - السيب",
     "auctions_count": "1",
-    "registartion_status": "open",
+    "registartion_status": "closed",
     "my_rank": "None",
     "days_remaining": "0",
     "winner": "{'service_charge': 2, 'vat_service_charge': 0, 'item_amount_vat': 0, 'total_amount': 0, 'invoice_sequence': ''}",
@@ -418,7 +879,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-13 10:20:15",
     "updated_at": "2026-12-13 10:20:15",
-    "server_time": "2026-12-17 04:12:48",
+    "server_time": "2026-12-17 10:07:34",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -450,7 +911,10 @@
    "https://rop.mzadcom.om/",
    "https://rop.mzadcom.om/about",
    "https://rop.mzadcom.om/auc-calendar",
+   "https://rop.mzadcom.om/auction-details/2984",
+   "https://rop.mzadcom.om/auction-details/2988",
    "https://rop.mzadcom.om/auctions",
+   "https://rop.mzadcom.om/auctions?is_end=1",
    "https://rop.mzadcom.om/auctions?sec=main&category=1",
    "https://rop.mzadcom.om/auctions?sec=main&category=2",
    "https://rop.mzadcom.om/auctions?sec=main&category=3",
@@ -527,11 +991,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•**•\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•**•\n22\n٥٧٤ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -595,7 +1059,7 @@
   "pages": [
    {
     "url": "https://mazad.om/auctions",
-    "cards": 314
+    "cards": 311
    },
    {
     "url": "https://mazad.om/",
@@ -607,11 +1071,11 @@
    },
    {
     "url": "https://mazad.om/auctions?cat=Cars&view=1",
-    "cards": 82
+    "cards": 81
    },
    {
     "url": "https://mazad.om/auctions?cat=Various%20Items&view=1",
-    "cards": 17
+    "cards": 15
    },
    {
     "url": "https://mazad.om/auctions?cat=Animals&view=1",
@@ -625,7 +1089,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=null",
-    "items": 304
+    "items": 301
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -653,7 +1117,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Cars",
-    "items": 72
+    "items": 71
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -661,7 +1125,7 @@
    },
    {
     "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Various%20Items",
-    "items": 6
+    "items": 4
    },
    {
     "url": "https://mazad.om/assets/i18n/ar.json",
@@ -736,37 +1200,37 @@
   ],
   "json_full": [
    {
-    "code": "NK-1-3",
-    "current_price": "1100.0",
-    "end_date": "Thu, 17 Dec 2026 06:00:00 GMT",
+    "code": "NK-1-7",
+    "current_price": "200.0",
+    "end_date": "Thu, 17 Dec 2026 06:10:00 GMT",
     "extension_period": "120",
-    "id": "3fec9ca7-d8bf-4ab0-befc-ce72f6df2da9",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/e85f61fb-2deb-4499-b0ad-b84af207d422', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/488e2edf-a27e-4b6e-b2f5-5ef2468be584'}, 'id': 'ac5b5e7b-01ed-4aa3-96ca-00ccb03ed0a8'}",
+    "id": "091208e6-8416-4560-9fdc-33a87a1871a8",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/3cd2a642-5ec0-48b6-8c68-b7ef4b58b5f0', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/efb91b25-8271-4d66-81aa-e21417470de9'}, 'id': 'adfadbd9-f412-45bf-9425-44781d949880'}",
     "item_status": "bid",
-    "min_bid": "100.0",
-    "modified_date": "Thu, 17 Dec 2026 03:54:51 GMT",
+    "min_bid": "50.0",
+    "modified_date": "Thu, 17 Dec 2026 10:08:09 GMT",
     "owner_title": "{'ar': 'مجموعة نبيل الكندي ', 'en': 'Nabil Al-Kindi Group'}",
     "start_date": "Tue, 15 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': 'الرقم 3 : تويوتا باص', 'en': 'NO3: Toyota Bus'}",
-    "total_bids": "10"
+    "title": "{'ar': 'الرقم7: رافعة شوكية( كهربائية )', 'en': 'NO7: Electric Forklift'}",
+    "total_bids": "2"
    },
    {
-    "code": "RCA-34-1",
+    "code": "MADAYN-10-1",
     "current_price": "100.0",
-    "end_date": "Wed, 23 Dec 2026 05:00:00 GMT",
+    "end_date": "Tue, 22 Dec 2026 06:00:00 GMT",
     "extension_period": "120",
-    "id": "f4474e70-f37a-4e0d-8ba3-e3751a57fff1",
-    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/30a945b6-b34c-40a8-8957-ec7f7ce3e307', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/16c61228-d144-43d0-9093-f06706762621'}, 'id': 'b3883c8b-ea81-432c-b9d1-ae00c0dc4544'}",
+    "id": "846df7fe-ea3f-40bf-ac13-4da0cd54c06c",
+    "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/cf921a16-3da1-4a18-905a-5b637404187e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/3708067c-4b4d-41ab-b765-812230fddfd5'}, 'id': '7f5a68f0-dce2-4c8e-aefc-94dbde6698ea'}",
     "item_status": "open",
-    "min_bid": "100.0",
-    "modified_date": "Thu, 17 Dec 2026 03:36:26 GMT",
-    "owner_title": "{'ar': 'شؤون البلاط السلطاني', 'en': 'Royal Court Affairs'}",
-    "start_date": "Sat, 19 Dec 2026 20:00:00 GMT",
-    "title": "{'ar': 'الرقم 1 : نيسان مكسيما', 'en': 'Number 1: Nissan Maxima'}",
+    "min_bid": "20.0",
+    "modified_date": "Thu, 17 Dec 2026 10:07:27 GMT",
+    "owner_title": "{'ar': 'المؤسسة العامة للمناطق الصناعية - مدائن', 'en': 'Public Establishment for Industrial Estates - Madayn'}",
+    "start_date": "Sun, 20 Dec 2026 20:00:00 GMT",
+    "title": "{'ar': 'الرقم 1 :  مجموعة أغراض متنوعة - محافظة الداخلية - صناعية نزوى', 'en': 'NO 1: Assorted items - Ad Dakhiliyah Governorate - Nizwa Industrial Area'}",
     "total_bids": "0"
    }
   ],
-  "items": 308,
+  "items": 305,
   "anchors_sample": [
    "https://apps.apple.com/om/app/mazad-oman/id6471911518?l=ar",
    "https://mazad.om/",
@@ -796,7 +1260,7 @@
    "https://www.facebook.com/mazad.oman1",
    "https://www.instagram.com/mazad.oman/?hl=en"
   ],
-  "json_items": 308
+  "json_items": 305
  },
  "bidproc": {
   "pages": [
@@ -873,43 +1337,43 @@
   "apis": [],
   "raw_cards": [
    {
-    "href": "https://www.blogger.com/",
+    "href": "https://draft.blogger.com/",
     "text": "لم يتم العثور على المدونة الإلكترونية\n\nلم يتم العثور على المدونة التي كنت تبحث عنها. فإذا كنت مالكًا لهذه المدونة، فيرجى تسجيل الدخول.\n\n‏انتقال إلى Blogger\nتعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج\n© 1999 – 2026 Google\nبنود الخدمة الخصوصية سياسة المحتوى"
    },
    {
-    "href": "https://www.blogger.com/go/helpcenter",
+    "href": "https://draft.blogger.com/go/helpcenter",
     "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    },
    {
-    "href": "https://www.blogger.com/go/discuss",
+    "href": "https://draft.blogger.com/go/discuss",
     "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    },
    {
-    "href": "https://www.blogger.com/go/tutorials",
+    "href": "https://draft.blogger.com/go/tutorials",
     "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    },
    {
-    "href": "https://www.blogger.com/go/buzz",
+    "href": "https://draft.blogger.com/go/buzz",
     "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    },
    {
-    "href": "https://www.blogger.com/go/devapi",
+    "href": "https://draft.blogger.com/go/devapi",
     "text": "تعليمات\nمركز التعليمات\nمنتدى المساعدة\nدورات تعليمية بالفيديو\nالمنتدى\nBlogger Buzz\nالمطورون\nBlogger API\nمنتدى مطوري البرامج"
    }
   ],
   "json_full": [],
   "items": 0,
   "anchors_sample": [
-   "https://www.blogger.com/",
-   "https://www.blogger.com/go/buzz",
-   "https://www.blogger.com/go/contentpolicy",
-   "https://www.blogger.com/go/devapi",
-   "https://www.blogger.com/go/devforum",
-   "https://www.blogger.com/go/discuss",
-   "https://www.blogger.com/go/helpcenter",
-   "https://www.blogger.com/go/privacy",
-   "https://www.blogger.com/go/terms",
-   "https://www.blogger.com/go/tutorials"
+   "https://draft.blogger.com/",
+   "https://draft.blogger.com/go/buzz",
+   "https://draft.blogger.com/go/contentpolicy",
+   "https://draft.blogger.com/go/devapi",
+   "https://draft.blogger.com/go/devforum",
+   "https://draft.blogger.com/go/discuss",
+   "https://draft.blogger.com/go/helpcenter",
+   "https://draft.blogger.com/go/privacy",
+   "https://draft.blogger.com/go/terms",
+   "https://draft.blogger.com/go/tutorials"
   ],
   "json_items": 0
  }
