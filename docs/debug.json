@@ -1,7 +1,7 @@
 {
- "run": "2026-12-20T05:03:24.431645+04:00",
- "ebid_links": 124,
- "ebid_items": 124,
+ "run": "2026-12-20T10:27:47.201013+04:00",
+ "ebid_links": 122,
+ "ebid_items": 122,
  "mzadcom": {
   "pages": [
    {
@@ -71,12 +71,12 @@
     "items": 0
    },
    {
-    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
-    "items": 4
-   },
-   {
     "url": "https://www.mzadcom.om/services/public/api/about_counts",
     "items": 0
+   },
+   {
+    "url": "https://www.mzadcom.om/services/public/api/active/auctions?limit=100",
+    "items": 4
    },
    {
     "url": "https://www.mzadcom.om/services/public/api/auctions_chart_data/main",
@@ -102,35 +102,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٢٢ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:١٠ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٢٢ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4769",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n07\nيوم\n05\nساعة\n50\nدقيقة\n39\nثانية\nMZAD-4769\nالمواد الفائضة\nمصنع ثلج\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n1,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n1000\nتاريخ البدء\n27/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n28/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:١٠ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4775",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n02\nيوم\n05\nساعة\n50\nدقيقة\n39\nثانية\nMZAD-4775\nالمواد الفائضة\nمصنع الأسفلت 1\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n80,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n80000\nتاريخ البدء\n22/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n23/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nsinaw\nيبدأ بعد\n09\nيوم\n00\nساعة\n24\nدقيقة\n51\nثانية\nMZAD-4775\nالمواد الفائضة\nمصنع الأسفلت 1\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n80,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n80000\nتاريخ البدء\n29/12/2026\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n30/12/2026\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4777",
-    "text": "القادمة\nSinaw\nيبدأ بعد\n01\nيوم\n05\nساعة\n50\nدقيقة\n39\nثانية\nMZAD-4777\nالمواد الفائضة\nمصنع الخرسانة الجاهزة\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n100,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100000\nتاريخ البدء\n21/12/2026\nالأثنين\n11:00 AM\nتاريخ الإنتهاء\n22/12/2026\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nSinaw\nيبدأ بعد\n08\nيوم\n00\nساعة\n24\nدقيقة\n51\nثانية\nMZAD-4777\nالمواد الفائضة\nمصنع الخرسانة الجاهزة\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n100,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100000\nتاريخ البدء\n28/12/2026\nالأثنين\n11:00 AM\nتاريخ الإنتهاء\n29/12/2026\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+   },
+   {
+    "href": "https://www.mzadcom.om/auction-details/4769",
+    "text": "القادمة\nsinaw\nيبدأ بعد\n07\nيوم\n00\nساعة\n24\nدقيقة\n51\nثانية\nMZAD-4769\nالمواد الفائضة\nمصنع ثلج\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n1,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n1000\nتاريخ البدء\n27/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n28/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4776",
-    "text": "القادمة\nAl khoud\nيبدأ بعد\n00\nيوم\n05\nساعة\n50\nدقيقة\n39\nثانية\nMZAD-4776\nتحف\nآثاث مستعمل\nمجموع المزادات\n1  \nمبلغ الضمان\n50.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n20/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n21/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nAl khoud\nيبدأ بعد\n00\nيوم\n00\nساعة\n24\nدقيقة\n51\nثانية\nMZAD-4776\nتحف\nآثاث مستعمل\nمجموع المزادات\n1  \nمبلغ الضمان\n50.00\nمبلغ البدء\n50\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50\nتاريخ البدء\n20/12/2026\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n21/12/2026\nالأثنين\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٣٤ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:٢٢ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٣٤ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:٢٢ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +146,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٤٨ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:٣٥ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ٠٥:٠٩:٤٨ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٠-١٢-٢٠٢٦ ١٠:٣٥:٣٥ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -162,135 +162,6 @@
    }
   ],
   "json_full": [
-   {
-    "client_check": "None",
-    "can_show_amts": "None",
-    "id": "4769",
-    "auction_number": "MZAD4769",
-    "category": "5",
-    "categoryDetails": "{'id': 5, 'category_name': 'Surplus', 'category_name_ar': 'المواد الفائضة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1659523655_surplus_materials.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': None, 'created_at': '2022-04-27T15:07:14.000000Z', ",
-    "organization": "2",
-    "organizationDetails": "{'id': 2, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Mzadcom Smart Auction LLC', 'organization_name_ar': 'Mzadcom', 'file_organization_image': 'mzadcom_smart_auction_solutions_llc_20240910122844.jpg', 'description': 'Mzadcom', 'description_ar': 'Mzadcom', 'terms': 'null', 'is_client",
-    "has_auto_bidding": "0",
-    "order": "0",
-    "title": "ICE PLANT",
-    "title_ar": "مصنع ثلج",
-    "description": "ICE PLANT",
-    "description_ar": "مصنع ثلج",
-    "details": "None",
-    "downloads": "None",
-    "terms": "None",
-    "terms_arabic": "None",
-    "file_terms": "False",
-    "file_payment_terms": "False",
-    "enquiry": "[]",
-    "package": "None",
-    "group": "788",
-    "group_info": "{'id': 788, 'organization': 2, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/MZD/P0681/2026', 'group_name': 'ICE PLANT', 'group_name_ar': 'مصنع ثلج', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-27', 'expected_end_date': '2026-12-28', 'image': 'MZ_MZD_P0681",
-    "phone_number": "None",
-    "mask": "None",
-    "class": "D",
-    "start_amount": "1000.0",
-    "visit_amount": "None",
-    "is_visit_active": "True",
-    "current_amount": "1000.0",
-    "bid_increment": "50.0",
-    "increment_numbers": "['50', '100', '150', '200']",
-    "bid_count": "0",
-    "start_date": "2026-12-27 11:00:00",
-    "start_date_ar": "{'day': 'Sunday', 'date': '27/12/2026', 'time': '11:00:00 AM'}",
-    "end_date": "2026-12-28 11:00:00",
-    "end_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '11:00:00 AM'}",
-    "start_date_formatted": "27-12-2026 11:00:00",
-    "end_date_formatted": "28-12-2026 11:00:00",
-    "reg_start_date": "2026-12-15 00:00:00",
-    "reg_end_date": "2026-12-28 10:00:00",
-    "reg_start_date_formatted": "15-12-2026 00:00:00",
-    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
-    "reg_end_date_formatted": "28-12-2026 10:00:00",
-    "reg_end_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '10:00:00 AM'}",
-    "is_grouped": "0",
-    "is_grouped_enroll": "0",
-    "enroll_close_date": "2026-12-24T07:00:00.000000Z",
-    "is_featured": "0",
-    "is_direct_sale": "0",
-    "is_zakath": "0",
-    "is_vehicle": "0",
-    "vehicle_info": "None",
-    "vat": "5",
-    "status": "A",
-    "status_dis": "A",
-    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 26496, 'auction_id': 4769, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0681_2026-00001_1_6b20c0071b504.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-15 08:33:03', 'updated_at': '2026-12-15 08:33:03'}, {'id': 26497, 'auction_id': 47",
-    "video_file": "None",
-    "video": "False",
-    "total_likes": "0",
-    "total_wishlist": "0",
-    "auction_liked": "False",
-    "auction_wishlisted": "False",
-    "calendar": "False",
-    "total_views": "24",
-    "latitude": "None",
-    "longitude": "None",
-    "contract_number": "None",
-    "payment_type": "[\"1\",\"2\",\"3\"]",
-    "payment_amount": "1000.00",
-    "auto_approval": "1",
-    "is_a_group": "False",
-    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
-    "group_name": "ICE PLANT",
-    "group_name_ar": "مصنع ثلج",
-    "auctions_count": "1",
-    "registartion_status": "open",
-    "my_rank": "None",
-    "days_remaining": "7",
-    "winner": "[]",
-    "winner_file": "False",
-    "location": "sinaw",
-    "location_ar": "سناو",
-    "is_enrolled": "False",
-    "is_enroll_requested": "False",
-    "is_visit_initiated": "True",
-    "visit_status": "",
-    "first_auction_id": "None",
-    "guarantee_amount": "1000.00",
-    "invoice": "None",
-    "attributes": "[]",
-    "invoice_date": "None",
-    "client_name": "None",
-    "bank_name": "None",
-    "bank_account": "None",
-    "approval_remarks": "None",
-    "inv_amount_words": "None",
-    "inv_title": "None",
-    "inv_remarks": "None",
-    "file_additional_information": "False",
-    "client_paid_amount": "0",
-    "approve_status": "NU",
-    "finance_approved": "0",
-    "rejected_date": "None",
-    "approved_by": "None",
-    "approved_date": "None",
-    "target_amount": "0",
-    "auto_bid_increment": "0",
-    "enabled_auto_bidding": "False",
-    "file_approved_doc": "False",
-    "file_reauction_doc": "False",
-    "created_at": "2026-12-15 08:33:03",
-    "updated_at": "2026-12-15 08:33:03",
-    "server_time": "2026-12-20 05:09:11",
-    "is_vat_included": "1",
-    "is_service_charge_included": "0",
-    "is_service_charge_vat_included": "0",
-    "withdraw_status": "None",
-    "withdrawn_amount_client": "0",
-    "participants": "[]",
-    "client_payments": "None",
-    "has_client_payment_completed": "None",
-    "has_wallet_deduction_completed": "None",
-    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
-    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
-   },
    {
     "client_check": "None",
     "can_show_amts": "None",
@@ -310,8 +181,8 @@
     "downloads": "None",
     "terms": "None",
     "terms_arabic": "None",
-    "file_terms": "False",
-    "file_payment_terms": "False",
+    "file_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/terms_4775_1797742062.pdf",
+    "file_payment_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_4775_1797742067.pdf",
     "enquiry": "[]",
     "package": "None",
     "group": "790",
@@ -326,21 +197,21 @@
     "bid_increment": "50.0",
     "increment_numbers": "['50', '100', '150', '200']",
     "bid_count": "0",
-    "start_date": "2026-12-22 11:00:00",
-    "start_date_ar": "{'day': 'Tuesday', 'date': '22/12/2026', 'time': '11:00:00 AM'}",
-    "end_date": "2026-12-23 11:00:00",
-    "end_date_ar": "{'day': 'Wednesday', 'date': '23/12/2026', 'time': '11:00:00 AM'}",
-    "start_date_formatted": "22-12-2026 11:00:00",
-    "end_date_formatted": "23-12-2026 11:00:00",
+    "start_date": "2026-12-29 11:00:00",
+    "start_date_ar": "{'day': 'Tuesday', 'date': '29/12/2026', 'time': '11:00:00 AM'}",
+    "end_date": "2026-12-30 11:00:00",
+    "end_date_ar": "{'day': 'Wednesday', 'date': '30/12/2026', 'time': '11:00:00 AM'}",
+    "start_date_formatted": "29-12-2026 11:00:00",
+    "end_date_formatted": "30-12-2026 11:00:00",
     "reg_start_date": "2026-12-15 00:00:00",
-    "reg_end_date": "2026-12-23 10:00:00",
+    "reg_end_date": "2026-12-30 10:00:00",
     "reg_start_date_formatted": "15-12-2026 00:00:00",
     "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
-    "reg_end_date_formatted": "23-12-2026 10:00:00",
-    "reg_end_date_ar": "{'day': 'Wednesday', 'date': '23/12/2026', 'time': '10:00:00 AM'}",
+    "reg_end_date_formatted": "30-12-2026 10:00:00",
+    "reg_end_date_ar": "{'day': 'Wednesday', 'date': '30/12/2026', 'time': '10:00:00 AM'}",
     "is_grouped": "0",
     "is_grouped_enroll": "0",
-    "enroll_close_date": "2026-12-19T07:00:00.000000Z",
+    "enroll_close_date": "2026-12-26T07:00:00.000000Z",
     "is_featured": "0",
     "is_direct_sale": "0",
     "is_zakath": "0",
@@ -372,7 +243,7 @@
     "auctions_count": "1",
     "registartion_status": "open",
     "my_rank": "None",
-    "days_remaining": "2",
+    "days_remaining": "9",
     "winner": "[]",
     "winner_file": "False",
     "location": "sinaw",
@@ -407,7 +278,136 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-15 14:41:56",
     "updated_at": "2026-12-15 14:41:56",
-    "server_time": "2026-12-20 05:09:11",
+    "server_time": "2026-12-20 10:34:59",
+    "is_vat_included": "1",
+    "is_service_charge_included": "0",
+    "is_service_charge_vat_included": "0",
+    "withdraw_status": "None",
+    "withdrawn_amount_client": "0",
+    "participants": "[]",
+    "client_payments": "None",
+    "has_client_payment_completed": "None",
+    "has_wallet_deduction_completed": "None",
+    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
+    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
+   },
+   {
+    "client_check": "None",
+    "can_show_amts": "None",
+    "id": "4777",
+    "auction_number": "MZAD4777",
+    "category": "5",
+    "categoryDetails": "{'id': 5, 'category_name': 'Surplus', 'category_name_ar': 'المواد الفائضة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1659523655_surplus_materials.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': None, 'created_at': '2022-04-27T15:07:14.000000Z', ",
+    "organization": "2",
+    "organizationDetails": "{'id': 2, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Mzadcom Smart Auction LLC', 'organization_name_ar': 'Mzadcom', 'file_organization_image': 'mzadcom_smart_auction_solutions_llc_20240910122844.jpg', 'description': 'Mzadcom', 'description_ar': 'Mzadcom', 'terms': 'null', 'is_client",
+    "has_auto_bidding": "0",
+    "order": "0",
+    "title": "Ready Mix Concrete plant",
+    "title_ar": "مصنع الخرسانة الجاهزة",
+    "description": "Ready Mix Concrete plant",
+    "description_ar": "مصنع الخرسانة الجاهزة",
+    "details": "None",
+    "downloads": "None",
+    "terms": "None",
+    "terms_arabic": "None",
+    "file_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/terms_4777_1797741757.pdf",
+    "file_payment_terms": "https://www.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_4777_1797741761.pdf",
+    "enquiry": "[]",
+    "package": "None",
+    "group": "792",
+    "group_info": "{'id': 792, 'organization': 2, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/MZD/P0696/2026', 'group_name': 'Ready Mix Concrete plant', 'group_name_ar': 'مصنع الخرسانة الجاهزة', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-21', 'expected_end_date': '2026-12",
+    "phone_number": "None",
+    "mask": "None",
+    "class": "D",
+    "start_amount": "100000.0",
+    "visit_amount": "None",
+    "is_visit_active": "True",
+    "current_amount": "100000.0",
+    "bid_increment": "50.0",
+    "increment_numbers": "['50', '100', '150', '200']",
+    "bid_count": "0",
+    "start_date": "2026-12-28 11:00:00",
+    "start_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '11:00:00 AM'}",
+    "end_date": "2026-12-29 11:00:00",
+    "end_date_ar": "{'day': 'Tuesday', 'date': '29/12/2026', 'time': '11:00:00 AM'}",
+    "start_date_formatted": "28-12-2026 11:00:00",
+    "end_date_formatted": "29-12-2026 11:00:00",
+    "reg_start_date": "2026-12-15 00:00:00",
+    "reg_end_date": "2026-12-29 10:00:00",
+    "reg_start_date_formatted": "15-12-2026 00:00:00",
+    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
+    "reg_end_date_formatted": "29-12-2026 10:00:00",
+    "reg_end_date_ar": "{'day': 'Tuesday', 'date': '29/12/2026', 'time': '10:00:00 AM'}",
+    "is_grouped": "0",
+    "is_grouped_enroll": "0",
+    "enroll_close_date": "2026-12-25T07:00:00.000000Z",
+    "is_featured": "0",
+    "is_direct_sale": "0",
+    "is_zakath": "0",
+    "is_vehicle": "0",
+    "vehicle_info": "None",
+    "vat": "5",
+    "status": "A",
+    "status_dis": "A",
+    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
+    "images": "[{'id': 26610, 'auction_id': 4777, 'image': 'https://www.mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0696_2026-00001_1_6b221a23e02f0.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-16 09:00:10', 'updated_at': '2026-12-16 09:00:10'}, {'id': 26611, 'auction_id': 47",
+    "video_file": "None",
+    "video": "False",
+    "total_likes": "0",
+    "total_wishlist": "0",
+    "auction_liked": "False",
+    "auction_wishlisted": "False",
+    "calendar": "False",
+    "total_views": "17",
+    "latitude": "None",
+    "longitude": "None",
+    "contract_number": "None",
+    "payment_type": "[\"1\",\"2\",\"3\"]",
+    "payment_amount": "20000.00",
+    "auto_approval": "1",
+    "is_a_group": "False",
+    "group_image": "https://www.mzadcom.om/services/public/uploads/placeholder.jpg",
+    "group_name": "Ready Mix Concrete plant",
+    "group_name_ar": "مصنع الخرسانة الجاهزة",
+    "auctions_count": "1",
+    "registartion_status": "open",
+    "my_rank": "None",
+    "days_remaining": "8",
+    "winner": "[]",
+    "winner_file": "False",
+    "location": "Sinaw",
+    "location_ar": "سناو",
+    "is_enrolled": "False",
+    "is_enroll_requested": "False",
+    "is_visit_initiated": "True",
+    "visit_status": "",
+    "first_auction_id": "None",
+    "guarantee_amount": "20000.00",
+    "invoice": "None",
+    "attributes": "[]",
+    "invoice_date": "None",
+    "client_name": "None",
+    "bank_name": "None",
+    "bank_account": "None",
+    "approval_remarks": "None",
+    "inv_amount_words": "None",
+    "inv_title": "None",
+    "inv_remarks": "None",
+    "file_additional_information": "False",
+    "client_paid_amount": "0",
+    "approve_status": "NU",
+    "finance_approved": "0",
+    "rejected_date": "None",
+    "approved_by": "None",
+    "approved_date": "None",
+    "target_amount": "0",
+    "auto_bid_increment": "0",
+    "enabled_auto_bidding": "False",
+    "file_approved_doc": "False",
+    "file_reauction_doc": "False",
+    "created_at": "2026-12-16 09:00:10",
+    "updated_at": "2026-12-16 09:00:10",
+    "server_time": "2026-12-20 10:34:59",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -516,11 +516,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -752,7 +752,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:32:43",
     "updated_at": "2026-05-11 14:32:43",
-    "server_time": "2026-12-20 05:10:32",
+    "server_time": "2026-12-20 10:36:07",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -879,7 +879,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:40:44",
     "updated_at": "2026-05-11 14:40:44",
-    "server_time": "2026-12-20 05:10:32",
+    "server_time": "2026-12-20 10:36:07",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -1024,11 +1024,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•••\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*••*\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•••\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*••*\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1231,33 +1231,33 @@
   "json_full": [
    {
     "code": "MAFWR-23-2",
-    "current_price": "20.0",
+    "current_price": "25.0",
     "end_date": "Mon, 21 Dec 2026 06:03:00 GMT",
     "extension_period": "120",
     "id": "9a8a12b7-da0c-43eb-8c64-addc4997dd68",
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/27fa7a15-518f-467a-ac80-abd256c7eaf6', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/8a1052a6-2426-49fd-86eb-a4315453f82e'}, 'id': '30f1029d-0941-4c8f-9950-b910b3d22382'}",
     "item_status": "bid",
     "min_bid": "5.0",
-    "modified_date": "Sun, 20 Dec 2026 01:11:57 GMT",
+    "modified_date": "Sun, 20 Dec 2026 10:31:59 GMT",
     "owner_title": "{'ar': 'وزارة الثروة الزراعية والسمكية وموارد المياه', 'en': 'Ministry of Agricultural Wealth, Fisheries and Water Resources'}",
     "start_date": "Sat, 19 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 2: ماعز جبالي - بالغة - ذكر - رقم الحيوان 31391 - محافظة جنوب الباطنة - ولاية بركاء - الرميس', 'en': 'No. 2: Mountain Goat (Jabali) – Adult – Male – Animal ID 31391 – South Al Batinah Governorate – Barka Wilayat – Al Rumais'}",
-    "total_bids": "2"
+    "total_bids": "3"
    },
    {
     "code": "MAFWR-23-1",
-    "current_price": "20.0",
+    "current_price": "55.0",
     "end_date": "Mon, 21 Dec 2026 06:03:00 GMT",
     "extension_period": "120",
     "id": "d4f0a00f-65bb-40b1-9628-20db11765266",
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/9d0287c2-5883-4b4c-9c7f-601b5a0257b0', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/d56f5d0c-aa29-41f6-a901-babde2bcb783'}, 'id': 'c2779595-8a37-4cad-a5b5-675ace7e4dda'}",
     "item_status": "bid",
     "min_bid": "5.0",
-    "modified_date": "Sun, 20 Dec 2026 04:26:40 GMT",
+    "modified_date": "Sun, 20 Dec 2026 10:36:42 GMT",
     "owner_title": "{'ar': 'وزارة الثروة الزراعية والسمكية وموارد المياه', 'en': 'Ministry of Agricultural Wealth, Fisheries and Water Resources'}",
     "start_date": "Sat, 19 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1: ماعز جبالي - بالغة - ذكر - رقم الحيوان 31368 - محافظة جنوب الباطنة - ولاية بركاء - الرميس', 'en': 'No. 1: Mountain Goat (Jabali) – Adult – Male – Animal ID 31368 – South Al Batinah Governorate – Barka Wilayat – Al Rumais'}",
-    "total_bids": "2"
+    "total_bids": "9"
    }
   ],
   "items": 303,
@@ -1296,43 +1296,14 @@
   "pages": [
    {
     "url": "https://bidproc.com/",
-    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://bidproc.com/\", waiting until \"domcontentloaded\"\n"
+    "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://bidproc.com/\nCall log:\n  - navigating to \"https://bidproc.com/\", waiting until \"domcontentloaded\"\n"
    },
    {
     "url": "https://bidproc.com/events",
-    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://bidproc.com/events\", waiting until \"domcontentloaded\"\n"
+    "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://bidproc.com/events\nCall log:\n  - navigating to \"https://bidproc.com/events\", waiting until \"domcontentloaded\"\n"
    }
   ],
-  "apis": [
-   {
-    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2Fevents&s=179081",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i6!2i39!3i27!1m4!1m3!1i6!2i39!3i28!1m4!1m3!1i6!2i40!3i27!1m4!1m3!1i6!2i41!3i27!1m4!1m3!1i6!2i42!3i27!1m4!1m3!1i6!2i43!3i27!1m4!1m3!1i6!2i40!3i28!1m4!1m3!1i6",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   }
-  ],
+  "apis": [],
   "raw_cards": [],
   "json_full": [],
   "items": 0,
