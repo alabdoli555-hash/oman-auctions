@@ -21,6 +21,7 @@ AGENT = "OmanAuctionsBot"
 HDR = {"User-Agent": AGENT + "/1.0 (+https://alabdoli555-hash.github.io/oman-auctions/)",
        "Accept-Language": "ar,en;q=0.8"}
 KEEP_DAYS = 21          # العرض اللي ما ظهر من جديد خلال هالمدة ينحذف
+NOPRICE = []            # عينات للفحص: إعلانات ما انقرأ سعرها
 MAX_DETAILS = 40        # أقصى عدد إعلانات نفتحها من الداخل في المرة الواحدة
 
 SITES = [
@@ -48,7 +49,7 @@ def clean(s):
 
 
 def find_price(text):
-    t = clean(text)
+    t = clean(re.sub(r"[|\u200e\u200f\u00a0]", " ", text))
     for rx in (CUR + r"\s*(\d[\d,]*(?:\.\d+)?)", r"(\d[\d,]*(?:\.\d+)?)\s*" + CUR):
         m = re.search(rx, t, re.I)
         if m:
@@ -209,6 +210,8 @@ def run_site(web, site, old):
                     it["checked"] = True
                 except (RuntimeError, requests.RequestException):
                     pass
+            if it["price"] is None and len(NOPRICE) < 6:
+                NOPRICE.append([it["id"], c["text"][:300]])
             items.append(it)
     return items
 
@@ -222,6 +225,8 @@ def merge(old, fresh):
         it["last_seen"] = now
         if prev.get("posted") and site_relative(it):
             it["posted"] = prev["posted"]            # «قبل أسبوع» يتغير كل مرة، نثبت أول قراءة
+        if it["price"] is None and prev.get("price"):
+            it["price"] = prev["price"]              # ما انقرأ السعر هالمرة، نخلي المعروف
         if prev.get("price") and it["price"] and prev["price"] != it["price"]:
             it["was"] = prev["price"]
         elif prev.get("was"):
@@ -269,7 +274,7 @@ def write(items, status):
                 "count": sum(i["src"] == s["name"] for i in items)} for s in SITES]
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(timespec="seconds"), "items": items, "sources": sources,
-                   "status": status}, f, ensure_ascii=False, indent=0)
+                   "status": status, "noprice": NOPRICE}, f, ensure_ascii=False, indent=0)
     print(len(items), "عرض", json.dumps(status, ensure_ascii=False))
 
 
