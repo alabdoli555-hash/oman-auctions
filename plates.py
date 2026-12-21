@@ -21,7 +21,6 @@ AGENT = "OmanAuctionsBot"
 HDR = {"User-Agent": AGENT + "/1.0 (+https://alabdoli555-hash.github.io/oman-auctions/)",
        "Accept-Language": "ar,en;q=0.8"}
 KEEP_DAYS = 21          # العرض اللي ما ظهر من جديد خلال هالمدة ينحذف
-NOPRICE = []            # عينات للفحص: إعلانات ما انقرأ سعرها
 MAX_DETAILS = 40        # أقصى عدد إعلانات نفتحها من الداخل في المرة الواحدة
 
 SITES = [
@@ -54,7 +53,7 @@ def find_price(text):
         m = re.search(rx, t, re.I)
         if m:
             v = float(m.group(1).replace(",", ""))
-            return int(v) if v > 5 else None       # «1 ريال» يعني السعر عند التواصل
+            return int(v) if v >= 10 else None       # «1 ريال» يعني السعر عند التواصل
     return None
 
 
@@ -187,8 +186,13 @@ def make(site, c, extra=""):
     else:
         plates = find_plates(title) or find_plates(extra)
     p = ago(c["text"])
+    price = find_price(c["text"])
+    if price is None and site["key"] == "on":        # عُمانيستا: السعر آخر خانة وبدون عملة
+        m = re.search(r"\|\s*(\d[\d,]*)(?:\.\d+)?\s*$", c["text"])
+        v = int(m[1].replace(",", "")) if m else 0
+        price = v if v >= 10 else None
     return {"id": f"{site['key']}-{c['id']}", "src": site["name"], "title": title[:140], "plates": plates,
-            "price": find_price(c["text"]), "com": bool(re.search(r"تجاري|commercial", title + " " + extra, re.I)),
+            "price": price, "com": bool(re.search(r"تجاري|commercial", title + " " + extra, re.I)),
             "posted": p.isoformat(timespec="minutes") if p else None, "url": c["url"]}
 
 
@@ -210,8 +214,6 @@ def run_site(web, site, old):
                     it["checked"] = True
                 except (RuntimeError, requests.RequestException):
                     pass
-            if it["price"] is None and len(NOPRICE) < 6:
-                NOPRICE.append([it["id"], c["text"][:300]])
             items.append(it)
     return items
 
@@ -274,7 +276,7 @@ def write(items, status):
                 "count": sum(i["src"] == s["name"] for i in items)} for s in SITES]
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(timespec="seconds"), "items": items, "sources": sources,
-                   "status": status, "noprice": NOPRICE}, f, ensure_ascii=False, indent=0)
+                   "status": status}, f, ensure_ascii=False, indent=0)
     print(len(items), "عرض", json.dumps(status, ensure_ascii=False))
 
 

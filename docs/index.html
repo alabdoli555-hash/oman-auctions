@@ -221,7 +221,7 @@ function setMode(m,keepFilters){
   fill("site",[...new Set(s.items.map(i=>i.src))],"كل المنصات");
   for(const [id,v] of Object.entries(keep)){if(v&&[...$(id).options].some(o=>o.value===v))$(id).value=v}
   $("srcNote").textContent=m==="num"?"العدد جنب كل منصة هو العروض المقروءة منها. العرض يبقى 21 يومًا بعد آخر ظهور له، فقد يكون بعضها انباع: تأكد من البائع.":m==="ads"?"الرقم جنب كل منصة يعني كم إعلان منها في الصفحة الحين. الإعلانات تتحدّث كل يوم.":"الرقم جنب كل منصة يعني كم إعلان قادم منها في الصفحة الحين.";
-  $("srcs").innerHTML=s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}<em class="${x.count?"":"z"}">${x.count?x.count+" إعلان":"لا يوجد حالياً"}</em></b><span>${esc(x.desc)}</span></a>`).join("");
+  $("srcs").innerHTML=s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}<em class="${x.count?"":"z"}">${x.count?x.count+" إعلان":"لا يوجد حالياً"}</em></b><span>${esc(x.desc)}${x.ok===false?"<br>⚠️ رفضت آخر تحديث، المعروض منها قديم":""}</span></a>`).join("");
   render();tick();
   setTimeout(()=>{if(mode===m)store.set(S[m].lk,Date.now())},5000);
 }
@@ -263,11 +263,13 @@ function plateHtml(p,com,Q){
 function renderExt(Q){
   const n=Q.d||"",g=t=>"https://www.google.com/search?q="+encodeURIComponent(t),w=n?`"${n}" `:"";
   const links=[["السوق المفتوح",n?g(w+"رقم للبيع site:om.opensooq.com"):"https://om.opensooq.com/en/cars/car-plate-numbers"],
+    ["dubizzle","https://www.dubizzle.com.om/en/vehicles/q-"+(n||"car-plate-number")+"/"],
+    ["Sooq Cars",n?g(w+"site:sooq-cars.com/om"):"https://sooq-cars.com/om/en/plates"],
     ["إنستقرام",n?g(w+"رقم سيارة عمان للبيع site:instagram.com"):"https://www.instagram.com/111num/"],
     ["فيسبوك","https://www.facebook.com/search/posts/?q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())],
     ["X","https://x.com/search?f=live&q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())],
     ["تيك توك","https://www.tiktok.com/search?q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())]];
-  const h=`<p>${n?`ابحث عن <b>${esc(n)}</b> في المواقع اللي ما تسمح بالقراءة التلقائية:`:"هذي المواقع ما تسمح بالقراءة التلقائية، افتحها بضغطة. اكتب رقمًا في البحث وتفتح لك عليه:"}</p><div>${links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("")}</div>`;
+  const h=`<p>${n?`ابحث عن <b>${esc(n)}</b> في المواقع اللي ما نقدر نقرأها تلقائيًا:`:"هذي المواقع ما نقدر نقرأها تلقائيًا، افتحها بضغطة. اكتب رقمًا في البحث وتفتح لك عليه:"}</p><div>${links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("")}</div>`;
   if($("ext").dataset.k!==n||!$("ext").innerHTML){$("ext").innerHTML=h;$("ext").dataset.k=n}
 }
 function renderNum(){
