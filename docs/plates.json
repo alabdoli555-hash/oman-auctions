@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T14:04:22+04:00",
+"updated": "2026-12-21T14:05:45+04:00",
 "items": [
 {
 "id": "sc-565540",
@@ -339,7 +339,7 @@
 "posted": "2026-12-21T13:59+04:00",
 "url": "https://omanista.com/market/listing/1169/legacy-listing-1490",
 "first_seen": "2026-12-21T14:04+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-6672",
@@ -352,7 +352,7 @@
 "url": "https://omanista.com/market/listing/6672/legacy-listing-4802",
 "checked": true,
 "first_seen": "2026-12-21T14:04+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-3366",
@@ -370,7 +370,7 @@
 "url": "https://omanista.com/market/listing/3366/legacy-listing-5691",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-4443",
@@ -388,7 +388,7 @@
 "url": "https://omanista.com/market/listing/4443/legacy-listing-10034",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-4407",
@@ -401,7 +401,43 @@
 "url": "https://omanista.com/market/listing/4407/legacy-listing-9830",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
+},
+{
+"id": "on-3404",
+"src": "عُمانيستا",
+"title": "رقم ثلاثي رمزين متشابهين",
+"plates": [
+{
+"n": "588",
+"l": ""
+}
+],
+"price": null,
+"com": false,
+"posted": "2026-12-21T12:02+04:00",
+"url": "https://omanista.com/market/listing/3404/legacy-listing-5923",
+"checked": true,
+"first_seen": "2026-12-21T14:05+04:00",
+"last_seen": "2026-12-21T14:05+04:00"
+},
+{
+"id": "on-894",
+"src": "عُمانيستا",
+"title": "رقم خماسي مميز",
+"plates": [
+{
+"n": "99957",
+"l": "BB"
+}
+],
+"price": null,
+"com": false,
+"posted": "2026-12-21T12:02+04:00",
+"url": "https://omanista.com/market/listing/894/legacy-listing-1157",
+"checked": true,
+"first_seen": "2026-12-21T14:05+04:00",
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-1375",
@@ -423,7 +459,7 @@
 "url": "https://omanista.com/market/listing/1375/legacy-listing-1768",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-6703",
@@ -436,7 +472,7 @@
 "url": "https://omanista.com/market/listing/6703/legacy-listing-5069",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-5673",
@@ -449,7 +485,7 @@
 "url": "https://omanista.com/market/listing/5673/legacy-listing-15856",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-5833",
@@ -466,7 +502,7 @@
 "posted": "2026-12-21T11:24+04:00",
 "url": "https://omanista.com/market/listing/5833/legacy-listing-16724",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-6641",
@@ -479,7 +515,7 @@
 "url": "https://omanista.com/market/listing/6641/legacy-listing-4574",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-2132",
@@ -492,7 +528,7 @@
 "url": "https://omanista.com/market/listing/2132/legacy-listing-2709",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-1159",
@@ -509,7 +545,7 @@
 "posted": "2026-12-21T10:58+04:00",
 "url": "https://omanista.com/market/listing/1159/legacy-listing-1476",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-3480",
@@ -526,7 +562,7 @@
 "posted": "2026-12-21T10:53+04:00",
 "url": "https://omanista.com/market/listing/3480/legacy-listing-6161",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-7087",
@@ -543,7 +579,7 @@
 "posted": "2026-12-21T10:20+04:00",
 "url": "https://omanista.com/market/listing/7087/legacy-listing-8197",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-5484",
@@ -556,7 +592,7 @@
 "url": "https://omanista.com/market/listing/5484/legacy-listing-13579",
 "checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-6145",
@@ -573,7 +609,7 @@
 "posted": "2026-12-21T09:58+04:00",
 "url": "https://omanista.com/market/listing/6145/legacy-listing-18589",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "on-2945",
@@ -887,7 +923,7 @@
 "posted": "2026-11-23T14:03+04:00",
 "url": "https://sooqomani.com/en/listing/car-license-plate-for-sale-82030/",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "so-distinctive-license-plate-for-sale",
@@ -899,7 +935,7 @@
 "posted": "2026-11-23T14:03+04:00",
 "url": "https://sooqomani.com/en/listing/distinctive-license-plate-for-sale/",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "so-distinctive-car-license-plate-for-sale-55958-b",
@@ -916,7 +952,7 @@
 "posted": "2026-10-22T14:03+04:00",
 "url": "https://sooqomani.com/en/listing/distinctive-car-license-plate-for-sale-55958-b/",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 },
 {
 "id": "so-5-digit-car-license-plate-for-sale-47041-r",
@@ -933,7 +969,7 @@
 "posted": "2026-10-22T14:03+04:00",
 "url": "https://sooqomani.com/en/listing/5-digit-car-license-plate-for-sale-47041-r/",
 "first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:04+04:00"
+"last_seen": "2026-12-21T14:05+04:00"
 }
 ],
 "sources": [
@@ -949,7 +985,7 @@
 "desc": "سوق عُمانيستا، قسم لوحات السيارات",
 "url": "https://omanista.com/sooqc/vehicles/car-plates",
 "ok": true,
-"count": 19
+"count": 21
 },
 {
 "name": "dubizzle",
@@ -971,5 +1007,31 @@
 "عُمانيستا": "ok",
 "dubizzle": "HTTP 503",
 "سوق عُماني": "ok"
-}
+},
+"noprice": [
+[
+"on-1169",
+"بيع أرقام السيارات | 2026-12-21 13:59:01 | رقم رباعي مخزن ف الجهاز 9328 ر ي | 90"
+],
+[
+"on-6672",
+"بيع أرقام السيارات | 2026-12-21 13:28:23 | المعبيله | 100"
+],
+[
+"on-3366",
+"بيع أرقام السيارات | 2026-12-21 12:48:45 | رقم مميز | 1,400"
+],
+[
+"on-4443",
+"بيع أرقام السيارات | 2026-12-21 12:23:23 | رقم خماسي مميز للبيع | 500"
+],
+[
+"on-4407",
+"بيع أرقام السيارات | 2026-12-21 12:11:07 | رقم سياره للبيع | 500"
+],
+[
+"on-3404",
+"بيع أرقام السيارات | 2026-12-21 12:02:29 | رقم ثلاثي رمزين متشابهين | 9"
+]
+]
 }
