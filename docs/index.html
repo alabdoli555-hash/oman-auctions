@@ -16,12 +16,28 @@
   --red:#b5121b;--red2:light-dark(#fdecec,#3a1416);--hero:var(--red);
   --land:light-dark(#0f766e,#2dd4bf);--car:light-dark(#1d4ed8,#7aa2ff);--proj:light-dark(#a16207,#facc15);--num:light-dark(#7c3aed,#b79bff);--home:light-dark(#be185d,#f472b6)}
 body.ads{--hero:#0f5f59}
+body.nums{--hero:#4c2a91}
+.nrow,.ext{display:none}
+body.nums .nrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+body.nums #price,body.nums #gov{display:none}
+body.nums .ext{display:block;margin-top:18px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px 14px}
+.ext p{margin:0 0 8px;font-size:14.5px}.ext div{display:flex;flex-wrap:wrap;gap:8px}
+.ext a{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:0 13px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:600}
+.item.pl{grid-template-columns:148px minmax(0,1fr) auto;align-items:center}
+.plates{display:flex;flex-direction:column;gap:6px}
+.plate{display:flex;direction:ltr;justify-content:center;align-items:center;gap:9px;background:#f7c600;color:#111;border:2px solid #111;border-radius:8px;min-height:42px;padding:2px 8px;font:700 21px/1.1 "Readex Pro",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.plate.com{background:#c4161c;color:#fff}
+.plate small{font:700 13px/1.15 "IBM Plex Sans Arabic";text-align:center;border-inline-start:1.5px solid currentColor;padding-inline-start:8px}
+.plate.un{background:var(--card);color:var(--mute);border:1.5px dashed var(--mute);font:500 12.5px/1.35 "IBM Plex Sans Arabic";direction:rtl;white-space:normal;text-align:center}
+.plate mark{background:#111;color:#f7c600;border-radius:4px;padding:0 1px}
+.item.pl .price{font-family:"Readex Pro";font-size:18px}
+.was{text-decoration:line-through;font-size:13px;color:var(--mute)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,Tahoma,sans-serif;overflow-x:clip}
 h1,h2,.num{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif}
 .wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
 .hero{background:var(--hero);color:#fff;padding:14px 0 26px;transition:background .25s}
-.mode{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(0,0,0,.22);border-radius:14px;padding:4px;margin-bottom:16px}
+.mode{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:rgba(0,0,0,.22);border-radius:14px;padding:4px;margin-bottom:16px}
 .mode button{border:0;border-radius:11px;background:transparent;color:#fff;font:600 16px "Readex Pro",sans-serif;min-height:44px;cursor:pointer;opacity:.85}
 .mode button.on{background:#fff;color:var(--hero);opacity:1}
 .mode i{font-style:normal;font:500 12.5px "IBM Plex Sans Arabic";opacity:.75;margin-inline-start:6px}
@@ -80,7 +96,8 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--red);outli
 .srcs b{display:flex;justify-content:space-between}.srcs span{font-size:13px;color:var(--mute)}
 .srcs em{font-style:normal;font-size:13px;font-weight:700;color:var(--land)}
 .srcs em.z{color:var(--mute);font-weight:500}
-@media(max-width:600px){.more{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.more select:first-child{grid-column:1/-1}
+@media(max-width:600px){.mode button{font-size:14px;padding:4px 2px;line-height:1.25}.mode i{display:block;margin:0}.item.pl{grid-template-columns:122px minmax(0,1fr) auto}.plate{font-size:18px;gap:6px;padding:2px 5px}.plate small{padding-inline-start:6px;font-size:12px}.item.pl .t{font-size:14.5px}.nrow input,.nrow select{padding:9px 8px}
+  .more{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.more select:first-child{grid-column:1/-1}
   .item{grid-template-columns:58px minmax(0,1fr) auto;gap:10px}.time{font-size:18px}.time.ago{font-size:13.5px}.rem b{font-size:21px}.rem span{font-size:11.5px}}
 </style>
 </head>
@@ -90,6 +107,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--red);outli
     <div class="mode" role="tablist">
       <button data-m="auc" role="tab">🔨 مزادات<i id="mAuc"></i></button>
       <button data-m="ads" role="tab">📢 إعلانات<i id="mAds"></i></button>
+      <button data-m="num" role="tab">🔢 أرقام<i id="mNum"></i></button>
     </div>
     <div class="top"><h1 id="h1">مزادات عُمان</h1><div class="upd" id="upd">جاري التحميل…</div></div>
     <div class="next" id="next"></div>
@@ -103,6 +121,11 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--red);outli
     <input id="q" type="search" placeholder="بحث: ولاية، سيارة، رقم، سكني…" autocomplete="off">
     <button class="fbtn" id="fbtn">⚙︎ فلاتر</button>
   </div>
+  <div class="nrow">
+    <select id="match" aria-label="طريقة البحث"><option value="in">يحتوي</option><option value="start">يبدأ به</option><option value="end">ينتهي به</option><option value="eq">مطابق</option></select>
+    <input id="pmin" type="text" inputmode="numeric" placeholder="السعر من" aria-label="السعر من" autocomplete="off">
+    <input id="pmax" type="text" inputmode="numeric" placeholder="السعر إلى" aria-label="السعر إلى" autocomplete="off">
+  </div>
   <div class="more" id="more">
     <select id="when"></select>
     <select id="gov"><option value="">كل المحافظات</option></select>
@@ -115,6 +138,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--red);outli
   </div>
 </div></div>
 <main class="wrap" id="list"></main>
+<div class="wrap"><div class="ext" id="ext"></div></div>
 <section class="wrap src">
   <h2>المنصات</h2>
   <p id="srcNote"></p>
@@ -124,11 +148,14 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--red);outli
 {
 const CATS={
   auc:{land:{n:"🏠 أراضي وعقارات",c:"var(--land)"},car:{n:"🚗 مركبات",c:"var(--car)"},proj:{n:"🏗️ مشاريع ومعدات",c:"var(--proj)"},num:{n:"🔢 أرقام مميزة",c:"var(--num)"}},
-  ads:{land:{n:"🏠 أراضي",c:"var(--land)"},car:{n:"🚗 سيارات",c:"var(--car)"},home:{n:"🏡 بيوت وفلل",c:"var(--home)"},other:{n:"📦 غيره",c:"var(--proj)"}}};
+  ads:{land:{n:"🏠 أراضي",c:"var(--land)"},car:{n:"🚗 سيارات",c:"var(--car)"},home:{n:"🏡 بيوت وفلل",c:"var(--home)"},other:{n:"📦 غيره",c:"var(--proj)"}},
+  num:{d2:{n:"أحادي وثنائي"},d3:{n:"ثلاثي"},d4:{n:"رباعي"},d5:{n:"خماسي"},rep:{n:"✨ مكرر ومتشابه"},un:{n:"الرقم داخل الإعلان"}}};
 const WHEN={auc:[["","كل المواعيد"],["0","اليوم"],["1","بكرة"],["2","بعد بكرة"],["w1","خلال أسبوع"],["w2","خلال أسبوعين"],["later","بعد أسبوعين"]],
   ads:[["","أي وقت نزل"],["d1","آخر 24 ساعة"],["d3","آخر 3 أيام"],["d7","آخر أسبوع"]]};
+WHEN.num=WHEN.ads;
 const SORT={auc:[["time","الأقرب موعداً"],["low","الأقل سعراً"],["high","الأعلى سعراً"],["new","الأحدث نزولاً"]],
-  ads:[["new","الأحدث"],["low","الأقل سعراً"],["high","الأعلى سعراً"]]};
+  ads:[["new","الأحدث"],["low","الأقل سعراً"],["high","الأعلى سعراً"]],
+  num:[["new","الأحدث"],["low","الأقل سعراً"],["high","الأعلى سعراً"],["short","الأقصر رقمًا"]]};
 const DAYS=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
 const MONTHS=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 const H=3600e3,D=24*H;
@@ -145,13 +172,14 @@ function left(ms){const m=Math.floor(ms/6e4),d=Math.floor(m/1440),h=Math.floor(m
 function ago(ms){const m=Math.max(0,Math.floor(ms/6e4));if(m<60)return `قبل ${m} د`;const h=Math.floor(m/60);if(h<24)return `قبل ${h} س`;return `قبل ${Math.floor(h/24)} يوم`}
 function clock(ms){const s=Math.floor(ms/1e3),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,p=n=>String(n).padStart(2,"0");return (d?d+"d ":"")+p(h)+":"+p(m)+":"+p(x)}
 
-let mode=(location.hash==="#ads"?"ads":location.hash==="#auc"?"auc":store.get("mode","auc"));
+let mode=(location.hash==="#ads"?"ads":location.hash==="#num"?"num":location.hash==="#auc"?"auc":store.get("mode","auc"));
 const S={auc:{items:[],sources:[],upd:0,view:"all",cat:"all",fav:new Set(store.get("fav",[])),last:store.get("lastVisit",0),fk:"fav",lk:"lastVisit",file:"data.json"},
-         ads:{items:[],sources:[],upd:0,view:"all",cat:"all",fav:new Set(store.get("favAds",[])),last:store.get("lastVisitAds",0),fk:"favAds",lk:"lastVisitAds",file:"ads.json"}};
+         ads:{items:[],sources:[],upd:0,view:"all",cat:"all",fav:new Set(store.get("favAds",[])),last:store.get("lastVisitAds",0),fk:"favAds",lk:"lastVisitAds",file:"ads.json"},
+         num:{items:[],sources:[],upd:0,view:"all",cat:"all",fav:new Set(store.get("favNum",[])),last:store.get("lastVisitNum",0),fk:"favNum",lk:"lastVisitNum",file:"plates.json"}};
 const st=()=>S[mode];
 // auctions helpers
 const key=i=>i.ts&&i.ts>Date.now()?i.ts:(i.te||i.ts||Infinity);
-const alive=i=>{if(mode==="ads")return true;const last=i.te||(i.ts?i.ts+H:null);return last==null||last>Date.now()};
+const alive=i=>{if(mode!=="auc")return true;const last=i.te||(i.ts?i.ts+H:null);return last==null||last>Date.now()};
 const isNew=i=>st().last&&i.fs>st().last;
 
 async function loadOne(m){
@@ -165,31 +193,34 @@ async function loadOne(m){
   }catch(e){s.ok=false}
 }
 let first=true;
-async function load(){await Promise.all([loadOne("auc"),loadOne("ads")]);setMode(mode,!first);first=false}
+async function load(){await Promise.all([loadOne("auc"),loadOne("ads"),loadOne("num")]);setMode(mode,!first);first=false}
 
 function setMode(m,keepFilters){
   const keep=keepFilters?Object.fromEntries(["when","gov","site","sort"].map(id=>[id,$(id).value])):{};
   mode=m;store.set("mode",m);try{history.replaceState(null,"","#"+m)}catch(e){}
-  document.body.classList.toggle("ads",m==="ads");
+  document.body.classList.toggle("ads",m==="ads");document.body.classList.toggle("nums",m==="num");
   document.querySelectorAll(".mode button").forEach(b=>b.classList.toggle("on",b.dataset.m===m));
-  $("h1").textContent=m==="ads"?"إعلانات عُمان":"مزادات عُمان";
-  document.title=m==="ads"?"إعلانات عُمان":"مزادات عُمان";
+  const T={ads:"إعلانات عُمان",auc:"مزادات عُمان",num:"أرقام السيارات"}[m];
+  $("h1").textContent=T;
+  document.title=T;
   $("mAuc").textContent=S.auc.items.filter(i=>{const l=i.te||(i.ts?i.ts+H:null);return l==null||l>Date.now()}).length||"";
-  $("mAds").textContent=S.ads.items.length||"";
+  $("mAds").textContent=S.ads.items.length||"";$("mNum").textContent=S.num.items.length||"";
   const s=st();
   $("upd").textContent=s.ok?"آخر فحص: "+dayName(mDay(s.upd))+" "+mTime(s.upd):"تعذّر تحميل البيانات، حدّث الصفحة";
-  $("rem").innerHTML=(m==="ads"
+  $("rem").innerHTML=(m==="num"
+    ?[["today","nToday","نزل اليوم"],["new","nNew","🔴 جديد"],["fav","nFav","⭐ متابعاتي"],["cheap","nCheap","💰 تحت 300"]]
+    :m==="ads"
     ?[["today","nToday","نزل اليوم"],["new","nNew","🔴 جديد"],["fav","nFav","⭐ متابعاتي"],["cheap","nCheap","💰 تحت 10 آلاف"]]
     :[["today","nToday","اليوم"],["tomorrow","nTom","بكرة"],["new","nNew","🔴 جديد"],["fav","nFav","⭐ متابعاتي"]])
     .map(([v,id,l])=>`<button data-v="${v}"><b id="${id}">0</b><span>${l}</span></button>`).join("");
-  $("q").placeholder=m==="ads"?"بحث: ولاية، سيارة، موديل، سكني…":"بحث: ولاية، سيارة، رقم، سكني…";
+  $("q").placeholder=m==="num"?"اكتب الرقم: 555 أو 555 ر ر":m==="ads"?"بحث: ولاية، سيارة، موديل، سكني…":"بحث: ولاية، سيارة، رقم، سكني…";
   $("when").innerHTML=WHEN[m].map(([v,l])=>`<option value="${v}">${l}</option>`).join("");
   $("sort").innerHTML=SORT[m].map(([v,l])=>`<option value="${v}">${l}</option>`).join("");
   const fill=(id,arr,all)=>{$(id).innerHTML=`<option value="">${all}</option>`+arr.map(g=>`<option>${esc(g)}</option>`).join("")};
   fill("gov",[...new Set(s.items.map(i=>i.gov).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ar")),"كل المحافظات");
   fill("site",[...new Set(s.items.map(i=>i.src))],"كل المنصات");
   for(const [id,v] of Object.entries(keep)){if(v&&[...$(id).options].some(o=>o.value===v))$(id).value=v}
-  $("srcNote").textContent=m==="ads"?"الرقم جنب كل منصة يعني كم إعلان منها في الصفحة الحين. الإعلانات تتحدّث كل يوم.":"الرقم جنب كل منصة يعني كم إعلان قادم منها في الصفحة الحين.";
+  $("srcNote").textContent=m==="num"?"العدد جنب كل منصة هو العروض المقروءة منها. العرض يبقى 21 يومًا بعد آخر ظهور له، فقد يكون بعضها انباع: تأكد من البائع.":m==="ads"?"الرقم جنب كل منصة يعني كم إعلان منها في الصفحة الحين. الإعلانات تتحدّث كل يوم.":"الرقم جنب كل منصة يعني كم إعلان قادم منها في الصفحة الحين.";
   $("srcs").innerHTML=s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}<em class="${x.count?"":"z"}">${x.count?x.count+" إعلان":"لا يوجد حالياً"}</em></b><span>${esc(x.desc)}</span></a>`).join("");
   render();tick();
   setTimeout(()=>{if(mode===m)store.set(S[m].lk,Date.now())},5000);
@@ -213,7 +244,62 @@ function abucket(i){
   if(n<=0)return [0,"نزل اليوم"];if(n===1)return [1,"أمس"];if(n<=7)return [2,"هذا الأسبوع"];return [3,"أقدم"];
 }
 
+const A2L={"ا":"A","أ":"A","ب":"B","ح":"H","د":"D","ر":"R","س":"S","ط":"T","ك":"K","ل":"L","م":"M","و":"W","ي":"Y","ى":"Y"};
+const L2A={A:"أ",B:"ب",H:"ح",D:"د",R:"ر",S:"س",T:"ط",K:"ك",L:"ل",M:"م",W:"و",Y:"ي"};
+const west=s=>String(s).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[٬,]/g,"");
+const amount=id=>{const v=parseFloat(west($(id).value));return isNaN(v)?null:v};
+const pretty=n=>n.length>1&&(new Set(n).size===1||(n.length>=3&&(/(.)\1\1/.test(n)||n===[...n].reverse().join("")))||(n.length===4&&(n.slice(0,2)===n.slice(2)||(n[0]===n[1]&&n[2]===n[3]))));
+const inCat=(i,k)=>k==="all"||(k==="un"?!i.plates.length:i.plates.some(p=>k==="rep"?pretty(p.n):k==="d2"?p.n.length<=2:p.n.length===+k[1]));
+function parseQ(){const q=west($("q").value).trim();return {q,d:(q.match(/\d+/)||[""])[0],l:[...q.replace(/[\d\s\/*-]/g,"")].map(c=>A2L[c]||c.toUpperCase()).join("")}}
+function hitPlate(p,Q){
+  if(Q.d){const m=$("match").value;if(!(m==="eq"?p.n===Q.d:m==="start"?p.n.startsWith(Q.d):m==="end"?p.n.endsWith(Q.d):p.n.includes(Q.d)))return false}
+  return !Q.l||p.l===Q.l||(Q.l.length===1&&p.l.includes(Q.l));
+}
+function plateHtml(p,com,Q){
+  let n=esc(p.n);
+  if(Q.d&&hitPlate(p,Q)){const m=$("match").value,at=m==="end"?p.n.length-Q.d.length:p.n.indexOf(Q.d);n=p.n.slice(0,at)+"<mark>"+Q.d+"</mark>"+p.n.slice(at+Q.d.length)}
+  return `<div class="plate${com?" com":""}"><span>${n}</span>${p.l?`<small>${[...p.l].map(c=>L2A[c]||c).join(" ")}<br>${esc([...p.l].join(" "))}</small>`:""}</div>`;
+}
+function renderExt(Q){
+  const n=Q.d||"",g=t=>"https://www.google.com/search?q="+encodeURIComponent(t),w=n?`"${n}" `:"";
+  const links=[["السوق المفتوح",n?g(w+"رقم للبيع site:om.opensooq.com"):"https://om.opensooq.com/en/cars/car-plate-numbers"],
+    ["إنستقرام",n?g(w+"رقم سيارة عمان للبيع site:instagram.com"):"https://www.instagram.com/111num/"],
+    ["فيسبوك","https://www.facebook.com/search/posts/?q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())],
+    ["X","https://x.com/search?f=live&q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())],
+    ["تيك توك","https://www.tiktok.com/search?q="+encodeURIComponent((n+" رقم سيارة للبيع عمان").trim())]];
+  const h=`<p>${n?`ابحث عن <b>${esc(n)}</b> في المواقع اللي ما تسمح بالقراءة التلقائية:`:"هذي المواقع ما تسمح بالقراءة التلقائية، افتحها بضغطة. اكتب رقمًا في البحث وتفتح لك عليه:"}</p><div>${links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`).join("")}</div>`;
+  if($("ext").dataset.k!==n||!$("ext").innerHTML){$("ext").innerHTML=h;$("ext").dataset.k=n}
+}
+function renderNum(){
+  const now=Date.now(),s=st(),live=s.items,CAT=CATS.num,Q=parseQ(),lo=amount("pmin"),hi=amount("pmax");
+  const isT=i=>dayIdx(i.tp||i.fs)===0,cheap=i=>i.price!=null&&i.price<=300;
+  const views={today:isT,new:isNew,fav:i=>s.fav.has(i.id),cheap};
+  $("nToday").textContent=live.filter(isT).length;$("nNew").textContent=live.filter(isNew).length;
+  $("nFav").textContent=live.filter(views.fav).length;$("nCheap").textContent=live.filter(cheap).length;
+  document.querySelectorAll(".rem button").forEach(b=>b.classList.toggle("on",b.dataset.v===s.view));
+  $("alert").classList.remove("show");
+  const sv=$("site").value,w=$("when").value,so=$("sort").value||"new";
+  $("fbtn").classList.toggle("on",!!(sv||w||so!=="new"));
+  const base=live.filter(i=>(!Q.q||(Q.d||(Q.l&&Q.l.length<=2&&/^[A-Z]+$/.test(Q.l))?i.plates.some(p=>hitPlate(p,Q)):i.title.toLowerCase().includes(Q.q.toLowerCase())))
+    &&(lo==null||(i.price!=null&&i.price>=lo))&&(hi==null||(i.price!=null&&i.price<=hi))
+    &&(!sv||i.src===sv)&&(!w||now-(i.tp||i.fs)<=+w.slice(1)*D)&&(!views[s.view]||views[s.view](i)));
+  $("tabs").innerHTML=[["all","الكل"],...Object.entries(CAT).map(([k,v])=>[k,v.n])]
+    .map(([k,n])=>`<button class="tab ${s.cat===k?"act":""}" data-k="${k}">${n}<i>${base.filter(i=>inCat(i,k)).length}</i></button>`).join("");
+  renderExt(Q);
+  const L=base.filter(i=>inCat(i,s.cat)),len=i=>i.plates.length?Math.min(...i.plates.map(p=>p.n.length)):9;
+  L.sort((a,b)=>so==="low"?(a.price??1e12)-(b.price??1e12):so==="high"?(b.price??-1)-(a.price??-1):so==="short"?len(a)-len(b)||(a.price??1e12)-(b.price??1e12):(b.tp||b.fs)-(a.tp||a.fs));
+  if(!L.length){$("list").innerHTML=`<div class="empty">${!s.ok?"تعذّر تحميل الأرقام، حدّث الصفحة.":s.view==="fav"?"ما حفظت أي رقم بعد. اضغط ⭐ على الرقم اللي يعجبك.":"ما فيه رقم معروض بهذا الاختيار حاليًا. وسّع السعر، أو جرّب المواقع تحت."}</div>`;return}
+  $("list").innerHTML=`<section class="day"><h2>${Q.d?`نتائج ${esc(Q.d)}`:"المعروض للبيع"}<small>${L.length} عرض</small></h2>${L.map(i=>`<div class="item pl">
+    <div class="plates">${i.plates.length?i.plates.map(p=>plateHtml(p,i.com,Q)).join(""):`<div class="plate un">الرقم داخل الإعلان</div>`}</div>
+    <div><div class="meta" style="margin:0"><span class="price">${i.price==null?"السعر عند البائع":omr(i.price)}</span>${i.was?`<span class="was">${omr(i.was)}</span>`:""}</div>
+      <div class="t">${isNew(i)?'<span class="new">جديد</span>':""}<a href="${esc(i.url)}" target="_blank" rel="noopener"><bdi>${esc(i.title)}</bdi></a></div>
+      <div class="meta"><span>${esc(i.src)}</span><span>${i.tp?"نزل "+ago(now-i.tp):now-i.fs<36e5?"رصدناه الحين":"رصدناه "+ago(now-i.fs)}</span></div></div>
+    <div class="side"><button class="star ${s.fav.has(i.id)?"on":""}" data-id="${esc(i.id)}" aria-label="متابعة">${s.fav.has(i.id)?"★":"☆"}</button><a class="go" href="${esc(i.url)}" target="_blank" rel="noopener">افتح ←</a></div>
+  </div>`).join("")}</section>`;
+}
+
 function render(){
+  if(mode==="num")return renderNum();
   const now=Date.now(),s=st(),CAT=CATS[mode],A=mode==="ads";
   const live=s.items.filter(alive);
   const nN=live.filter(isNew),nF=live.filter(i=>s.fav.has(i.id));
@@ -283,6 +369,7 @@ function render(){
 
 function tick(){
   const now=Date.now(),s=st();
+  if(mode==="num"){$("next").innerHTML=`<div class="lbl">اكتب الرقم اللي في بالك، مثل 555، ويطلع لك كل معروض فيه مع السعر والرابط.</div>`;return}
   if(mode==="ads"){
     const n=s.items.filter(i=>i.tp).sort((a,b)=>b.tp-a.tp)[0];
     $("next").innerHTML=n?`<div class="lbl">أحدث إعلان نزل ${ago(now-n.tp)}</div>
@@ -300,7 +387,7 @@ function tick(){
 }
 
 document.addEventListener("click",e=>{
-  const mb=e.target.closest(".mode button");if(mb){if(mb.dataset.m!==mode){$("q").value="";$("price").value="";setMode(mb.dataset.m)}return}
+  const mb=e.target.closest(".mode button");if(mb){if(mb.dataset.m!==mode){$("q").value="";$("price").value="";$("pmin").value="";$("pmax").value="";$("match").value="in";setMode(mb.dataset.m)}return}
   const s=st();
   const sb=e.target.closest(".star");
   if(sb){const id=sb.dataset.id;s.fav.has(id)?s.fav.delete(id):s.fav.add(id);store.set(s.fk,[...s.fav]);render();return}
@@ -308,7 +395,7 @@ document.addEventListener("click",e=>{
   const rb=e.target.closest(".rem button");if(rb){s.view=s.view===rb.dataset.v?"all":rb.dataset.v;render();$("list").scrollIntoView({behavior:"smooth"});return}
   if(e.target.closest("#fbtn"))$("more").classList.toggle("open");
 });
-["q","gov","site","price","when","sort"].forEach(id=>$(id).addEventListener("input",render));
+["match","pmin","pmax","q","gov","site","price","when","sort"].forEach(id=>$(id).addEventListener("input",render));
 setInterval(tick,1000);setInterval(render,60000);setInterval(load,15*60000);
 load();
 }
