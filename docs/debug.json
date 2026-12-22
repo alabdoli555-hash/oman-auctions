@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T23:05:14.517675+04:00",
+ "run": "2026-12-22T05:31:02.004422+04:00",
  "ebid_links": 0,
  "ebid_items": 0,
  "mzadcom": {
@@ -67,11 +67,7 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
@@ -79,7 +75,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "items": 0
+   },
+   {
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
     "items": 0
    },
    {
@@ -99,11 +99,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
+    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
+    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
     "items": 0
    },
    {
@@ -279,7 +279,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-21 11:49:17",
     "updated_at": "2026-12-21 11:49:17",
-    "server_time": "2026-12-21 23:05:47",
+    "server_time": "2026-12-22 05:31:34",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -406,7 +406,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-21 11:49:17",
     "updated_at": "2026-12-21 11:49:17",
-    "server_time": "2026-12-21 23:05:47",
+    "server_time": "2026-12-22 05:31:34",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -518,11 +518,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•**•\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•••*\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•**•\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•••*\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -732,7 +732,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/cf921a16-3da1-4a18-905a-5b637404187e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/3708067c-4b4d-41ab-b765-812230fddfd5'}, 'id': '7f5a68f0-dce2-4c8e-aefc-94dbde6698ea'}",
     "item_status": "bid",
     "min_bid": "20.0",
-    "modified_date": "Mon, 21 Dec 2026 23:04:09 GMT",
+    "modified_date": "Tue, 22 Dec 2026 05:17:30 GMT",
     "owner_title": "{'ar': 'المؤسسة العامة للمناطق الصناعية - مدائن', 'en': 'Public Establishment for Industrial Estates - Madayn'}",
     "start_date": "Sun, 20 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1 :  مجموعة أغراض متنوعة - محافظة الداخلية - صناعية نزوى', 'en': 'NO 1: Assorted items - Ad Dakhiliyah Governorate - Nizwa Industrial Area'}",
@@ -747,7 +747,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/82146af7-a183-4945-9c08-3fa6b2cc7976', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/84e1cfd0-ec55-4f4e-880d-ec98fc3eaeb7'}, 'id': '54b272b0-afe2-4b54-a27e-53c3dd40a484'}",
     "item_status": "open",
     "min_bid": "100.0",
-    "modified_date": "Mon, 21 Dec 2026 23:04:26 GMT",
+    "modified_date": "Tue, 22 Dec 2026 04:31:39 GMT",
     "owner_title": "{'ar': 'وزارة الدفاع', 'en': 'Ministry of Defense'}",
     "start_date": "Sat, 26 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم1: سبائك الرصاص', 'en': 'No. 1: Lead Ingots'}",
