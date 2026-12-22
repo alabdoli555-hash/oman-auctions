@@ -1,6 +1,309 @@
 {
-"updated": "2026-12-22T13:35:24+04:00",
+"updated": "2026-12-22T21:15:49+04:00",
 "items": [
+{
+"id": "on-1767",
+"src": "عُمانيستا",
+"title": "ابحث عن 7022",
+"plates": [
+{
+"n": "7022",
+"l": ""
+}
+],
+"price": 20,
+"com": false,
+"posted": "2026-12-22T21:04+04:00",
+"url": "https://omanista.com/market/listing/1767/legacy-listing-2245",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-4447",
+"src": "عُمانيستا",
+"title": "رقم للبيع 8565 أ أ",
+"plates": [
+{
+"n": "8565",
+"l": "AA"
+}
+],
+"price": 1500,
+"com": false,
+"posted": "2026-12-22T20:08+04:00",
+"url": "https://omanista.com/market/listing/4447/legacy-listing-10042",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-4285",
+"src": "عُمانيستا",
+"title": "رقم رباعي للبيع",
+"plates": [
+{
+"n": "9448",
+"l": "WW"
+}
+],
+"price": 300,
+"com": false,
+"posted": "2026-12-22T19:30+04:00",
+"url": "https://omanista.com/market/listing/4285/legacy-listing-9168",
+"checked": true,
+"first_seen": "2026-12-22T06:26+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-4148",
+"src": "عُمانيستا",
+"title": "رقم خماسي للبيع",
+"plates": [
+{
+"n": "10700",
+"l": ""
+}
+],
+"price": 530,
+"com": false,
+"posted": "2026-12-22T19:04+04:00",
+"url": "https://omanista.com/market/listing/4148/legacy-listing-8337",
+"checked": true,
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-1634",
+"src": "عُمانيستا",
+"title": "للبيع أرقام مركبات مميزه",
+"plates": [
+{
+"n": "797",
+"l": ""
+},
+{
+"n": "520",
+"l": ""
+},
+{
+"n": "884",
+"l": ""
+},
+{
+"n": "454",
+"l": ""
+},
+{
+"n": "474",
+"l": ""
+},
+{
+"n": "183",
+"l": ""
+}
+],
+"price": 2000,
+"com": false,
+"posted": "2026-12-22T19:03+04:00",
+"url": "https://omanista.com/market/listing/1634/legacy-listing-2085",
+"checked": true,
+"first_seen": "2026-12-21T23:57+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-2249",
+"src": "عُمانيستا",
+"title": "رقم سيارة للبيع 18818",
+"plates": [
+{
+"n": "18818",
+"l": ""
+}
+],
+"price": 1500,
+"com": false,
+"posted": "2026-12-22T18:57+04:00",
+"url": "https://omanista.com/market/listing/2249/legacy-listing-3039",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-1906",
+"src": "عُمانيستا",
+"title": "للبيع رقم مميز جدا للإستفسار 94330630",
+"plates": [],
+"price": 23,
+"com": false,
+"posted": "2026-12-22T18:55+04:00",
+"url": "https://omanista.com/market/listing/1906/legacy-listing-2416",
+"checked": true,
+"first_seen": "2026-12-21T23:57+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-4407",
+"src": "عُمانيستا",
+"title": "رقم سياره للبيع",
+"plates": [],
+"price": 500,
+"com": false,
+"posted": "2026-12-22T18:19+04:00",
+"url": "https://omanista.com/market/listing/4407/legacy-listing-9830",
+"checked": true,
+"first_seen": "2026-12-21T14:03+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-5947",
+"src": "عُمانيستا",
+"title": "رقم سيارة مميز للبيع",
+"plates": [],
+"price": 4000,
+"com": false,
+"posted": "2026-12-22T18:06+04:00",
+"url": "https://omanista.com/market/listing/5947/legacy-listing-17203",
+"checked": true,
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-5556",
+"src": "عُمانيستا",
+"title": "بيع رقم مميز 35000",
+"plates": [
+{
+"n": "35000",
+"l": ""
+}
+],
+"price": 3000,
+"com": false,
+"posted": "2026-12-22T17:53+04:00",
+"url": "https://omanista.com/market/listing/5556/legacy-listing-14880",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-1168",
+"src": "عُمانيستا",
+"title": "رقم رباعي مخزن ف الجهاز 9328 ر ي",
+"plates": [
+{
+"n": "9328",
+"l": "RY"
+}
+],
+"price": 90,
+"com": false,
+"posted": "2026-12-22T17:47+04:00",
+"url": "https://omanista.com/market/listing/1168/legacy-listing-1489",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-3100",
+"src": "عُمانيستا",
+"title": "رقم خاص للبيع",
+"plates": [],
+"price": 100,
+"com": false,
+"posted": "2026-12-22T17:42+04:00",
+"url": "https://omanista.com/market/listing/3100/legacy-listing-4655",
+"checked": true,
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-3404",
+"src": "عُمانيستا",
+"title": "رقم ثلاثي رمزين متشابهين",
+"plates": [
+{
+"n": "588",
+"l": ""
+}
+],
+"price": null,
+"com": false,
+"posted": "2026-12-22T17:39+04:00",
+"url": "https://omanista.com/market/listing/3404/legacy-listing-5923",
+"checked": true,
+"first_seen": "2026-12-21T14:05+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-6158",
+"src": "عُمانيستا",
+"title": "77037",
+"plates": [
+{
+"n": "77037",
+"l": ""
+}
+],
+"price": 200,
+"com": false,
+"posted": "2026-12-22T17:38+04:00",
+"url": "https://omanista.com/market/listing/6158/legacy-listing-18652",
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-1017",
+"src": "عُمانيستا",
+"title": "رقم خماسي مميز للبيع",
+"plates": [
+{
+"n": "53333",
+"l": ""
+}
+],
+"price": 3000,
+"com": false,
+"posted": "2026-12-22T17:37+04:00",
+"url": "https://omanista.com/market/listing/1017/legacy-listing-1306",
+"checked": true,
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-5484",
+"src": "عُمانيستا",
+"title": "رقم مميز من المالك",
+"plates": [],
+"price": 200,
+"com": false,
+"posted": "2026-12-22T17:08+04:00",
+"url": "https://omanista.com/market/listing/5484/legacy-listing-13579",
+"checked": true,
+"first_seen": "2026-12-21T14:03+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-2923",
+"src": "عُمانيستا",
+"title": "للبيع رقم مميز",
+"plates": [],
+"price": 230000,
+"com": false,
+"posted": "2026-12-22T17:04+04:00",
+"url": "https://omanista.com/market/listing/2923/legacy-listing-4214",
+"checked": true,
+"first_seen": "2026-12-22T06:26+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
+{
+"id": "on-5624",
+"src": "عُمانيستا",
+"title": "رقم مميز للمستقبل للجادين يلي حاب يكشخ",
+"plates": [],
+"price": 600,
+"com": false,
+"posted": "2026-12-22T17:01+04:00",
+"url": "https://omanista.com/market/listing/5624/legacy-listing-15597",
+"checked": true,
+"first_seen": "2026-12-22T21:15+04:00",
+"last_seen": "2026-12-22T21:15+04:00"
+},
 {
 "id": "on-1084",
 "src": "عُمانيستا",
@@ -437,19 +740,6 @@
 "last_seen": "2026-12-22T06:26+04:00"
 },
 {
-"id": "on-2923",
-"src": "عُمانيستا",
-"title": "للبيع رقم مميز",
-"plates": [],
-"price": 230000,
-"com": false,
-"posted": "2026-12-22T04:18+04:00",
-"url": "https://omanista.com/market/listing/2923/legacy-listing-4214",
-"checked": true,
-"first_seen": "2026-12-22T06:26+04:00",
-"last_seen": "2026-12-22T06:26+04:00"
-},
-{
 "id": "on-1244",
 "src": "عُمانيستا",
 "title": "رقم للبيع",
@@ -518,75 +808,6 @@
 "checked": true,
 "first_seen": "2026-12-22T06:26+04:00",
 "last_seen": "2026-12-22T06:26+04:00"
-},
-{
-"id": "on-4285",
-"src": "عُمانيستا",
-"title": "رقم رباعي للبيع",
-"plates": [
-{
-"n": "9448",
-"l": "WW"
-}
-],
-"price": 300,
-"com": false,
-"posted": "2026-12-22T02:39+04:00",
-"url": "https://omanista.com/market/listing/4285/legacy-listing-9168",
-"checked": true,
-"first_seen": "2026-12-22T06:26+04:00",
-"last_seen": "2026-12-22T06:26+04:00"
-},
-{
-"id": "on-1634",
-"src": "عُمانيستا",
-"title": "للبيع أرقام مركبات مميزه",
-"plates": [
-{
-"n": "797",
-"l": ""
-},
-{
-"n": "520",
-"l": ""
-},
-{
-"n": "884",
-"l": ""
-},
-{
-"n": "454",
-"l": ""
-},
-{
-"n": "474",
-"l": ""
-},
-{
-"n": "183",
-"l": ""
-}
-],
-"price": 2000,
-"com": false,
-"posted": "2026-12-21T23:38+04:00",
-"url": "https://omanista.com/market/listing/1634/legacy-listing-2085",
-"checked": true,
-"first_seen": "2026-12-21T23:57+04:00",
-"last_seen": "2026-12-21T23:57+04:00"
-},
-{
-"id": "on-1906",
-"src": "عُمانيستا",
-"title": "للبيع رقم مميز جدا للإستفسار 94330630",
-"plates": [],
-"price": 23,
-"com": false,
-"posted": "2026-12-21T23:30+04:00",
-"url": "https://omanista.com/market/listing/1906/legacy-listing-2416",
-"checked": true,
-"first_seen": "2026-12-21T23:57+04:00",
-"last_seen": "2026-12-21T23:57+04:00"
 },
 {
 "id": "on-6055",
@@ -1143,23 +1364,6 @@
 "last_seen": "2026-12-21T14:03+04:00"
 },
 {
-"id": "on-1169",
-"src": "عُمانيستا",
-"title": "رقم رباعي مخزن ف الجهاز 9328 ر ي",
-"plates": [
-{
-"n": "9328",
-"l": "RY"
-}
-],
-"price": 90,
-"com": false,
-"posted": "2026-12-21T13:59+04:00",
-"url": "https://omanista.com/market/listing/1169/legacy-listing-1490",
-"first_seen": "2026-12-21T14:04+04:00",
-"last_seen": "2026-12-21T14:08+04:00"
-},
-{
 "id": "on-6672",
 "src": "عُمانيستا",
 "title": "المعبيله",
@@ -1170,37 +1374,6 @@
 "url": "https://omanista.com/market/listing/6672/legacy-listing-4802",
 "checked": true,
 "first_seen": "2026-12-21T14:04+04:00",
-"last_seen": "2026-12-21T14:08+04:00"
-},
-{
-"id": "on-4407",
-"src": "عُمانيستا",
-"title": "رقم سياره للبيع",
-"plates": [],
-"price": 500,
-"com": false,
-"posted": "2026-12-21T12:11+04:00",
-"url": "https://omanista.com/market/listing/4407/legacy-listing-9830",
-"checked": true,
-"first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:08+04:00"
-},
-{
-"id": "on-3404",
-"src": "عُمانيستا",
-"title": "رقم ثلاثي رمزين متشابهين",
-"plates": [
-{
-"n": "588",
-"l": ""
-}
-],
-"price": null,
-"com": false,
-"posted": "2026-12-21T12:02+04:00",
-"url": "https://omanista.com/market/listing/3404/legacy-listing-5923",
-"checked": true,
-"first_seen": "2026-12-21T14:05+04:00",
 "last_seen": "2026-12-21T14:08+04:00"
 },
 {
@@ -1286,19 +1459,6 @@
 "com": true,
 "posted": "2026-12-21T10:20+04:00",
 "url": "https://omanista.com/market/listing/7087/legacy-listing-8197",
-"first_seen": "2026-12-21T14:03+04:00",
-"last_seen": "2026-12-21T14:08+04:00"
-},
-{
-"id": "on-5484",
-"src": "عُمانيستا",
-"title": "رقم مميز من المالك",
-"plates": [],
-"price": 200,
-"com": false,
-"posted": "2026-12-21T09:58+04:00",
-"url": "https://omanista.com/market/listing/5484/legacy-listing-13579",
-"checked": true,
 "first_seen": "2026-12-21T14:03+04:00",
 "last_seen": "2026-12-21T14:08+04:00"
 },
@@ -1647,7 +1807,7 @@
 "desc": "سوق عُمانيستا، قسم لوحات السيارات",
 "url": "https://omanista.com/sooqc/vehicles/car-plates",
 "ok": true,
-"count": 60
+"count": 70
 },
 {
 "name": "dubizzle",
@@ -1660,14 +1820,14 @@
 "name": "سوق عُماني",
 "desc": "لوحات سيارات مميزة للبيع",
 "url": "https://sooqomani.com/en/listing-category/cars-vehicles/car-plates/",
-"ok": true,
+"ok": false,
 "count": 5
 }
 ],
 "status": {
 "Sooq Cars": "HTTP 403",
 "عُمانيستا": "ok",
-"dubizzle": "HTTP 503",
-"سوق عُماني": "ok"
+"dubizzle": "robots.txt لا يسمح",
+"سوق عُماني": "HTTP 403"
 }
 }
