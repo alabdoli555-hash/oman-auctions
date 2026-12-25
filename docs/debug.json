@@ -1,431 +1,30 @@
 {
- "run": "2026-12-25T03:30:11.477053+04:00",
- "ebid_links": 141,
- "ebid_items": 141,
+ "run": "2026-12-25T10:12:32.624420+04:00",
+ "ebid_links": 0,
+ "ebid_items": 0,
  "mzadcom": {
   "pages": [
    {
     "url": "https://www.mzadcom.om/auctions?sec=main&type=active",
-    "cards": 14
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
    },
    {
     "url": "https://www.mzadcom.om/auctions?sec=main&type=upcoming",
-    "cards": 5
+    "cards": 0
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 44
+    "error": "Page.goto: net::ERR_ABORTED at https://www.mzadcom.om/?type=auctions\nCall log:\n  - navigating to \"https://www.mzadcom.om/?type=auctions\", waiting until \"domcontentloaded\"\n"
    }
   ],
-  "apis": [
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_organizations?is_active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=active&lang=ar&sort=newest&grouped=1",
-    "items": 9
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/all_auctions?limit=9&page=1&section=main&type=upcoming&lang=ar&sort=newest&grouped=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active_organizations?",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/today/auctions?limit=100",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/auctions_chart_data/main",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/about_counts",
-    "items": 0
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/active/auctions?limit=100",
-    "items": 4
-   },
-   {
-    "url": "https://mzadcom.om/services/public/api/previous/auctions?limit=100",
-    "items": 5
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   }
-  ],
-  "raw_cards": [
-   {
-    "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٦:٥٢ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٦:٥٢ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4770",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n09\nيوم\n07\nساعة\n23\nدقيقة\n09\nثانية\nMZAD-4770\nمركبات\nLot 1: Pick Up 5164 - 2016\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4771",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n09\nيوم\n07\nساعة\n23\nدقيقة\n09\nثانية\nMZAD-4771\nمركبات\nLot 2: Nissan Patrol 3348 - 2021\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:15 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4772",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n09\nيوم\n07\nساعة\n23\nدقيقة\n09\nثانية\nMZAD-4772\nمركبات\nLot 3: Toyota Land Cruiser 1679 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:30 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/auction-details/4773",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n09\nيوم\n07\nساعة\n23\nدقيقة\n09\nثانية\nMZAD-4773\nمركبات\nLot 4: Toyota Land Cruiser 1645 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:45 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٧:٠٤ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٧:٠٤ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "http://dgitcom.com/",
-    "text": "© 2026 مزادكم. جميع الحقوق محفوظة. مُشغّل بواسطة digitcom\n\nسياسة الخصوصية\n|\nشروط الخدمة"
-   },
-   {
-    "href": "",
-    "text": "الطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3"
-   },
-   {
-    "href": "",
-    "text": "المناقصات والعقود (+968 92 788 822)"
-   },
-   {
-    "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٧:١٨ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٥-١٢-٢٠٢٦ ٠٣:٣٧:١٨ ص\nتسجيل الدخول"
-   },
-   {
-    "href": "https://www.mzadcom.om/auctions?cat=real_estate",
-    "text": "العقار\n\nتوفر المزادات العقارية طريقة شفافة وفعالة لشراء وبيع العقارات، مما يتيح تقديم عطاءات تنافسية وقيمة سوقية عادلة في عملية منظمة ومحددة زمنياً\n\nمزيد من التفاصيل"
-   },
-   {
-    "href": "https://www.mzadcom.om/sellers",
-    "text": "الترتيب حسب\nالبائعين\nكل\n8\nالمواد الفائضة\n5\nخردة متنوعة\n2\nمركبات\n1"
-   }
-  ],
-  "json_full": [
-   {
-    "client_check": "None",
-    "can_show_amts": "None",
-    "id": "4770",
-    "auction_number": "MZAD4770",
-    "category": "8",
-    "categoryDetails": "{'id': 8, 'category_name': 'Vehicles', 'category_name_ar': 'مركبات', 'description': '', 'description_ar': '', 'file_category_image': 'vehicles.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': 0, 'created_at': '2022-04-27T15:07:14.000000Z', 'updated_at': '2022-04-27T15:07:14.000",
-    "organization": "102",
-    "organizationDetails": "{'id': 102, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Oman LNG', 'organization_name_ar': 'العمانية للغاز المسال', 'file_organization_image': 'oman_lng.png', 'description': 'Cabins', 'description_ar': 'كبائن', 'terms': 'null', 'is_client': 0, 'client_type': None, 'contact_number': N",
-    "has_auto_bidding": "0",
-    "order": "0",
-    "title": "Lot 1: Pick Up 5164 - 2016",
-    "title_ar": "Lot 1: Pick Up 5164 - 2016",
-    "description": "Lot 1: Pick Up 5164 - 2016",
-    "description_ar": "Lot 1: Pick Up 5164 - 2016",
-    "details": "None",
-    "downloads": "None",
-    "terms": "None",
-    "terms_arabic": "None",
-    "file_terms": "https://mzadcom.om/services/public/uploads/auctions/terms/terms_4770_1798006219.pdf",
-    "file_payment_terms": "https://mzadcom.om/services/public/uploads/auctions/terms/pay_terms_4770_1798006225.pdf",
-    "enquiry": "[]",
-    "package": "None",
-    "group": "789",
-    "group_info": "{'id': 789, 'organization': 102, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/OMALNG/P0663/2026', 'group_name': '5 Used Vehicles   Oman LNG', 'group_name_ar': '5 مركبات مستعملة', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-27', 'expected_end_date': '2027-",
-    "phone_number": "None",
-    "mask": "None",
-    "class": "D",
-    "start_amount": "500.0",
-    "visit_amount": "None",
-    "is_visit_active": "True",
-    "current_amount": "500.0",
-    "bid_increment": "50.0",
-    "increment_numbers": "['50', '100', '150', '200', '250']",
-    "bid_count": "0",
-    "start_date": "2027-01-03 11:00:00",
-    "start_date_ar": "{'day': 'Sunday', 'date': '03/01/2027', 'time': '11:00:00 AM'}",
-    "end_date": "2027-01-05 11:00:00",
-    "end_date_ar": "{'day': 'Tuesday', 'date': '05/01/2027', 'time': '11:00:00 AM'}",
-    "start_date_formatted": "03-01-2027 11:00:00",
-    "end_date_formatted": "05-01-2027 11:00:00",
-    "reg_start_date": "2026-12-15 00:00:00",
-    "reg_end_date": "2027-01-05 10:00:00",
-    "reg_start_date_formatted": "15-12-2026 00:00:00",
-    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
-    "reg_end_date_formatted": "05-01-2027 10:00:00",
-    "reg_end_date_ar": "{'day': 'Tuesday', 'date': '05/01/2027', 'time': '10:00:00 AM'}",
-    "is_grouped": "1",
-    "is_grouped_enroll": "1",
-    "enroll_close_date": "2026-12-31T07:00:00.000000Z",
-    "is_featured": "0",
-    "is_direct_sale": "1",
-    "is_zakath": "0",
-    "is_vehicle": "0",
-    "vehicle_info": "None",
-    "vat": "5",
-    "status": "A",
-    "status_dis": "A",
-    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 26504, 'auction_id': 4770, 'image': 'https://mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0663_2026-00005_2_6b20c3cfe718c.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-15 08:46:41', 'updated_at': '2026-12-15 08:46:41'}, {'id': 26505, 'auction_id': 4770, ",
-    "video_file": "None",
-    "video": "False",
-    "total_likes": "0",
-    "total_wishlist": "0",
-    "auction_liked": "False",
-    "auction_wishlisted": "False",
-    "calendar": "False",
-    "total_views": "10",
-    "latitude": "23.582",
-    "longitude": "58.340",
-    "contract_number": "None",
-    "payment_type": "[\"1\",\"2\",\"3\"]",
-    "payment_amount": "0.00",
-    "auto_approval": "1",
-    "is_a_group": "False",
-    "group_image": "https://mzadcom.om/services/public/uploads/placeholder.jpg",
-    "group_name": "5 Used Vehicles   Oman LNG",
-    "group_name_ar": "5 مركبات مستعملة",
-    "auctions_count": "5",
-    "registartion_status": "open",
-    "my_rank": "None",
-    "days_remaining": "9",
-    "winner": "[]",
-    "winner_file": "False",
-    "location": "muscat",
-    "location_ar": "مسقط",
-    "is_enrolled": "False",
-    "is_enroll_requested": "False",
-    "is_visit_initiated": "True",
-    "visit_status": "",
-    "first_auction_id": "None",
-    "guarantee_amount": "0.00",
-    "invoice": "None",
-    "attributes": "[]",
-    "invoice_date": "None",
-    "client_name": "None",
-    "bank_name": "None",
-    "bank_account": "None",
-    "approval_remarks": "None",
-    "inv_amount_words": "None",
-    "inv_title": "None",
-    "inv_remarks": "None",
-    "file_additional_information": "False",
-    "client_paid_amount": "0",
-    "approve_status": "NU",
-    "finance_approved": "0",
-    "rejected_date": "None",
-    "approved_by": "None",
-    "approved_date": "None",
-    "target_amount": "0",
-    "auto_bid_increment": "0",
-    "enabled_auto_bidding": "False",
-    "file_approved_doc": "False",
-    "file_reauction_doc": "False",
-    "created_at": "2026-12-15 08:46:41",
-    "updated_at": "2026-12-15 08:46:41",
-    "server_time": "2026-12-25 03:36:41",
-    "is_vat_included": "0",
-    "is_service_charge_included": "0",
-    "is_service_charge_vat_included": "0",
-    "withdraw_status": "None",
-    "withdrawn_amount_client": "0",
-    "participants": "[]",
-    "client_payments": "None",
-    "has_client_payment_completed": "None",
-    "has_wallet_deduction_completed": "None",
-    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
-    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
-   },
-   {
-    "client_check": "None",
-    "can_show_amts": "None",
-    "id": "4771",
-    "auction_number": "MZAD4771",
-    "category": "8",
-    "categoryDetails": "{'id': 8, 'category_name': 'Vehicles', 'category_name_ar': 'مركبات', 'description': '', 'description_ar': '', 'file_category_image': 'vehicles.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': 0, 'created_at': '2022-04-27T15:07:14.000000Z', 'updated_at': '2022-04-27T15:07:14.000",
-    "organization": "102",
-    "organizationDetails": "{'id': 102, 'default_mzadcom_bank_account_id': 1, 'organization_name': 'Oman LNG', 'organization_name_ar': 'العمانية للغاز المسال', 'file_organization_image': 'oman_lng.png', 'description': 'Cabins', 'description_ar': 'كبائن', 'terms': 'null', 'is_client': 0, 'client_type': None, 'contact_number': N",
-    "has_auto_bidding": "0",
-    "order": "0",
-    "title": "Lot 2: Nissan Patrol 3348 - 2021",
-    "title_ar": "Lot 2: Nissan Patrol 3348 - 2021",
-    "description": "Lot 1: Pick Up 5164 - 2016",
-    "description_ar": "Lot 1: Pick Up 5164 - 2016",
-    "details": "None",
-    "downloads": "None",
-    "terms": "None",
-    "terms_arabic": "None",
-    "file_terms": "https://mzadcom.om/services/public/uploads/auctions/terms/terms_4771_1798006242.pdf",
-    "file_payment_terms": "False",
-    "enquiry": "[]",
-    "package": "None",
-    "group": "789",
-    "group_info": "{'id': 789, 'organization': 102, 'collection_type': 1, 'has_auto_bidding': 0, 'project_code': 'MZ/OMALNG/P0663/2026', 'group_name': '5 Used Vehicles   Oman LNG', 'group_name_ar': '5 مركبات مستعملة', 'sector_id': 1, 'year_quarter_id': 28, 'actual_start_date': '2026-12-27', 'expected_end_date': '2027-",
-    "phone_number": "None",
-    "mask": "None",
-    "class": "D",
-    "start_amount": "500.0",
-    "visit_amount": "None",
-    "is_visit_active": "True",
-    "current_amount": "500.0",
-    "bid_increment": "50.0",
-    "increment_numbers": "['50', '100', '150', '200', '250']",
-    "bid_count": "0",
-    "start_date": "2027-01-03 11:00:00",
-    "start_date_ar": "{'day': 'Sunday', 'date': '03/01/2027', 'time': '11:00:00 AM'}",
-    "end_date": "2027-01-05 11:15:00",
-    "end_date_ar": "{'day': 'Tuesday', 'date': '05/01/2027', 'time': '11:15:00 AM'}",
-    "start_date_formatted": "03-01-2027 11:00:00",
-    "end_date_formatted": "05-01-2027 11:15:00",
-    "reg_start_date": "2026-12-15 00:00:00",
-    "reg_end_date": "2027-01-05 10:00:00",
-    "reg_start_date_formatted": "15-12-2026 00:00:00",
-    "reg_start_date_ar": "{'day': 'Tuesday', 'date': '15/12/2026', 'time': '12:00:00 AM'}",
-    "reg_end_date_formatted": "05-01-2027 10:00:00",
-    "reg_end_date_ar": "{'day': 'Tuesday', 'date': '05/01/2027', 'time': '10:00:00 AM'}",
-    "is_grouped": "1",
-    "is_grouped_enroll": "1",
-    "enroll_close_date": "2026-12-31T07:00:00.000000Z",
-    "is_featured": "0",
-    "is_direct_sale": "1",
-    "is_zakath": "0",
-    "is_vehicle": "0",
-    "vehicle_info": "None",
-    "vat": "5",
-    "status": "A",
-    "status_dis": "A",
-    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 26515, 'auction_id': 4771, 'image': 'https://mzadcom.om/services/public/uploads/auctions/original/AUC-MZ_P0663_2026-00004_2_6b20c3f91f8e0.png', 'cropped_image': False, 'is_cover': 1, 'created_at': '2026-12-15 08:48:57', 'updated_at': '2026-12-15 08:48:57'}, {'id': 26516, 'auction_id': 4771, ",
-    "video_file": "None",
-    "video": "False",
-    "total_likes": "0",
-    "total_wishlist": "0",
-    "auction_liked": "False",
-    "auction_wishlisted": "False",
-    "calendar": "False",
-    "total_views": "6",
-    "latitude": "23.582",
-    "longitude": "58.340",
-    "contract_number": "None",
-    "payment_type": "[\"1\",\"2\",\"3\"]",
-    "payment_amount": "0.00",
-    "auto_approval": "1",
-    "is_a_group": "False",
-    "group_image": "https://mzadcom.om/services/public/uploads/placeholder.jpg",
-    "group_name": "5 Used Vehicles   Oman LNG",
-    "group_name_ar": "5 مركبات مستعملة",
-    "auctions_count": "5",
-    "registartion_status": "open",
-    "my_rank": "None",
-    "days_remaining": "9",
-    "winner": "[]",
-    "winner_file": "False",
-    "location": "muscat",
-    "location_ar": "مسقط",
-    "is_enrolled": "False",
-    "is_enroll_requested": "False",
-    "is_visit_initiated": "True",
-    "visit_status": "",
-    "first_auction_id": "None",
-    "guarantee_amount": "0.00",
-    "invoice": "None",
-    "attributes": "[]",
-    "invoice_date": "None",
-    "client_name": "None",
-    "bank_name": "None",
-    "bank_account": "None",
-    "approval_remarks": "None",
-    "inv_amount_words": "None",
-    "inv_title": "None",
-    "inv_remarks": "None",
-    "file_additional_information": "False",
-    "client_paid_amount": "0",
-    "approve_status": "NU",
-    "finance_approved": "0",
-    "rejected_date": "None",
-    "approved_by": "None",
-    "approved_date": "None",
-    "target_amount": "0",
-    "auto_bid_increment": "0",
-    "enabled_auto_bidding": "False",
-    "file_approved_doc": "False",
-    "file_reauction_doc": "False",
-    "created_at": "2026-12-15 08:48:57",
-    "updated_at": "2026-12-15 08:48:57",
-    "server_time": "2026-12-25 03:36:41",
-    "is_vat_included": "0",
-    "is_service_charge_included": "0",
-    "is_service_charge_vat_included": "0",
-    "withdraw_status": "None",
-    "withdrawn_amount_client": "0",
-    "participants": "[]",
-    "client_payments": "None",
-    "has_client_payment_completed": "None",
-    "has_wallet_deduction_completed": "None",
-    "default_mzadcom_bank_account": "{'id': 1, 'organization_id': None, 'account_type': 'mzadcom', 'bank_name': 'Bank Muscat', 'branch_name': 'Ghala', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'iban': 'OM360270440061839220015', 'swift_code': 'BMUSOMRX', 'currency': 'OMR', 'is_default'",
-    "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
-   }
-  ],
-  "items": 24,
+  "apis": [],
+  "raw_cards": [],
+  "json_full": [],
+  "items": 0,
   "direct_api": [
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 19
+    "items": 0
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
@@ -433,76 +32,15 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 19
+    "items": 0
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
     "items": 0
    }
   ],
-  "anchors_sample": [
-   "http://dgitcom.com/",
-   "https://apps.apple.com/qa/app/mzadcom/id6754008508",
-   "https://mzadcom.sa/",
-   "https://play.google.com/store/apps/details?id=com.mzadcom.mzadcom",
-   "https://www.facebook.com/share/16gjCgFWas/?mibextid=wwXIfr",
-   "https://www.instagram.com/mzadcomom",
-   "https://www.mzadcom.om/",
-   "https://www.mzadcom.om/about",
-   "https://www.mzadcom.om/auc-calendar",
-   "https://www.mzadcom.om/auction-details/4748",
-   "https://www.mzadcom.om/auction-details/4756",
-   "https://www.mzadcom.om/auction-details/4758",
-   "https://www.mzadcom.om/auction-details/4769",
-   "https://www.mzadcom.om/auction-details/4770",
-   "https://www.mzadcom.om/auction-details/4771",
-   "https://www.mzadcom.om/auction-details/4772",
-   "https://www.mzadcom.om/auction-details/4773",
-   "https://www.mzadcom.om/auction-details/4774",
-   "https://www.mzadcom.om/auction-details/4775",
-   "https://www.mzadcom.om/auction-details/4776",
-   "https://www.mzadcom.om/auction-details/4777",
-   "https://www.mzadcom.om/auction-details/4779",
-   "https://www.mzadcom.om/auction-details/4780",
-   "https://www.mzadcom.om/auction-details/4781",
-   "https://www.mzadcom.om/auction-details/4782",
-   "https://www.mzadcom.om/auction-details/4786",
-   "https://www.mzadcom.om/auctions?cat=real_estate",
-   "https://www.mzadcom.om/auctions?sec=main&type=previous",
-   "https://www.mzadcom.om/auctions?type=active&limit=9",
-   "https://www.mzadcom.om/contact",
-   "https://www.mzadcom.om/delivery-policy",
-   "https://www.mzadcom.om/faqs",
-   "https://www.mzadcom.om/grouped-auctions/744?type=",
-   "https://www.mzadcom.om/grouped-auctions/745?type=",
-   "https://www.mzadcom.om/grouped-auctions/752?type=",
-   "https://www.mzadcom.om/grouped-auctions/759?type=",
-   "https://www.mzadcom.om/grouped-auctions/760?type=",
-   "https://www.mzadcom.om/grouped-auctions/763?type=",
-   "https://www.mzadcom.om/grouped-auctions/765?type=",
-   "https://www.mzadcom.om/grouped-auctions/771?type=",
-   "https://www.mzadcom.om/grouped-auctions/773?type=",
-   "https://www.mzadcom.om/grouped-auctions/778?type=",
-   "https://www.mzadcom.om/grouped-auctions/779?type=",
-   "https://www.mzadcom.om/grouped-auctions/787?type=",
-   "https://www.mzadcom.om/grouped-auctions/794?type=auctions",
-   "https://www.mzadcom.om/grouped-auctions/796?type=auctions",
-   "https://www.mzadcom.om/grouped-auctions/798?type=auctions",
-   "https://www.mzadcom.om/grouped-auctions/800?type=auctions",
-   "https://www.mzadcom.om/login",
-   "https://www.mzadcom.om/map",
-   "https://www.mzadcom.om/privacy-policy",
-   "https://www.mzadcom.om/register",
-   "https://www.mzadcom.om/sellers",
-   "https://www.mzadcom.om/terms-and-conditions",
-   "https://www.mzadcom.om/terms-of-service",
-   "https://x.com/mzadcomom?s=11",
-   "mailto:info@mzadcom.om",
-   "tel:+96892788822",
-   "tel:+96892970111",
-   "tel:+96894370339"
-  ],
-  "json_items": 24
+  "anchors_sample": [],
+  "json_items": 0
  },
  "rop": {
   "pages": [
@@ -529,7 +67,7 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -537,15 +75,15 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
     "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
@@ -557,15 +95,15 @@
     "items": 0
    },
    {
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
+    "items": 0
+   },
+   {
     "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
     "items": 0
    },
    {
     "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
     "items": 0
    },
    {
@@ -765,7 +303,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:32:43",
     "updated_at": "2026-05-11 14:32:43",
-    "server_time": "2026-12-25 03:37:50",
+    "server_time": "2026-12-25 10:13:27",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -892,7 +430,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:40:44",
     "updated_at": "2026-05-11 14:40:44",
-    "server_time": "2026-12-25 03:37:50",
+    "server_time": "2026-12-25 10:13:28",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -1249,7 +787,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/1b80c877-032b-4be7-951f-35435b756e25', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/b89e0d41-531b-4d77-9135-3d4a0355933c'}, 'id': 'cfd58bb8-7a43-4dcd-8f43-eff8bc4c537f'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Fri, 25 Dec 2026 02:13:15 GMT",
+    "modified_date": "Fri, 25 Dec 2026 10:08:34 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1: أرض سكني تجاري ،  ولاية محضة / ردة صاع ، مساحة 550 متر مربع - رقم القطعة :526', 'en': 'NO1: Residential & Commercial Land – 550 sqm – Plot No. 526 – Wilayat Mahdah – Raddat Sa’a.'}",
@@ -1264,7 +802,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/19840cc4-f133-4464-9a8d-4ac0d5d033bd', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/4d7bb32d-f647-4b4a-b751-bdb94dceff6f'}, 'id': '805ef3a5-c0bc-4aef-a40b-cc39720018cc'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Fri, 25 Dec 2026 02:13:15 GMT",
+    "modified_date": "Fri, 25 Dec 2026 10:12:55 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم2: أرض وادي صاع / محضة - زراعية - رقم القطعة 34 - المساحة 46,569م', 'en': 'NO2: Agricultural Land – 46,569 sqm – Plot No. 34 – Wilayat Mahdah – Wadi Sa’a.'}",
