@@ -1,7 +1,7 @@
 {
- "run": "2026-12-27T05:35:40.383222+04:00",
- "ebid_links": 162,
- "ebid_items": 162,
+ "run": "2026-12-27T12:55:11.776953+04:00",
+ "ebid_links": 158,
+ "ebid_items": 158,
  "mzadcom": {
   "pages": [
    {
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 44
+    "cards": 45
    }
   ],
   "apis": [
@@ -80,7 +80,7 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/active/auctions?limit=100",
-    "items": 4
+    "items": 5
    },
    {
     "url": "https://mzadcom.om/services/public/api/previous/auctions?limit=100",
@@ -102,35 +102,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٣:٥٤ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٢٤ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٣:٥٤ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٢٤ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4770",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n07\nيوم\n05\nساعة\n16\nدقيقة\n07\nثانية\nMZAD-4770\nمركبات\nLot 1: Pick Up 5164 - 2016\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nmuscat\nيبدأ بعد\n06\nيوم\n21\nساعة\n55\nدقيقة\n38\nثانية\nMZAD-4770\nمركبات\nLot 1: Pick Up 5164 - 2016\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4771",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n07\nيوم\n05\nساعة\n16\nدقيقة\n07\nثانية\nMZAD-4771\nمركبات\nLot 2: Nissan Patrol 3348 - 2021\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:15 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nmuscat\nيبدأ بعد\n06\nيوم\n21\nساعة\n55\nدقيقة\n38\nثانية\nMZAD-4771\nمركبات\nLot 2: Nissan Patrol 3348 - 2021\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:15 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4772",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n07\nيوم\n05\nساعة\n16\nدقيقة\n07\nثانية\nMZAD-4772\nمركبات\nLot 3: Toyota Land Cruiser 1679 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:30 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nmuscat\nيبدأ بعد\n06\nيوم\n21\nساعة\n55\nدقيقة\n38\nثانية\nMZAD-4772\nمركبات\nLot 3: Toyota Land Cruiser 1679 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:30 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4773",
-    "text": "القادمة\nmuscat\nيبدأ بعد\n07\nيوم\n05\nساعة\n16\nدقيقة\n07\nثانية\nMZAD-4773\nمركبات\nLot 4: Toyota Land Cruiser 1645 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:45 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nmuscat\nيبدأ بعد\n06\nيوم\n21\nساعة\n55\nدقيقة\n38\nثانية\nMZAD-4773\nمركبات\nLot 4: Toyota Land Cruiser 1645 - 2015\nمجموع المزادات\n1  \nمبلغ الضمان\n0.00\nمبلغ البدء\n500\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n500\nتاريخ البدء\n03/01/2027\nالأحد\n11:00 AM\nتاريخ الإنتهاء\n05/01/2027\nالثلاثاء\n11:45 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٤:٠٦ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٣٦ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٤:٠٦ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٣٦ م\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +146,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٤:٢٠ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٥٠ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠٥:٤٤:٢٠ ص\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٧-١٢-٢٠٢٦ ٠١:٠٤:٥٠ م\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -158,7 +158,7 @@
    },
    {
     "href": "https://www.mzadcom.om/sellers",
-    "text": "الترتيب حسب\nالبائعين\nكل\n8\nالمواد الفائضة\n5\nخردة متنوعة\n2\nمركبات\n1"
+    "text": "الترتيب حسب\nالبائعين\nكل\n9\nالمواد الفائضة\n5\nخردة متنوعة\n3\nمركبات\n1"
    }
   ],
   "json_full": [
@@ -229,7 +229,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "10",
+    "total_views": "12",
     "latitude": "23.582",
     "longitude": "58.340",
     "contract_number": "None",
@@ -243,7 +243,7 @@
     "auctions_count": "5",
     "registartion_status": "open",
     "my_rank": "None",
-    "days_remaining": "7",
+    "days_remaining": "6",
     "winner": "[]",
     "winner_file": "False",
     "location": "muscat",
@@ -278,7 +278,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-15 08:46:41",
     "updated_at": "2026-12-15 08:46:41",
-    "server_time": "2026-12-27 05:43:43",
+    "server_time": "2026-12-27 13:04:12",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -358,7 +358,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "9",
+    "total_views": "11",
     "latitude": "23.582",
     "longitude": "58.340",
     "contract_number": "None",
@@ -372,7 +372,7 @@
     "auctions_count": "5",
     "registartion_status": "open",
     "my_rank": "None",
-    "days_remaining": "7",
+    "days_remaining": "6",
     "winner": "[]",
     "winner_file": "False",
     "location": "muscat",
@@ -407,7 +407,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-15 08:48:57",
     "updated_at": "2026-12-15 08:48:57",
-    "server_time": "2026-12-27 05:43:43",
+    "server_time": "2026-12-27 13:04:12",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -421,11 +421,11 @@
     "payment_accounts": "{'default_mzadcom': {'id': 1, 'bank_name': 'Bank Muscat', 'account_name': 'Mazadcom Smart Auction Solutions LLC', 'account_number': '0440061839220015', 'swift_code': 'BMUSOMRX', 'iban': 'OM360270440061839220015', 'currency': 'OMR', 'branch_name': 'Ghala', 'is_default': True}, 'auction_enrollment': {"
    }
   ],
-  "items": 24,
+  "items": 25,
   "direct_api": [
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 19
+    "items": 20
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
@@ -433,7 +433,7 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=active&lang=ar&sort=newest&groupe",
-    "items": 19
+    "items": 20
    },
    {
     "url": "https://mzadcom.om/services/public/api/all_auctions?limit=100&page=1&section=main&type=upcoming&lang=ar&sort=newest&grou",
@@ -453,6 +453,7 @@
    "https://www.mzadcom.om/auction-details/4748",
    "https://www.mzadcom.om/auction-details/4756",
    "https://www.mzadcom.om/auction-details/4758",
+   "https://www.mzadcom.om/auction-details/4761",
    "https://www.mzadcom.om/auction-details/4769",
    "https://www.mzadcom.om/auction-details/4770",
    "https://www.mzadcom.om/auction-details/4771",
@@ -499,10 +500,9 @@
    "https://x.com/mzadcomom?s=11",
    "mailto:info@mzadcom.om",
    "tel:+96892788822",
-   "tel:+96892970111",
-   "tel:+96894370339"
+   "tel:+96892970111"
   ],
-  "json_items": 24
+  "json_items": 25
  },
  "rop": {
   "pages": [
@@ -537,7 +537,7 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
     "items": 0
    },
    {
@@ -545,7 +545,7 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
@@ -765,7 +765,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:32:43",
     "updated_at": "2026-05-11 14:32:43",
-    "server_time": "2026-12-27 05:44:53",
+    "server_time": "2026-12-27 13:05:25",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -892,7 +892,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:40:44",
     "updated_at": "2026-05-11 14:40:44",
-    "server_time": "2026-12-27 05:44:53",
+    "server_time": "2026-12-27 13:05:25",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -1037,11 +1037,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n****\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•••\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n****\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•••\n22\n٥٧٥ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1242,18 +1242,18 @@
   "json_full": [
    {
     "code": "GO-10-1",
-    "current_price": "1000.0",
+    "current_price": "2000.0",
     "end_date": "Tue, 29 Dec 2026 06:00:00 GMT",
     "extension_period": "120",
     "id": "675bc9a8-35a4-44a1-ba24-7462fb7b4904",
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/1b80c877-032b-4be7-951f-35435b756e25', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/b89e0d41-531b-4d77-9135-3d4a0355933c'}, 'id': 'cfd58bb8-7a43-4dcd-8f43-eff8bc4c537f'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Sun, 27 Dec 2026 04:42:20 GMT",
+    "modified_date": "Sun, 27 Dec 2026 12:59:33 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1: أرض سكني تجاري ،  ولاية محضة / ردة صاع ، مساحة 550 متر مربع - رقم القطعة :526', 'en': 'NO1: Residential & Commercial Land – 550 sqm – Plot No. 526 – Wilayat Mahdah – Raddat Sa’a.'}",
-    "total_bids": "0"
+    "total_bids": "1"
    },
    {
     "code": "GO-10-2",
@@ -1264,7 +1264,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/19840cc4-f133-4464-9a8d-4ac0d5d033bd', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/4d7bb32d-f647-4b4a-b751-bdb94dceff6f'}, 'id': '805ef3a5-c0bc-4aef-a40b-cc39720018cc'}",
     "item_status": "bid",
     "min_bid": "1000.0",
-    "modified_date": "Sun, 27 Dec 2026 04:42:20 GMT",
+    "modified_date": "Sun, 27 Dec 2026 12:59:33 GMT",
     "owner_title": "{'ar': 'جهة حكومية', 'en': 'Government agency'}",
     "start_date": "Sat, 05 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم2: أرض وادي صاع / محضة - زراعية - رقم القطعة 34 - المساحة 46,569م', 'en': 'NO2: Agricultural Land – 46,569 sqm – Plot No. 34 – Wilayat Mahdah – Wadi Sa’a.'}",
@@ -1356,7 +1356,7 @@
   "anchors_sample": [
    "https://support.google.com/websearch/answer/86640",
    "https://www.google.com/policies/terms/",
-   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgQUKN5mGJ3ewdkGIi2676PLkyoU9sIR5m9wIMfPrPZ_062yUMc5AabsGG_IgYQ1nZ6N5qFx1OH7m4gyAnJSWgFDYKPP6e7Cp5PK0AE#"
+   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgQ5l4kpGN-sw9kGIi10u2BdcNRa19zoaPq_iU7pF8T35oFjTG-oDGoNDKtFO3-P8OkGzEmD0GZtz9gyAnJSWgFDYIL5uqTK-fKIjwE#"
   ],
   "json_items": 0
  }
