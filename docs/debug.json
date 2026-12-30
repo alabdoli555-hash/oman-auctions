@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29T22:53:53.145898+04:00",
+ "run": "2026-12-30T04:45:26.006610+04:00",
  "ebid_links": 119,
  "ebid_items": 119,
  "mzadcom": {
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 42
+    "cards": 46
    }
   ],
   "apis": [
@@ -68,11 +68,11 @@
    },
    {
     "url": "https://mzadcom.om/services/public/api/today/auctions?limit=100",
-    "items": 0
+    "items": 1
    },
    {
     "url": "https://mzadcom.om/services/public/api/about_counts",
-    "items": 0
+    "items": 1
    },
    {
     "url": "https://mzadcom.om/services/public/api/auctions_chart_data/main",
@@ -91,6 +91,10 @@
     "items": 0
    },
    {
+    "url": "https://mzadcom.om/services/public/api/v2/clients",
+    "items": 0
+   },
+   {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
     "items": 0
    },
@@ -102,35 +106,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١٠:٥٩:٥٧ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:١٠ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١٠:٥٩:٥٧ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:١٠ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4816",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n12\nساعة\n00\nدقيقة\n04\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n06\nساعة\n07\nدقيقة\n52\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4815",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n12\nساعة\n00\nدقيقة\n04\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n06\nساعة\n07\nدقيقة\n52\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4814",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n12\nساعة\n00\nدقيقة\n04\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n06\nساعة\n07\nدقيقة\n52\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4813",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n12\nساعة\n00\nدقيقة\n04\nثانية\nMZAD-4813\nمركبات\nLOT - 4 [339 HK - MITSUBISHI CANTER S-CAB - 2012 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار ا"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n06\nيوم\n06\nساعة\n07\nدقيقة\n52\nثانية\nMZAD-4813\nمركبات\nLOT - 4 [339 HK - MITSUBISHI CANTER S-CAB - 2012 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار ا"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١١:٠٠:٠٩ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:٢٢ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١١:٠٠:٠٩ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:٢٢ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +150,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١١:٠٠:٢٣ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:٣٥ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٢٩-١٢-٢٠٢٦ ١١:٠٠:٢٣ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٤:٥٢:٣٥ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -278,7 +282,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-29 11:59:54",
     "updated_at": "2026-12-29 11:59:54",
-    "server_time": "2026-12-29 22:59:46",
+    "server_time": "2026-12-30 04:51:58",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -407,7 +411,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-29 11:59:54",
     "updated_at": "2026-12-29 11:59:54",
-    "server_time": "2026-12-29 22:59:46",
+    "server_time": "2026-12-30 04:51:58",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -484,6 +488,7 @@
    "https://www.mzadcom.om/grouped-auctions/779?type=",
    "https://www.mzadcom.om/grouped-auctions/787?type=",
    "https://www.mzadcom.om/grouped-auctions/794?type=auctions",
+   "https://www.mzadcom.om/grouped-auctions/796?type=",
    "https://www.mzadcom.om/grouped-auctions/796?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/798?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/800?type=auctions",
@@ -552,15 +557,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
-    "items": 0
-   },
-   {
     "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -568,11 +569,15 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
+    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
    },
    {
     "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
+    "items": 0
+   },
+   {
+    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
     "items": 0
    },
    {
@@ -595,15 +600,15 @@
   "raw_cards": [
    {
     "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 13ساعة : 1دقيقة : 10ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 12ساعة "
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 7ساعة : 9دقيقة : 3ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 6ساعة : 1"
    },
    {
     "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 13ساعة : 1دقيقة : 10ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 12ساعة "
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 7ساعة : 9دقيقة : 3ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 6ساعة : 1"
    },
    {
     "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 13ساعة : 1دقيقة : 10ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 12ساعة "
+    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 4 المزادات\nمواد تالفة - نزوى\n نزوى\nرقم المزاد : MZAD3010\n0يوم : 7ساعة : 9دقيقة : 3ثانية\nمبلغ الضمان: 400 ر.ع\nادفع الآن\nN/A\n400\nر.ع\nعرض التفاصيل\n المزايدة الآن\n66دراجة نارية و هوائية و كهربائية مع التقطيع - العامرات\n العامرات\nرقم المزاد : MZAD3009\n0يوم : 6ساعة : 1"
    },
    {
     "href": "https://rop.mzadcom.om/auc-calendar",
@@ -752,7 +757,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-28 10:52:10",
     "updated_at": "2026-12-28 10:52:10",
-    "server_time": "2026-12-29 23:00:37",
+    "server_time": "2026-12-30 04:52:45",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -798,10 +803,10 @@
     "guarantee_amount": "200.00",
     "visit_amount": "None",
     "is_visit_active": "True",
-    "current_amount": "215",
+    "current_amount": "220",
     "bid_increment": "5",
     "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "3",
+    "bid_count": "4",
     "start_date": "2026-12-29 11:00:00",
     "start_date_ar": "{'day': 'Tuesday', 'date': '29/12/2026', 'time': '11:00:00 AM'}",
     "end_date": "2026-12-30 11:04:00",
@@ -879,7 +884,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-28 10:49:36",
     "updated_at": "2026-12-28 10:49:36",
-    "server_time": "2026-12-29 23:00:37",
+    "server_time": "2026-12-30 04:52:45",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -990,11 +995,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•*•\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n••**\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*•*•\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n••**\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1105,11 +1110,11 @@
     "items": 1
    },
    {
-    "url": "https://mazad.om/assets/i18n/ar.json",
+    "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Cars",
     "items": 0
    },
    {
-    "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Cars",
+    "url": "https://mazad.om/assets/i18n/ar.json",
     "items": 0
    },
    {
@@ -1121,11 +1126,11 @@
     "items": 19
    },
    {
-    "url": "https://mazad.om/assets/i18n/ar.json",
+    "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Animals",
     "items": 0
    },
    {
-    "url": "https://api.mazad.om/mazad/api/v1/items/auctions?category_name=Animals",
+    "url": "https://mazad.om/assets/i18n/ar.json",
     "items": 0
    }
   ],
@@ -1194,18 +1199,18 @@
   "json_full": [
    {
     "code": "MOD-23-1",
-    "current_price": "10400.0",
+    "current_price": "10600.0",
     "end_date": "Wed, 30 Dec 2026 06:00:00 GMT",
     "extension_period": "120",
     "id": "342c3169-9f21-4d53-aaf1-b23cc7a4db81",
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/82146af7-a183-4945-9c08-3fa6b2cc7976', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/84e1cfd0-ec55-4f4e-880d-ec98fc3eaeb7'}, 'id': '54b272b0-afe2-4b54-a27e-53c3dd40a484'}",
     "item_status": "bid",
     "min_bid": "100.0",
-    "modified_date": "Tue, 29 Dec 2026 23:02:00 GMT",
+    "modified_date": "Wed, 30 Dec 2026 00:48:38 GMT",
     "owner_title": "{'ar': 'وزارة الدفاع', 'en': 'Ministry of Defense'}",
     "start_date": "Sat, 26 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم1: سبائك الرصاص', 'en': 'No. 1: Lead Ingots'}",
-    "total_bids": "17"
+    "total_bids": "19"
    },
    {
     "code": "MOD-22-1",
@@ -1216,7 +1221,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/c63648ef-00b7-45b0-9f0c-52acb60c49ba', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/c02b99ef-f34a-4bc5-8e05-b07a5751df8b'}, 'id': 'd40bf980-cbf9-4011-8931-9b96378a1cc1'}",
     "item_status": "bid",
     "min_bid": "100.0",
-    "modified_date": "Tue, 29 Dec 2026 23:02:02 GMT",
+    "modified_date": "Wed, 30 Dec 2026 04:18:07 GMT",
     "owner_title": "{'ar': 'وزارة الدفاع', 'en': 'Ministry of Defense'}",
     "start_date": "Sat, 26 Dec 2026 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1 :  خشرة النحاس ', 'en': 'Number 1: Copper Beetle'}",
@@ -1266,11 +1271,11 @@
   ],
   "apis": [
    {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
     "items": 0
    },
    {
-    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
