@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T20:12:53.268898+04:00",
+ "run": "2026-12-31T02:11:31.330148+04:00",
  "ebid_links": 114,
  "ebid_items": 114,
  "mzadcom": {
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://www.mzadcom.om/?type=auctions",
-    "cards": 41
+    "cards": 46
    }
   ],
   "apis": [
@@ -91,6 +91,10 @@
     "items": 0
    },
    {
+    "url": "https://mzadcom.om/services/public/api/v2/clients",
+    "items": 0
+   },
+   {
     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
     "items": 0
    },
@@ -102,35 +106,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٨:٥٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٧:٥٩ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٨:٥٥ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٧:٥٩ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4782",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n06\nيوم\n14\nساعة\n41\nدقيقة\n06\nثانية\nMZAD-4782\nالمواد الفائضة\nتفكيك مصنع الأسفلت 2\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n50,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50000\nتاريخ البدء\n06/01/2027\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n07/01/2027\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nsinaw\nيبدأ بعد\n06\nيوم\n08\nساعة\n42\nدقيقة\n02\nثانية\nMZAD-4782\nالمواد الفائضة\nتفكيك مصنع الأسفلت 2\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n50,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50000\nتاريخ البدء\n06/01/2027\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n07/01/2027\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4816",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n14\nساعة\n41\nدقيقة\n06\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n08\nساعة\n42\nدقيقة\n02\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4815",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n14\nساعة\n41\nدقيقة\n06\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:10 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n08\nساعة\n42\nدقيقة\n02\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:10 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4814",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n14\nساعة\n41\nدقيقة\n06\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:20 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n05\nيوم\n08\nساعة\n42\nدقيقة\n02\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:20 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٩:٠٧ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٨:١١ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٩:٠٧ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٨:١١ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +150,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٩:٢١ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٨:٢٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣٠-١٢-٢٠٢٦ ٠٨:١٩:٢١ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٣١-١٢-٢٠٢٦ ٠٢:١٨:٢٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -278,7 +282,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-20 13:25:20",
     "updated_at": "2026-12-20 13:25:20",
-    "server_time": "2026-12-30 20:18:44",
+    "server_time": "2026-12-31 02:17:48",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -358,7 +362,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "15",
+    "total_views": "16",
     "latitude": "23.551",
     "longitude": "58.236",
     "contract_number": "None",
@@ -407,7 +411,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-29 11:59:54",
     "updated_at": "2026-12-29 11:59:54",
-    "server_time": "2026-12-30 20:18:44",
+    "server_time": "2026-12-31 02:17:48",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -483,7 +487,9 @@
    "https://www.mzadcom.om/grouped-auctions/787?type=",
    "https://www.mzadcom.om/grouped-auctions/794?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/796?type=",
+   "https://www.mzadcom.om/grouped-auctions/798?type=",
    "https://www.mzadcom.om/grouped-auctions/798?type=auctions",
+   "https://www.mzadcom.om/grouped-auctions/800?type=",
    "https://www.mzadcom.om/grouped-auctions/800?type=auctions",
    "https://www.mzadcom.om/grouped-auctions/801?type=auctions",
    "https://www.mzadcom.om/login",
@@ -505,430 +511,23 @@
   "pages": [
    {
     "url": "https://rop.mzadcom.om/auctions",
-    "cards": 5
+    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rop.mzadcom.om/auctions\", waiting until \"domcontentloaded\"\n"
    },
    {
     "url": "https://rop.mzadcom.om/",
-    "cards": 20
+    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rop.mzadcom.om/\", waiting until \"domcontentloaded\"\n"
    }
   ],
-  "apis": [
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=30&page=1&lang=ar",
-    "items": 1
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/auctions_chart_data/main",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active/auctions?limit=10",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/get_departments?undefined",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?undefined",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/end_soon?limit=10&page=1",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
-    "items": 0
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/get_locations?",
-    "items": 0
-   },
-   {
-    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
-    "items": 0
-   },
-   {
-    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i15!2i21699!3i14174!1m4!1m3!1i15!2i21699!3i14175!1m4!1m3!1i15!2i21700!3i14174!1m4!1m3!1i15!2i21700!3i14175!1m4!1m3!1i15!2i21701!3i14174!1m4!1m3!1i15!2i21701",
-    "items": 0
-   }
+  "apis": [],
+  "raw_cards": [],
+  "json_full": [],
+  "items": 0,
+  "api_errors": [
+   "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=100&page=1&lang= HTTPSConnectionPool(host='rop.mzadcom.om', port=443): Max re",
+   "https://rop.mzadcom.om/services/public/api/all_auctions?type=upcoming&limit=100&page=1&lan HTTPSConnectionPool(host='rop.mzadcom.om', port=443): Max re"
   ],
-  "raw_cards": [
-   {
-    "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 1 المزادات\n7 دراجة نارية و 19 دراجة هوائية - شمال الشرقية\n المضيبي\nرقم المزاد : MZAD3007\n0يوم : 14ساعة : 44دقيقة : 16ثانية\nمبلغ الضمان: 100 ر.ع\nادفع الآن\nN/A\n115\nر.ع\nعرض التفاصيل\n المزايدة الآن\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيس"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 1 المزادات\n7 دراجة نارية و 19 دراجة هوائية - شمال الشرقية\n المضيبي\nرقم المزاد : MZAD3007\n0يوم : 14ساعة : 44دقيقة : 16ثانية\nمبلغ الضمان: 100 ر.ع\nادفع الآن\nN/A\n115\nر.ع\nعرض التفاصيل\n المزايدة الآن\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيس"
-   },
-   {
-    "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالمزادات\nيظهر 1 المزادات\n7 دراجة نارية و 19 دراجة هوائية - شمال الشرقية\n المضيبي\nرقم المزاد : MZAD3007\n0يوم : 14ساعة : 44دقيقة : 16ثانية\nمبلغ الضمان: 100 ر.ع\nادفع الآن\nN/A\n115\nر.ع\nعرض التفاصيل\n المزايدة الآن\n\nعن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيس"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auc-calendar",
-    "text": "عن مزادكم\n\nمن نحن\nعن مزادكم\nالتواصل معنا\nجدول المزادات\nالمكتب الرئيسي\n\nالطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3\n\ninfo@rop.mzadcom.om\nالعنوان"
-   },
-   {
-    "href": "",
-    "text": "الطابق الأول، شارع 23 يوليو، الغبرة الجنوبية، ص.ب. مسقط، سلطنة عمان، مسقط 3"
-   },
-   {
-    "href": "https://rop.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n1\nالمزادات القادمة\n0\nالمزادات السابقة\n2262\nالمزادات\n2263\nمباشر\n0\nنشط\n7 دراجة نارية و 19 دراجة هوائية شمال الشرقية\nرقم المزاد : MZAD5610\n115 ر.ع\n قائمة المزادات\n \nال"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n1\nالمزادات القادمة\n0\nالمزادات السابقة\n2262\nالمزادات\n2263\nمباشر\n0\nنشط\n7 دراجة نارية و 19 دراجة هوائية شمال الشرقية\nرقم المزاد : MZAD5610\n115 ر.ع\n قائمة المزادات\n \nال"
-   },
-   {
-    "href": "https://rop.mzadcom.om/comp-registration",
-    "text": "الصفحة الرئيسية\nالمزادات\nالتواصل معنا\nتسجيل الدخول\nالتسجيل\nPrevious\nNext\nالفئات \nقسم \nالموقع \nترتيب \n0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد\nالمزادات\nمزادات نشطة\n1\nالمزادات القادمة\n0\nالمزادات السابقة\n2262\nالمزادات\n2263\nمباشر\n0\nنشط\n7 دراجة نارية و 19 دراجة هوائية شمال الشرقية\nرقم المزاد : MZAD5610\n115 ر.ع\n قائمة المزادات\n \nال"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=1",
-    "text": "0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=2",
-    "text": "0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   },
-   {
-    "href": "https://rop.mzadcom.om/auctions?sec=main&category=3",
-    "text": "0\nالمعثورات\n1\nخردة متنوعة\n0\nالحيوانات\n0\nمركبات\n0\nزيت\nعرض المزيد"
-   }
-  ],
-  "json_full": [
-   {
-    "id": "3007",
-    "meeting": "None",
-    "auction_number": "MZAD3007",
-    "category": "2",
-    "categoryDetails": "{'id': 2, 'category_name': 'Mixed scrap', 'category_name_ar': 'خردة متنوعة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1736841698_mixed_scrap.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': 0, 'created_at': '2024-12-01T12:52:09.000000Z', 'updated",
-    "organization": "1",
-    "organizationDetails": "{'id': 1, 'organization_name': 'ROP', 'organization_name_ar': 'ROP', 'file_organization_image': 'rop.png', 'description': 'Oman Royal Police', 'description_ar': 'Oman Royal Police', 'terms': None, 'is_client': 1, 'client_type': None, 'contact_number': None, 'focal_point_name': None, 'user': 2, 'crea",
-    "has_auto_bidding": "0",
-    "order": "0",
-    "title": "7 motorcycles and 19 bicycles - North Sharqiyah",
-    "title_ar": "7 دراجة نارية و 19 دراجة هوائية - شمال الشرقية",
-    "description": "-",
-    "description_ar": "-",
-    "details": "None",
-    "downloads": "None",
-    "terms": "None",
-    "terms_arabic": "None",
-    "file_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/terms_3007_1798527965.pdf",
-    "file_payment_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_3007_1798440505.pdf",
-    "enquiry": "None",
-    "package": "None",
-    "group": "561",
-    "group_info": "{'id': 561, 'is_auto_refunded': 0, 'request_id': None, 'organization': 1, 'collection_type': 1, 'has_auto_bidding': 0, 'group_name': '7 motorcycles and 19 bicycles - North Sharqiyah', 'project_code': '567', 'group_status': 'N', 'group_name_ar': '7 دراجة نارية و 19 دراجة هوائية شمال الشرقية', 'sector",
-    "phone_number": "",
-    "mask": "None",
-    "class": "A",
-    "start_amount": "100",
-    "target_amount_ind": "101.00",
-    "guarantee_amount": "100.00",
-    "visit_amount": "0.00",
-    "is_visit_active": "True",
-    "current_amount": "115",
-    "bid_increment": "5",
-    "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "4",
-    "start_date": "2026-12-30 11:00:00",
-    "start_date_ar": "{'day': 'Wednesday', 'date': '30/12/2026', 'time': '11:00:00 AM'}",
-    "end_date": "2026-12-31 11:04:00",
-    "end_date_ar": "{'day': 'Thursday', 'date': '31/12/2026', 'time': '11:02:00 AM'}",
-    "start_date_formatted": "30-12-2026 11:00:00",
-    "end_date_formatted": "31-12-2026 11:02:00",
-    "reg_start_date": "2026-12-28 08:00:00",
-    "reg_end_date": "2026-12-31 09:00:00",
-    "reg_start_date_formatted": "28-12-2026 08:00:00",
-    "reg_start_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '08:00:00 AM'}",
-    "reg_end_date_formatted": "31-12-2026 09:00:00",
-    "reg_end_date_ar": "{'day': 'Thursday', 'date': '31/12/2026', 'time': '09:00:00 AM'}",
-    "is_grouped": "1",
-    "is_grouped_enroll": "1",
-    "enroll_close_date": "2026-12-27T07:00:00.000000Z",
-    "is_featured": "1",
-    "is_direct_sale": "0",
-    "is_zakath": "0",
-    "is_vehicle": "0",
-    "vehicle_info": "None",
-    "vat": "",
-    "status": "A",
-    "status_dis": "A",
-    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 8537, 'auction_id': 3007, 'image': 'https://rop.mzadcom.om/services/public/uploads/auctions/original/3007_1_1798440498.jpg', 'cropped_image': False, 'is_cover': 0, 'created_at': '2026-12-28 10:48:18', 'updated_at': '2026-12-28 10:48:18'}, {'id': 8538, 'auction_id': 3007, 'image': 'https://ro",
-    "main_image": "https://rop.mzadcom.om/services/public/uploads/auctions/original/3007_1_1798440498.jpg",
-    "video_file": "None",
-    "video": "False",
-    "total_likes": "0",
-    "total_wishlist": "1",
-    "auction_liked": "False",
-    "auction_wishlisted": "False",
-    "calendar": "False",
-    "total_views": "24",
-    "latitude": "22.64779512560158",
-    "longitude": "58.57893081690408",
-    "contract_number": "567",
-    "payment_type": "Both",
-    "payment_amount": "100.00",
-    "auto_approval": "1",
-    "is_a_group": "False",
-    "group_image": "https://rop.mzadcom.om/services/public/uploads/placeholder.jpg",
-    "group_name": "7 motorcycles and 19 bicycles - North Sharqiyah",
-    "group_name_ar": "7 دراجة نارية و 19 دراجة هوائية شمال الشرقية",
-    "auctions_count": "1",
-    "registartion_status": "open",
-    "my_rank": "None",
-    "days_remaining": "0",
-    "winner": "{'service_charge': 2, 'vat_service_charge': 0, 'item_amount_vat': 0, 'total_amount': 0, 'invoice_sequence': ''}",
-    "winner_file": "False",
-    "location": "Al Mudhaibi",
-    "location_ar": "المضيبي",
-    "is_enrolled": "False",
-    "is_enroll_requested": "False",
-    "is_visit_initiated": "True",
-    "visit_status": "",
-    "first_auction_id": "None",
-    "invoice": "None",
-    "client_name": "None",
-    "bank_name": "None",
-    "bank_account": "None",
-    "inv_amount_words": "None",
-    "inv_title": "None",
-    "inv_remarks": "None",
-    "file_additional_information": "False",
-    "client_paid_amount": "0",
-    "approve_status": "NU",
-    "rejected_date": "None",
-    "approved_by": "None",
-    "approved_date": "None",
-    "target_amount": "101.00",
-    "auto_bid_increment": "0",
-    "enabled_auto_bidding": "False",
-    "file_approved_doc": "False",
-    "file_reauction_doc": "False",
-    "created_at": "2026-12-28 10:48:11",
-    "updated_at": "2026-12-28 10:48:11",
-    "server_time": "2026-12-30 20:19:33",
-    "is_vat_included": "0",
-    "is_service_charge_included": "0",
-    "is_service_charge_vat_included": "0",
-    "withdraw_status": "None",
-    "withdrawn_amount_client": "0",
-    "participants": "[]",
-    "location_id": "47",
-    "loc_info": "{'id': 47, 'name': 'Al Mudhaibi', 'name_ar': 'المضيبي', 'latitude': '', 'longitude': '', 'department': 8, 'created_at': None, 'updated_at': '2025-01-28T05:14:12.000000Z'}",
-    "department_id": "8",
-    "dep_info": "{'id': 8, 'name': 'Ash Sharqiyah North Governorate Police Headquarter', 'name_ar': 'قيادة شرطة محافظة شمال الشرقية', 'region': 'Ash Sharqiyah North Governorate', 'region_ar': 'محافظة شمال الشرقية', 'deleted': 0, 'created_at': '2024-12-16T12:02:16.000000Z', 'updated_at': '2025-01-15T06:22:48.000000Z'",
-    "no_of_days": "0",
-    "sub_division_id": "3"
-   },
-   {
-    "id": "3007",
-    "meeting": "None",
-    "auction_number": "MZAD3007",
-    "category": "2",
-    "categoryDetails": "{'id': 2, 'category_name': 'Mixed scrap', 'category_name_ar': 'خردة متنوعة', 'description': 'null', 'description_ar': 'null', 'file_category_image': '1736841698_mixed_scrap.png', 'icon': None, 'is_multiple': None, 'is_number': 0, 'is_vehicle': 0, 'created_at': '2024-12-01T12:52:09.000000Z', 'updated",
-    "organization": "1",
-    "organizationDetails": "{'id': 1, 'organization_name': 'ROP', 'organization_name_ar': 'ROP', 'file_organization_image': 'rop.png', 'description': 'Oman Royal Police', 'description_ar': 'Oman Royal Police', 'terms': None, 'is_client': 1, 'client_type': None, 'contact_number': None, 'focal_point_name': None, 'user': 2, 'crea",
-    "has_auto_bidding": "0",
-    "order": "0",
-    "title": "7 motorcycles and 19 bicycles - North Sharqiyah",
-    "title_ar": "7 دراجة نارية و 19 دراجة هوائية - شمال الشرقية",
-    "description": "-",
-    "description_ar": "-",
-    "details": "None",
-    "downloads": "None",
-    "terms": "None",
-    "terms_arabic": "None",
-    "file_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/terms_3007_1798527965.pdf",
-    "file_payment_terms": "https://rop.mzadcom.om/services/public/uploads/auctions/terms/pay_terms_3007_1798440505.pdf",
-    "enquiry": "None",
-    "package": "None",
-    "group": "561",
-    "group_info": "{'id': 561, 'is_auto_refunded': 0, 'request_id': None, 'organization': 1, 'collection_type': 1, 'has_auto_bidding': 0, 'group_name': '7 motorcycles and 19 bicycles - North Sharqiyah', 'project_code': '567', 'group_status': 'N', 'group_name_ar': '7 دراجة نارية و 19 دراجة هوائية شمال الشرقية', 'sector",
-    "phone_number": "",
-    "mask": "None",
-    "class": "A",
-    "start_amount": "100",
-    "target_amount_ind": "101.00",
-    "guarantee_amount": "100.00",
-    "visit_amount": "0.00",
-    "is_visit_active": "True",
-    "current_amount": "115",
-    "bid_increment": "5",
-    "increment_numbers": "['5', '10', '50', '100', '500', '1000']",
-    "bid_count": "4",
-    "start_date": "2026-12-30 11:00:00",
-    "start_date_ar": "{'day': 'Wednesday', 'date': '30/12/2026', 'time': '11:00:00 AM'}",
-    "end_date": "2026-12-31 11:04:00",
-    "end_date_ar": "{'day': 'Thursday', 'date': '31/12/2026', 'time': '11:02:00 AM'}",
-    "start_date_formatted": "30-12-2026 11:00:00",
-    "end_date_formatted": "31-12-2026 11:02:00",
-    "reg_start_date": "2026-12-28 08:00:00",
-    "reg_end_date": "2026-12-31 09:00:00",
-    "reg_start_date_formatted": "28-12-2026 08:00:00",
-    "reg_start_date_ar": "{'day': 'Monday', 'date': '28/12/2026', 'time': '08:00:00 AM'}",
-    "reg_end_date_formatted": "31-12-2026 09:00:00",
-    "reg_end_date_ar": "{'day': 'Thursday', 'date': '31/12/2026', 'time': '09:00:00 AM'}",
-    "is_grouped": "1",
-    "is_grouped_enroll": "1",
-    "enroll_close_date": "2026-12-27T07:00:00.000000Z",
-    "is_featured": "1",
-    "is_direct_sale": "0",
-    "is_zakath": "0",
-    "is_vehicle": "0",
-    "vehicle_info": "None",
-    "vat": "",
-    "status": "A",
-    "status_dis": "A",
-    "status_label": "{'status': 'A', 'en': 'Active', 'ar': 'نشط'}",
-    "images": "[{'id': 8537, 'auction_id': 3007, 'image': 'https://rop.mzadcom.om/services/public/uploads/auctions/original/3007_1_1798440498.jpg', 'cropped_image': False, 'is_cover': 0, 'created_at': '2026-12-28 10:48:18', 'updated_at': '2026-12-28 10:48:18'}, {'id': 8538, 'auction_id': 3007, 'image': 'https://ro",
-    "main_image": "https://rop.mzadcom.om/services/public/uploads/auctions/original/3007_1_1798440498.jpg",
-    "video_file": "None",
-    "video": "False",
-    "total_likes": "0",
-    "total_wishlist": "1",
-    "auction_liked": "False",
-    "auction_wishlisted": "False",
-    "calendar": "False",
-    "total_views": "24",
-    "latitude": "22.64779512560158",
-    "longitude": "58.57893081690408",
-    "contract_number": "567",
-    "payment_type": "Both",
-    "payment_amount": "100.00",
-    "auto_approval": "1",
-    "is_a_group": "False",
-    "group_image": "https://rop.mzadcom.om/services/public/uploads/placeholder.jpg",
-    "group_name": "7 motorcycles and 19 bicycles - North Sharqiyah",
-    "group_name_ar": "7 دراجة نارية و 19 دراجة هوائية شمال الشرقية",
-    "auctions_count": "1",
-    "registartion_status": "open",
-    "my_rank": "None",
-    "days_remaining": "0",
-    "winner": "{'service_charge': 2, 'vat_service_charge': 0, 'item_amount_vat': 0, 'total_amount': 0, 'invoice_sequence': ''}",
-    "winner_file": "False",
-    "location": "Al Mudhaibi",
-    "location_ar": "المضيبي",
-    "is_enrolled": "False",
-    "is_enroll_requested": "False",
-    "is_visit_initiated": "True",
-    "visit_status": "",
-    "first_auction_id": "None",
-    "invoice": "None",
-    "client_name": "None",
-    "bank_name": "None",
-    "bank_account": "None",
-    "inv_amount_words": "None",
-    "inv_title": "None",
-    "inv_remarks": "None",
-    "file_additional_information": "False",
-    "client_paid_amount": "0",
-    "approve_status": "NU",
-    "rejected_date": "None",
-    "approved_by": "None",
-    "approved_date": "None",
-    "target_amount": "101.00",
-    "auto_bid_increment": "0",
-    "enabled_auto_bidding": "False",
-    "file_approved_doc": "False",
-    "file_reauction_doc": "False",
-    "created_at": "2026-12-28 10:48:11",
-    "updated_at": "2026-12-28 10:48:11",
-    "server_time": "2026-12-30 20:19:59",
-    "is_vat_included": "0",
-    "is_service_charge_included": "0",
-    "is_service_charge_vat_included": "0",
-    "withdraw_status": "None",
-    "withdrawn_amount_client": "0",
-    "participants": "[]",
-    "location_id": "47",
-    "loc_info": "{'id': 47, 'name': 'Al Mudhaibi', 'name_ar': 'المضيبي', 'latitude': '', 'longitude': '', 'department': 8, 'created_at': None, 'updated_at': '2025-01-28T05:14:12.000000Z'}",
-    "department_id": "8",
-    "dep_info": "{'id': 8, 'name': 'Ash Sharqiyah North Governorate Police Headquarter', 'name_ar': 'قيادة شرطة محافظة شمال الشرقية', 'region': 'Ash Sharqiyah North Governorate', 'region_ar': 'محافظة شمال الشرقية', 'deleted': 0, 'created_at': '2024-12-16T12:02:16.000000Z', 'updated_at': '2025-01-15T06:22:48.000000Z'",
-    "no_of_days": "0",
-    "sub_division_id": "3"
-   }
-  ],
-  "items": 1,
-  "direct_api": [
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=active&limit=100&page=1&lang=ar",
-    "items": 1
-   },
-   {
-    "url": "https://rop.mzadcom.om/services/public/api/all_auctions?type=upcoming&limit=100&page=1&lang=ar",
-    "items": 0
-   }
-  ],
-  "anchors_sample": [
-   "https://apps.apple.com/qa/app/mzadcom/id6754008508",
-   "https://play.google.com/store/apps/details?id=com.mzadcom.mzadcom",
-   "https://rop.mzadcom.om/",
-   "https://rop.mzadcom.om/about",
-   "https://rop.mzadcom.om/auc-calendar",
-   "https://rop.mzadcom.om/auctions",
-   "https://rop.mzadcom.om/auctions?sec=main&category=1",
-   "https://rop.mzadcom.om/auctions?sec=main&category=2",
-   "https://rop.mzadcom.om/auctions?sec=main&category=3",
-   "https://rop.mzadcom.om/auctions?sec=main&category=4",
-   "https://rop.mzadcom.om/auctions?sec=main&category=5",
-   "https://rop.mzadcom.om/category-list",
-   "https://rop.mzadcom.om/comp-registration",
-   "https://rop.mzadcom.om/contact",
-   "https://rop.mzadcom.om/grouped-auctions/561?type=active",
-   "https://rop.mzadcom.om/login",
-   "https://rop.mzadcom.om/login/",
-   "https://rop.mzadcom.om/privacy-policy",
-   "https://rop.mzadcom.om/terms-of-service",
-   "https://www.facebook.com/share/16gjCgFWas/?mibextid=wwXIfr",
-   "https://www.instagram.com/rop_auctions",
-   "https://x.com/rop_auctions?s=11",
-   "mailto:info@mzadcom.om"
-  ],
-  "json_items": 1
+  "anchors_sample": [],
+  "json_items": 0
  },
  "safqa": {
   "pages": [
@@ -985,11 +584,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n**••\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n**••\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n•***\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1196,7 +795,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/e8ef199d-822b-45af-9423-b930638ed20e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/a5cf0075-9b3a-41ea-9e58-3aa1f7af1176'}, 'id': '0b87c34f-6262-4c31-9b3f-ca623b0acabb'}",
     "item_status": "open",
     "min_bid": "100.0",
-    "modified_date": "Wed, 30 Dec 2026 20:08:54 GMT",
+    "modified_date": "Thu, 31 Dec 2026 02:12:15 GMT",
     "owner_title": "{'ar': 'كلية عمان للسياحة ', 'en': 'Oman College of Tourism'}",
     "start_date": "Tue, 05 Jan 2027 20:00:00 GMT",
     "title": "{'ar': 'رقم 1 :  تويوتا شاحنة مقفلة', 'en': 'No 1: Toyota enclosed truck'}",
@@ -1211,7 +810,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/cf921a16-3da1-4a18-905a-5b637404187e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/3708067c-4b4d-41ab-b765-812230fddfd5'}, 'id': '7f5a68f0-dce2-4c8e-aefc-94dbde6698ea'}",
     "item_status": "open",
     "min_bid": "5.0",
-    "modified_date": "Wed, 30 Dec 2026 20:19:20 GMT",
+    "modified_date": "Thu, 31 Dec 2026 02:12:11 GMT",
     "owner_title": "{'ar': 'المؤسسة العامة للمناطق الصناعية - مدائن', 'en': 'Public Establishment for Industrial Estates - Madayn'}",
     "start_date": "Tue, 05 Jan 2027 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1 :  مجموعة أغراض متنوعة - محافظة الداخلية - صناعية نزوى', 'en': 'NO 1: Assorted items - Ad Dakhiliyah Governorate - Nizwa Industrial Area'}",
@@ -1261,11 +860,11 @@
   ],
   "apis": [
    {
-    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
     "items": 0
    },
    {
-    "url": "https://settings.luckyorange.net/?u=https%3A%2F%2Fbidproc.com%2F&s=179081",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
     "items": 0
    },
    {
@@ -1332,7 +931,7 @@
   "anchors_sample": [
    "https://support.google.com/websearch/answer/86640",
    "https://www.google.com/policies/terms/",
-   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgQ0sHzKGJni1NkGIi2DK7tNRXHNHAr-xkWtw1IJfaQBkwppqkZWkb7kR8GsypYwscYkXUQQdLBHEdYyAnJSWgFDYISRr4qwr_7EhAE#"
+   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgSsrn7JGNCL1tkGIi0lqGK5VTNXcD-7c4taPEwJNiJgytLpe6iQUqrPm1WZ-wWKzYHEiwY-V_K3DbAyAnJSWgFDYLX-kcel8d_fBw#"
   ],
   "json_items": 0
  }
