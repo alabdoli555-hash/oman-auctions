@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01T21:30:20.749014+04:00",
+ "run": "2027-01-02T03:46:00.935138+04:00",
  "ebid_links": 101,
  "ebid_items": 101,
  "mzadcom": {
@@ -71,15 +71,15 @@
     "items": 0
    },
    {
-    "url": "https://mzadcom.om/services/public/api/auctions_chart_data/main",
-    "items": 0
-   },
-   {
     "url": "https://mzadcom.om/services/public/api/active/auctions?limit=100",
     "items": 1
    },
    {
     "url": "https://mzadcom.om/services/public/api/about_counts",
+    "items": 0
+   },
+   {
+    "url": "https://mzadcom.om/services/public/api/auctions_chart_data/main",
     "items": 0
    },
    {
@@ -102,35 +102,35 @@
   "raw_cards": [
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٥:٥٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٢١ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٥:٥٨ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٢١ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4782",
-    "text": "القادمة\nsinaw\nيبدأ بعد\n04\nيوم\n13\nساعة\n24\nدقيقة\n04\nثانية\nMZAD-4782\nالمواد الفائضة\nتفكيك مصنع الأسفلت 2\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n50,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50000\nتاريخ البدء\n06/01/2027\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n07/01/2027\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nsinaw\nيبدأ بعد\n04\nيوم\n07\nساعة\n08\nدقيقة\n40\nثانية\nMZAD-4782\nالمواد الفائضة\nتفكيك مصنع الأسفلت 2\nمجموع المزادات\n1  \nمبلغ الضمان\n20000.00\nمبلغ البدء\n50,000\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n50000\nتاريخ البدء\n06/01/2027\nالأربعاء\n11:00 AM\nتاريخ الإنتهاء\n07/01/2027\nالخميس\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4816",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n13\nساعة\n24\nدقيقة\n04\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n07\nساعة\n08\nدقيقة\n40\nثانية\nMZAD-4816\nمركبات\nLOT 1 [1912HK - GORICA -2018 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:00 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالتسجيل"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4815",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n13\nساعة\n24\nدقيقة\n04\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:10 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n07\nساعة\n08\nدقيقة\n40\nثانية\nMZAD-4815\nمركبات\nLOT- 2 [9112 AK - TOYOTA PICK UP D-CAB - 2010 MODEL]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:10 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التف"
    },
    {
     "href": "https://www.mzadcom.om/auction-details/4814",
-    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n13\nساعة\n24\nدقيقة\n04\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:20 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
+    "text": "القادمة\nRusayl\nيبدأ بعد\n03\nيوم\n07\nساعة\n08\nدقيقة\n40\nثانية\nMZAD-4814\nمركبات\nLOT 3 - 35993 B - TOYOTA CAMRY - 2013 Model]\nمجموع المزادات\n1  \nمبلغ الضمان\n1000.00\nمبلغ البدء\n100\nضريبة القيمة المضافة\n5 %\nالمبلغ الحالي\n100\nتاريخ البدء\n05/01/2027\nالثلاثاء\n11:00 AM\nتاريخ الإنتهاء\n06/01/2027\nالأربعاء\n11:20 AM\nالموافقة النهائية خاضعة للعميل\nإظهار التفاصيل\nالت"
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٦:١٠ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٣٣ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٦:١٠ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٣٣ ص\nتسجيل الدخول"
    },
    {
     "href": "http://dgitcom.com/",
@@ -146,11 +146,11 @@
    },
    {
     "href": "https://www.mzadcom.om/",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٦:٢٤ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٤٧ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auc-calendar",
-    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠١-٠١-٢٠٢٧ ٠٩:٣٦:٢٤ م\nتسجيل الدخول"
+    "text": "الصفحة الرئيسية\nمن نحن\nجدول المزادات\nالتواصل معنا\n٠٢-٠١-٢٠٢٧ ٠٣:٥١:٤٧ ص\nتسجيل الدخول"
    },
    {
     "href": "https://www.mzadcom.om/auctions?cat=real_estate",
@@ -278,7 +278,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-20 13:25:20",
     "updated_at": "2026-12-20 13:25:20",
-    "server_time": "2027-01-01 21:35:46",
+    "server_time": "2027-01-02 03:51:10",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -358,7 +358,7 @@
     "auction_liked": "False",
     "auction_wishlisted": "False",
     "calendar": "False",
-    "total_views": "22",
+    "total_views": "23",
     "latitude": "23.551",
     "longitude": "58.236",
     "contract_number": "None",
@@ -407,7 +407,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-12-29 11:59:54",
     "updated_at": "2026-12-29 11:59:54",
-    "server_time": "2027-01-01 21:35:46",
+    "server_time": "2027-01-02 03:51:10",
     "is_vat_included": "1",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -525,11 +525,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/banners",
+    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
+    "url": "https://rop.mzadcom.om/services/public/api/banners",
     "items": 0
    },
    {
@@ -537,11 +537,11 @@
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_organizations?",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
     "items": 0
    },
    {
-    "url": "https://rop.mzadcom.om/services/public/api/active_categories?limit=5",
+    "url": "https://rop.mzadcom.om/services/public/api/active_categories?active=1",
     "items": 0
    },
    {
@@ -761,7 +761,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:32:43",
     "updated_at": "2026-05-11 14:32:43",
-    "server_time": "2027-01-01 21:37:01",
+    "server_time": "2027-01-02 03:52:21",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -888,7 +888,7 @@
     "file_reauction_doc": "False",
     "created_at": "2026-05-11 14:40:44",
     "updated_at": "2026-05-11 14:40:44",
-    "server_time": "2027-01-01 21:37:01",
+    "server_time": "2027-01-02 03:52:21",
     "is_vat_included": "0",
     "is_service_charge_included": "0",
     "is_service_charge_vat_included": "0",
@@ -1033,11 +1033,11 @@
    },
    {
     "href": "https://safqaauctions.om/lot/lot_ugkyM3R8HQ3Ngsqg",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*••*\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n**•*\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    },
    {
     "href": "https://safqaauctions.om/auctions/evt_lzfOsKhJw7BpM9qG",
-    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n*••*\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
+    "text": "هوندا اكورد\nالمركبات\nمزاد وزارة النقل والاتصالات وتقنية المعلومات - الدفعة 2\nقيمة العرض الفائز\n**•*\n22\n٥٧٧ مشاهدات\nعرض التفاصيل"
    }
   ],
   "json_full": [],
@@ -1240,7 +1240,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/e8ef199d-822b-45af-9423-b930638ed20e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/a5cf0075-9b3a-41ea-9e58-3aa1f7af1176'}, 'id': '0b87c34f-6262-4c31-9b3f-ca623b0acabb'}",
     "item_status": "open",
     "min_bid": "100.0",
-    "modified_date": "Fri, 01 Jan 2027 21:23:23 GMT",
+    "modified_date": "Sat, 02 Jan 2027 03:41:43 GMT",
     "owner_title": "{'ar': 'كلية عمان للسياحة ', 'en': 'Oman College of Tourism'}",
     "start_date": "Tue, 05 Jan 2027 20:00:00 GMT",
     "title": "{'ar': 'رقم 1 :  تويوتا شاحنة مقفلة', 'en': 'No 1: Toyota enclosed truck'}",
@@ -1255,7 +1255,7 @@
     "images": "{'file': {'file': 'https://storage.googleapis.com/mazad-beta/items/cf921a16-3da1-4a18-905a-5b637404187e', 'thumb': 'https://storage.googleapis.com/mazad-beta/items/3708067c-4b4d-41ab-b765-812230fddfd5'}, 'id': '7f5a68f0-dce2-4c8e-aefc-94dbde6698ea'}",
     "item_status": "open",
     "min_bid": "5.0",
-    "modified_date": "Fri, 01 Jan 2027 21:35:27 GMT",
+    "modified_date": "Sat, 02 Jan 2027 03:41:52 GMT",
     "owner_title": "{'ar': 'المؤسسة العامة للمناطق الصناعية - مدائن', 'en': 'Public Establishment for Industrial Estates - Madayn'}",
     "start_date": "Tue, 05 Jan 2027 20:00:00 GMT",
     "title": "{'ar': 'الرقم 1 :  مجموعة أغراض متنوعة - محافظة الداخلية - صناعية نزوى', 'en': 'NO 1: Assorted items - Ad Dakhiliyah Governorate - Nizwa Industrial Area'}",
@@ -1376,7 +1376,7 @@
   "anchors_sample": [
    "https://support.google.com/websearch/answer/86640",
    "https://www.google.com/policies/terms/",
-   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgQUqWAzGMLM39kGIi0bqbU2IkXDEG9fsZj8UKZsf7WUu0keu7wSHVnpshOl3lYYC6PGSgoq-vIqejMyAnJSWgFDYNKv2cXU7oDpMA#"
+   "https://www.google.com/sorry/index?continue=https://www.muscatauction.com/&q=EgQofGaDGLP84NkGIi0NVy-2_RWMY_8CSz8Cxa7PJ7jLHv6i0dMi5Fsb-0UF12MeOJ-E6RNStpeQGNgyAnJSWgFDYPvvlZGNjrCHIw#"
   ],
   "json_items": 0
  }
